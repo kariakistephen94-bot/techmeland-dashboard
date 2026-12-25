@@ -1,0 +1,105 @@
+@import "./tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-canvas font-sans text-base text-ink antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  /* Numbers line up in tables and KPIs */
+  .num { font-variant-numeric: tabular-nums; }
+  ::selection { background: hsl(var(--primary) / 0.18); }
+  :focus-visible { outline: none; box-shadow: 0 0 0 2px hsl(var(--surface)), 0 0 0 4px hsl(var(--ring) / 0.55); border-radius: 6px; }
+  * { scrollbar-width: thin; scrollbar-color: hsl(var(--border-strong)) transparent; }
+}
+
+@layer components {
+  /* Section label used in sidebar groups and card eyebrows */
+  .eyebrow { @apply text-2xs font-medium uppercase tracking-[0.07em] text-muted; }
+  .hairline { @apply border-border; }
+}
+
+/* Tables become stacked cards on phones (same convention as whatsapp-ai-sales-saas). */
+@media (max-width: 767px) {
+  .rt, .rt tbody { display: block; width: 100%; }
+  .rt thead { display: none; }
+  .rt tr { position: relative; display: block; padding: 12px 16px; border-bottom: 1px solid hsl(var(--border)); }
+  .rt tr:last-child { border-bottom: 0; }
+  .rt td { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: auto; min-height: 28px; padding: 2px 0 !important; border: 0; text-align: right; white-space: normal !important; }
+  .rt td[data-label]::before { content: attr(data-label); flex-shrink: 0; font-size: 12px; color: hsl(var(--muted)); text-align: left; }
+  .rt td:not([data-label]) { justify-content: flex-start; text-align: left; padding-bottom: 6px !important; }
+  /* Row checkbox sits in the card's top-right corner instead of taking a line */
+  .rt td.rt-select { position: absolute; top: 16px; right: 16px; min-height: 0; padding: 0 !important; }
+  .rt td.rt-select + td { padding-right: 32px !important; }
+}
+
+@keyframes slide-in-left { from { transform: translateX(-100%); } to { transform: none; } }
+
+/* Safe areas for the mobile bottom bar */
+.pb-safe { padding-bottom: max(env(safe-area-inset-bottom), 0px); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}
+
+/* ---------- Medi, the assistant mascot. State comes from data-state on <svg class="medi">. ---------- */
+.medi * { transform-box: fill-box; }
+.medi-float { animation: medi-float 3.6s ease-in-out infinite; transform-box: view-box; transform-origin: 60px 100px; }
+.medi-shadow { animation: medi-shadow 3.6s ease-in-out infinite; transform-origin: center; }
+.medi-eye { fill: #8BF0C4; transform-origin: center; animation: medi-blink 5s infinite; }
+.medi-cross rect { fill: #8BF0C4; transition: fill .3s; }
+.medi-cross { transform-origin: center; }
+.medi-halo { stroke: transparent; transform-box: view-box; transform-origin: 60px 62px; transition: stroke .3s; }
+.medi-mouth, .medi-sleep, .medi-dots, .medi-z { opacity: 0; transition: opacity .2s; }
+.medi-mouth rect { fill: #E3B8F0; transform-origin: center; }
+
+/* listening: eyes wide, jade cross pulses, halo follows mic level */
+.medi[data-state="listening"] .medi-eye { animation: medi-blink 5s infinite; transform: scale(1.12); }
+.medi[data-state="listening"] .medi-cross { animation: medi-pulse 1.4s ease-in-out infinite; }
+.medi[data-state="listening"] .medi-halo { stroke: hsl(var(--primary) / .35); transform: scale(calc(.9 + var(--lvl) * .14)); }
+.medi[data-state="listening"] .medi-ear { animation: medi-ear 1.4s ease-in-out infinite; transform-origin: center; }
+
+/* thinking: eyes glance side to side, dots appear */
+.medi[data-state="thinking"] .medi-eyes { animation: medi-glance 1.6s ease-in-out infinite; transform-box: view-box; }
+.medi[data-state="thinking"] .medi-dots { opacity: 1; }
+.medi[data-state="thinking"] .medi-dots circle { animation: medi-dot 1.2s ease-in-out infinite; }
+.medi[data-state="thinking"] .medi-dots circle:nth-child(2) { animation-delay: .15s; }
+.medi[data-state="thinking"] .medi-dots circle:nth-child(3) { animation-delay: .3s; }
+.medi[data-state="thinking"] .medi-cross rect { fill: #C9A3D8; }
+
+/* speaking: plum cross, mouth bars move with output level */
+.medi[data-state="speaking"] .medi-cross rect { fill: #C9A3D8; }
+.medi[data-state="speaking"] .medi-cross { animation: medi-pulse .9s ease-in-out infinite; }
+.medi[data-state="speaking"] .medi-smile { opacity: 0; }
+.medi[data-state="speaking"] .medi-mouth { opacity: 1; }
+.medi[data-state="speaking"] .medi-mouth rect { animation: medi-talk .42s ease-in-out infinite; }
+.medi[data-state="speaking"] .medi-mouth rect:nth-child(2) { animation-delay: -.14s; }
+.medi[data-state="speaking"] .medi-mouth rect:nth-child(3) { animation-delay: -.28s; }
+.medi[data-state="speaking"] .medi-mouth rect:nth-child(4) { animation-delay: -.07s; }
+.medi[data-state="speaking"] .medi-halo { stroke: hsl(var(--plum) / .35); transform: scale(calc(.9 + var(--lvl) * .14)); }
+.medi[data-state="speaking"] .medi-float { animation-duration: 1.8s; }
+
+/* offline: asleep, desaturated, slow breathing */
+.medi[data-state="offline"] { filter: saturate(.25); }
+.medi[data-state="offline"] .medi-eyes, .medi[data-state="offline"] .medi-smile { opacity: 0; }
+.medi[data-state="offline"] .medi-sleep, .medi[data-state="offline"] .medi-z { opacity: 1; }
+.medi[data-state="offline"] .medi-z { animation: medi-z 2.6s ease-in-out infinite; }
+.medi[data-state="offline"] .medi-cross rect { fill: #98A19B; }
+.medi[data-state="offline"] .medi-float { animation-duration: 5s; }
+
+/* hover on the launcher: a happy hop */
+.group:hover .medi[data-state="idle"] .medi-float, .group:hover .medi[data-state="offline"] .medi-float { animation: medi-hop .6s ease-out; }
+
+@keyframes medi-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes medi-shadow { 0%,100% { transform: scaleX(1); opacity: .14; } 50% { transform: scaleX(.86); opacity: .09; } }
+@keyframes medi-blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes medi-pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+@keyframes medi-ear { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+@keyframes medi-glance { 0%,100% { transform: translateX(0); } 30% { transform: translateX(-4px); } 70% { transform: translateX(4px); } }
+@keyframes medi-dot { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+@keyframes medi-talk { 0%,100% { transform: scaleY(calc(.35 + var(--lvl) * .3)); } 50% { transform: scaleY(calc(.8 + var(--lvl) * .5)); } }
+@keyframes medi-z { 0% { transform: translate(0,0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translate(6px,-10px); opacity: 0; } }
+@keyframes medi-hop { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-8px) rotate(-4deg); } }

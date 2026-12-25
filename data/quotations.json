@@ -1,0 +1,272 @@
+[
+  {
+    "id": "q_001",
+    "number": "QT-0180",
+    "customerId": "c_002",
+    "opportunityId": "op_001",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 7,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 1,
+        "unitPrice": 65000
+      }
+    ],
+    "discountPct": 0,
+    "subtotal": 12595000,
+    "total": 12595000,
+    "status": "sent",
+    "validUntil": "2027-01-11",
+    "createdAt": "2026-11-28T16:42:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_002",
+    "number": "QT-0181",
+    "customerId": "c_001",
+    "opportunityId": "op_002",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 5,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 1,
+        "unitPrice": 95000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 1,
+        "unitPrice": 28000
+      }
+    ],
+    "discountPct": 0,
+    "subtotal": 8373000,
+    "total": 8373000,
+    "status": "sent",
+    "validUntil": "2026-12-22",
+    "createdAt": "2026-12-04T16:12:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_003",
+    "number": "QT-0182",
+    "customerId": "c_006",
+    "opportunityId": "op_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_ultrasound-imaging-system",
+        "name": "Ultrasound Imaging System",
+        "sku": "DX-1000",
+        "qty": 1,
+        "unitPrice": 18500000
+      },
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 1,
+        "unitPrice": 95000
+      }
+    ],
+    "discountPct": 5,
+    "subtotal": 19575000,
+    "total": 18596250,
+    "status": "sent",
+    "validUntil": "2027-01-03",
+    "createdAt": "2026-11-24T23:02:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_004",
+    "number": "QT-0183",
+    "customerId": "c_024",
+    "opportunityId": "op_006",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 4,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 1,
+        "unitPrice": 640000
+      }
+    ],
+    "discountPct": 0,
+    "subtotal": 7240000,
+    "total": 7240000,
+    "status": "sent",
+    "validUntil": "2026-12-20",
+    "createdAt": "2026-11-28T00:21:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_005",
+    "number": "QT-0184",
+    "customerId": "c_011",
+    "opportunityId": "op_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_ultrasound-imaging-system",
+        "name": "Ultrasound Imaging System",
+        "sku": "DX-1000",
+        "qty": 1,
+        "unitPrice": 18500000
+      }
+    ],
+    "discountPct": 5,
+    "subtotal": 18500000,
+    "total": 17575000,
+    "status": "accepted",
+    "validUntil": "2027-01-10",
+    "createdAt": "2026-11-13T01:14:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_006",
+    "number": "QT-0185",
+    "customerId": "c_016",
+    "opportunityId": "op_008",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_anaesthesia-workstation",
+        "name": "Anaesthesia Workstation",
+        "sku": "RS-1629",
+        "qty": 1,
+        "unitPrice": 26000000
+      }
+    ],
+    "discountPct": 5,
+    "subtotal": 26000000,
+    "total": 24700000,
+    "status": "accepted",
+    "validUntil": "2026-12-22",
+    "createdAt": "2026-11-20T17:44:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_007",
+    "number": "QT-0186",
+    "customerId": "c_033",
+    "opportunityId": "op_011",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_diagnostic-imaging-system",
+        "name": "Diagnostic Imaging System",
+        "sku": "IM-1518",
+        "qty": 1,
+        "unitPrice": 165000000
+      }
+    ],
+    "discountPct": 5,
+    "subtotal": 165000000,
+    "total": 156750000,
+    "status": "sent",
+    "validUntil": "2026-12-24",
+    "createdAt": "2026-12-02T02:02:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_008",
+    "number": "QT-0187",
+    "customerId": "c_030",
+    "opportunityId": "op_014",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 3,
+        "unitPrice": 1650000
+      }
+    ],
+    "discountPct": 0,
+    "subtotal": 4950000,
+    "total": 4950000,
+    "status": "sent",
+    "validUntil": "2026-12-31",
+    "createdAt": "2026-12-03T21:25:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  },
+  {
+    "id": "q_009",
+    "number": "QT-0188",
+    "customerId": "c_014",
+    "opportunityId": "op_015",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 5,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_stereo-microscope",
+        "name": "Stereo Microscope",
+        "sku": "LB-1370",
+        "qty": 1,
+        "unitPrice": 760000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 2,
+        "unitPrice": 95000
+      }
+    ],
+    "discountPct": 0,
+    "subtotal": 9200000,
+    "total": 9200000,
+    "status": "accepted",
+    "validUntil": "2026-12-18",
+    "createdAt": "2026-12-02T02:51:00.000Z",
+    "notes": "Prices include delivery within Lagos and Abuja. Installation and user training quoted separately."
+  }
+]

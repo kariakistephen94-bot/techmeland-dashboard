@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s_medira",
+    "name": "Medira Healthcare GmbH",
+    "country": "Germany",
+    "contactName": "Lena Hoffmann",
+    "email": "orders@medira.demo",
+    "phone": "+49 30 5550 1820",
+    "leadTimeDays": 42
+  },
+  {
+    "id": "s_vitalis",
+    "name": "Vitalis Medical Ltd",
+    "country": "United Kingdom",
+    "contactName": "Owen Price",
+    "email": "trade@vitalis.demo",
+    "phone": "+44 20 5550 3391",
+    "leadTimeDays": 28
+  },
+  {
+    "id": "s_sterix",
+    "name": "Sterix Surgical Co.",
+    "country": "Pakistan",
+    "contactName": "Imran Qureshi",
+    "email": "export@sterix.demo",
+    "phone": "+92 52 555 0198",
+    "leadTimeDays": 35
+  },
+  {
+    "id": "s_labcore",
+    "name": "LabCore Instruments",
+    "country": "China",
+    "contactName": "Wei Zhang",
+    "email": "sales@labcore.demo",
+    "phone": "+86 21 5550 7712",
+    "leadTimeDays": 49
+  },
+  {
+    "id": "s_carelink",
+    "name": "CareLink Distribution",
+    "country": "Nigeria",
+    "contactName": "Bola Akande",
+    "email": "supply@carelink.demo",
+    "phone": "+234 1 555 0147",
+    "leadTimeDays": 7
+  }
+]

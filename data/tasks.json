@@ -1,0 +1,82 @@
+[
+  {
+    "id": "k_001",
+    "done": false,
+    "createdAt": "2026-12-08T19:26:00.000Z",
+    "title": "Chase overdue invoice",
+    "entityType": "customer",
+    "entityId": "c_004",
+    "dueAt": "2026-12-12",
+    "ownerId": "u_emeka"
+  },
+  {
+    "id": "k_002",
+    "done": false,
+    "createdAt": "2026-12-10T18:26:00.000Z",
+    "title": "Send revised haematology quote",
+    "entityType": "opportunity",
+    "entityId": "op_001",
+    "dueAt": "2026-12-13",
+    "ownerId": "u_funmi"
+  },
+  {
+    "id": "k_003",
+    "done": false,
+    "createdAt": "2026-12-05T16:10:00.000Z",
+    "title": "Book demo call for monitors",
+    "entityType": "lead",
+    "entityId": "l_002",
+    "dueAt": "2026-12-14",
+    "ownerId": "u_zainab"
+  },
+  {
+    "id": "k_004",
+    "done": false,
+    "createdAt": "2026-12-11T01:40:00.000Z",
+    "title": "Service renewal check-in",
+    "entityType": "customer",
+    "entityId": "c_001",
+    "dueAt": "2026-12-11",
+    "ownerId": "u_funmi"
+  },
+  {
+    "id": "k_005",
+    "done": false,
+    "createdAt": "2026-12-09T17:01:00.000Z",
+    "title": "Confirm CT site survey date",
+    "entityType": "opportunity",
+    "entityId": "op_011",
+    "dueAt": "2026-12-16",
+    "ownerId": "u_chidi"
+  },
+  {
+    "id": "k_006",
+    "done": false,
+    "createdAt": "2026-12-08T20:26:00.000Z",
+    "title": "Follow up on catalogue request",
+    "entityType": "lead",
+    "entityId": "l_040",
+    "dueAt": "2026-12-12",
+    "ownerId": "u_emeka"
+  },
+  {
+    "id": "k_007",
+    "done": false,
+    "createdAt": "2026-12-08T18:20:00.000Z",
+    "title": "Reorder pulse oximeters",
+    "entityType": "product",
+    "entityId": "p_fingertip-pulse-oximeter",
+    "dueAt": "2026-12-13",
+    "ownerId": "u_chidi"
+  },
+  {
+    "id": "k_008",
+    "done": false,
+    "createdAt": "2026-12-05T01:21:00.000Z",
+    "title": "Quarterly review with Ghana distributor",
+    "entityType": "customer",
+    "entityId": "c_005",
+    "dueAt": "2026-12-18",
+    "ownerId": "u_kofi"
+  }
+]

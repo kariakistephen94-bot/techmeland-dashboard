@@ -1,0 +1,32 @@
+[
+  {
+    "id": "u_chidi",
+    "name": "Chidi Nwosu",
+    "role": "Head of Sales",
+    "email": "chidi@techmeland.demo"
+  },
+  {
+    "id": "u_funmi",
+    "name": "Funmilayo Adeyemi",
+    "role": "Account Executive",
+    "email": "funmi@techmeland.demo"
+  },
+  {
+    "id": "u_emeka",
+    "name": "Emeka Obi",
+    "role": "Account Executive",
+    "email": "emeka@techmeland.demo"
+  },
+  {
+    "id": "u_zainab",
+    "name": "Zainab Yusuf",
+    "role": "Business Development",
+    "email": "zainab@techmeland.demo"
+  },
+  {
+    "id": "u_kofi",
+    "name": "Kofi Asante",
+    "role": "Sales Lead, Ghana",
+    "email": "kofi@techmeland.demo"
+  }
+]

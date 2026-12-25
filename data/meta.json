@@ -1,0 +1,5 @@
+{
+  "demo": true,
+  "generatedFor": "2026-12-12T08:00:00.000Z",
+  "note": "Fictional demo workspace. Regenerate with npm run demo:reset."
+}

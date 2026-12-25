@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "techmeland",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3100
+    },
+    {
+      "name": "techmeland-3110",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["APP_URL=http://localhost:3110", "npx", "next", "dev", "-p", "3110"],
+      "port": 3110
+    },
+    {
+      "name": "techmeland-gateway",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "STATUS_WEBHOOK_URL=http://127.0.0.1:3110/api/webhooks/whatsapp/status",
+        "WEBHOOK_URL=http://127.0.0.1:3110/api/webhooks/whatsapp/inbound",
+        "npm", "run", "gateway"
+      ],
+      "port": 3200
+    }
+  ]
+}

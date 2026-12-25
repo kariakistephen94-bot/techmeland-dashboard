@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-prod
+.env
+.env.local
+*.tsbuildinfo
+.DS_Store
+gateway/node_modules
+gateway/auth_state
+gateway/data
+gateway/.env
+.run

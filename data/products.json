@@ -1,0 +1,734 @@
+[
+  {
+    "id": "p_ultrasound-imaging-system",
+    "slug": "ultrasound-imaging-system",
+    "name": "Ultrasound Imaging System",
+    "sku": "DX-1000",
+    "category": "Diagnostic Equipment",
+    "brand": "Medira",
+    "manufacturer": "Medira Healthcare GmbH",
+    "model": "SonoView C7",
+    "summary": "Cart-based ultrasound for general diagnostic examinations.",
+    "description": "A cart-based ultrasound system suited to general diagnostic work across departments. Techmeland will match probe options and configuration to the examinations your team performs.",
+    "specs": [
+      {
+        "label": "Display",
+        "value": "21.5\" HD monitor"
+      },
+      {
+        "label": "Probes",
+        "value": "Convex, linear, phased array"
+      },
+      {
+        "label": "Modes",
+        "value": "B, M, Color Doppler, PW"
+      },
+      {
+        "label": "Storage",
+        "value": "1 TB SSD, DICOM 3.0"
+      }
+    ],
+    "uses": [
+      "General diagnostic examinations",
+      "Outpatient and ward-based scanning",
+      "Diagnostic centres"
+    ],
+    "price": 18500000,
+    "cost": 11749000,
+    "stock": 3,
+    "minStock": 2,
+    "supplierId": "s_medira",
+    "warrantyMonths": 24,
+    "status": "active",
+    "image": "/products/ultrasound-imaging-system.jpg",
+    "createdAt": "2025-11-08T02:45:00.000Z"
+  },
+  {
+    "id": "p_wall-mounted-diagnostic-station",
+    "slug": "wall-mounted-diagnostic-station",
+    "name": "Wall-Mounted Diagnostic Station",
+    "sku": "DX-1037",
+    "category": "Diagnostic Equipment",
+    "brand": "Vitalis",
+    "manufacturer": "Vitalis Medical Ltd",
+    "model": "WS-300",
+    "summary": "Otoscope and ophthalmoscope set for examination rooms.",
+    "description": "An integrated wall station that keeps core examination instruments charged, organised and within reach in consulting and examination rooms.",
+    "specs": [
+      {
+        "label": "Instruments",
+        "value": "Otoscope, ophthalmoscope"
+      },
+      {
+        "label": "Power",
+        "value": "3.5 V halogen / LED"
+      },
+      {
+        "label": "Mount",
+        "value": "Wall, with cable organiser"
+      }
+    ],
+    "uses": [
+      "Consulting rooms",
+      "Emergency and triage bays",
+      "Outpatient clinics"
+    ],
+    "price": 1150000,
+    "cost": 764000,
+    "stock": 14,
+    "minStock": 6,
+    "supplierId": "s_vitalis",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/wall-mounted-diagnostic-station.jpg",
+    "createdAt": "2025-11-04T20:15:00.000Z"
+  },
+  {
+    "id": "p_digital-blood-pressure-monitor",
+    "slug": "digital-blood-pressure-monitor",
+    "name": "Digital Blood Pressure Monitor",
+    "sku": "DX-1074",
+    "category": "Diagnostic Equipment",
+    "brand": "Vitalis",
+    "manufacturer": "CareLink Distribution",
+    "model": "BP-60",
+    "summary": "Automatic upper-arm monitor with a clear digital display.",
+    "description": "An automatic upper-arm blood pressure monitor for quick, repeatable readings during routine observation and screening.",
+    "specs": [
+      {
+        "label": "Range",
+        "value": "0–299 mmHg"
+      },
+      {
+        "label": "Accuracy",
+        "value": "±3 mmHg"
+      },
+      {
+        "label": "Memory",
+        "value": "2 × 90 readings"
+      },
+      {
+        "label": "Cuff",
+        "value": "22–42 cm"
+      }
+    ],
+    "uses": [
+      "Routine observations",
+      "Screening programmes",
+      "Clinics and general practice"
+    ],
+    "price": 85000,
+    "cost": 53500,
+    "stock": 64,
+    "minStock": 30,
+    "supplierId": "s_carelink",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/digital-blood-pressure-monitor.jpg",
+    "createdAt": "2025-11-01T22:48:00.000Z"
+  },
+  {
+    "id": "p_bedside-patient-monitor",
+    "slug": "bedside-patient-monitor",
+    "name": "Bedside Patient Monitor",
+    "sku": "PM-1111",
+    "category": "Patient Monitoring Equipment",
+    "brand": "Medira",
+    "manufacturer": "Medira Healthcare GmbH",
+    "model": "VM-12",
+    "summary": "Multi-parameter monitoring for wards and critical care.",
+    "description": "A bedside monitor for continuous observation of patient vital signs. Parameter modules and mounting options are confirmed against your clinical requirements at quotation.",
+    "specs": [
+      {
+        "label": "Display",
+        "value": "12.1\" touchscreen"
+      },
+      {
+        "label": "Parameters",
+        "value": "ECG, SpO₂, NIBP, Temp, Resp"
+      },
+      {
+        "label": "Battery",
+        "value": "4 hours"
+      },
+      {
+        "label": "Alarms",
+        "value": "3-level audio/visual"
+      }
+    ],
+    "uses": [
+      "General wards",
+      "High-dependency and critical care",
+      "Recovery areas"
+    ],
+    "price": 1350000,
+    "cost": 958500,
+    "stock": 4,
+    "minStock": 10,
+    "supplierId": "s_medira",
+    "warrantyMonths": 24,
+    "status": "active",
+    "image": "/products/bedside-patient-monitor.jpg",
+    "createdAt": "2025-10-29T22:07:00.000Z"
+  },
+  {
+    "id": "p_fingertip-pulse-oximeter",
+    "slug": "fingertip-pulse-oximeter",
+    "name": "Fingertip Pulse Oximeter",
+    "sku": "PM-1148",
+    "category": "Patient Monitoring Equipment",
+    "brand": "Vitalis",
+    "manufacturer": "CareLink Distribution",
+    "model": "OX-1",
+    "summary": "Compact spot-check device for oxygen saturation and pulse.",
+    "description": "A portable fingertip oximeter for fast spot checks of oxygen saturation and pulse rate at the bedside or in the community.",
+    "specs": [
+      {
+        "label": "SpO₂ range",
+        "value": "70–100%"
+      },
+      {
+        "label": "Pulse range",
+        "value": "30–250 bpm"
+      },
+      {
+        "label": "Battery",
+        "value": "2 × AAA, ~30 h"
+      }
+    ],
+    "uses": [
+      "Spot-check observations",
+      "Outpatient assessment",
+      "Community and home visits"
+    ],
+    "price": 28000,
+    "cost": 19500,
+    "stock": 9,
+    "minStock": 25,
+    "supplierId": "s_carelink",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/fingertip-pulse-oximeter.jpg",
+    "createdAt": "2025-10-27T00:38:00.000Z"
+  },
+  {
+    "id": "p_infusion-pump",
+    "slug": "infusion-pump",
+    "name": "Infusion Pump",
+    "sku": "PM-1185",
+    "category": "Patient Monitoring Equipment",
+    "brand": "Medira",
+    "manufacturer": "Medira Healthcare GmbH",
+    "model": "IP-500",
+    "summary": "Controlled delivery of fluids and medication at the bedside.",
+    "description": "A bedside infusion pump for controlled fluid and medication delivery. Techmeland will advise on stacking, mounting and accessory options for your wards.",
+    "specs": [
+      {
+        "label": "Flow rate",
+        "value": "0.1–1200 ml/h"
+      },
+      {
+        "label": "Accuracy",
+        "value": "±5%"
+      },
+      {
+        "label": "Battery",
+        "value": "6 h at 25 ml/h"
+      },
+      {
+        "label": "Drug library",
+        "value": "Up to 2,000 entries"
+      }
+    ],
+    "uses": [
+      "General wards",
+      "Critical care",
+      "Theatre recovery"
+    ],
+    "price": 690000,
+    "cost": 487500,
+    "stock": 6,
+    "minStock": 8,
+    "supplierId": "s_medira",
+    "warrantyMonths": 24,
+    "status": "active",
+    "image": "/products/infusion-pump.jpg",
+    "createdAt": "2025-10-23T19:06:00.000Z"
+  },
+  {
+    "id": "p_surgical-instrument-set",
+    "slug": "surgical-instrument-set",
+    "name": "Surgical Instrument Set",
+    "sku": "SG-1222",
+    "category": "Surgical Equipment",
+    "brand": "Sterix",
+    "manufacturer": "Sterix Surgical Co.",
+    "model": "GS-48",
+    "summary": "Stainless-steel scissors, forceps and clamps for theatre use.",
+    "description": "Reusable stainless-steel instruments supplied as sets for general and speciality procedures. Set composition is agreed with your theatre team.",
+    "specs": [
+      {
+        "label": "Pieces",
+        "value": "48"
+      },
+      {
+        "label": "Material",
+        "value": "AISI 410/420 stainless"
+      },
+      {
+        "label": "Tray",
+        "value": "Perforated, autoclavable"
+      }
+    ],
+    "uses": [
+      "Operating theatres",
+      "Minor procedure rooms",
+      "Sterile services departments"
+    ],
+    "price": 420000,
+    "cost": 262500,
+    "stock": 22,
+    "minStock": 8,
+    "supplierId": "s_sterix",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/surgical-instrument-set.jpg",
+    "createdAt": "2025-10-20T20:38:00.000Z"
+  },
+  {
+    "id": "p_operating-table-and-surgical-light",
+    "slug": "operating-table-and-surgical-light",
+    "name": "Operating Table & Surgical Light",
+    "sku": "SG-1259",
+    "category": "Surgical Equipment",
+    "brand": "Medira",
+    "manufacturer": "Medira Healthcare GmbH",
+    "model": "OT-9 / LuxLED 160",
+    "summary": "Core theatre equipment for a fully fitted operating room.",
+    "description": "An operating table paired with ceiling-mounted surgical lighting for a complete theatre set-up. Configuration depends on room layout and surgical speciality.",
+    "specs": [
+      {
+        "label": "Table load",
+        "value": "250 kg"
+      },
+      {
+        "label": "Positions",
+        "value": "Electro-hydraulic, 8 functions"
+      },
+      {
+        "label": "Light",
+        "value": "160,000 lux, 4,300 K LED"
+      }
+    ],
+    "uses": [
+      "Operating theatres",
+      "Day-surgery units",
+      "Procedure rooms"
+    ],
+    "price": 14200000,
+    "cost": 10320500,
+    "stock": 2,
+    "minStock": 1,
+    "supplierId": "s_medira",
+    "warrantyMonths": 24,
+    "status": "active",
+    "image": "/products/operating-table-and-surgical-light.jpg",
+    "createdAt": "2025-10-17T18:42:00.000Z"
+  },
+  {
+    "id": "p_adjustable-hospital-bed",
+    "slug": "adjustable-hospital-bed",
+    "name": "Adjustable Hospital Bed",
+    "sku": "HF-1296",
+    "category": "Hospital Furniture",
+    "brand": "CareLink",
+    "manufacturer": "CareLink Distribution",
+    "model": "HB-3E",
+    "summary": "Profiling ward bed with side rails and adjustable positions.",
+    "description": "An adjustable ward bed designed for patient comfort and safer handling for care teams. Mattress and accessory options are quoted alongside.",
+    "specs": [
+      {
+        "label": "Functions",
+        "value": "3 electric (back, knee, height)"
+      },
+      {
+        "label": "Safe load",
+        "value": "220 kg"
+      },
+      {
+        "label": "Rails",
+        "value": "Collapsible aluminium"
+      }
+    ],
+    "uses": [
+      "General wards",
+      "Private rooms",
+      "Long-term care"
+    ],
+    "price": 980000,
+    "cost": 661500,
+    "stock": 31,
+    "minStock": 10,
+    "supplierId": "s_carelink",
+    "warrantyMonths": 24,
+    "status": "active",
+    "image": "/products/adjustable-hospital-bed.jpg",
+    "createdAt": "2025-10-14T18:11:00.000Z"
+  },
+  {
+    "id": "p_patient-transport-stretcher",
+    "slug": "patient-transport-stretcher",
+    "name": "Patient Transport Stretcher",
+    "sku": "HF-1333",
+    "category": "Hospital Furniture",
+    "brand": "CareLink",
+    "manufacturer": "CareLink Distribution",
+    "model": "TS-2",
+    "summary": "Mobile stretcher for safe transfers between departments.",
+    "description": "A mobile stretcher trolley for moving patients between emergency, imaging, theatre and ward areas.",
+    "specs": [
+      {
+        "label": "Height",
+        "value": "Hydraulic, 55–90 cm"
+      },
+      {
+        "label": "Safe load",
+        "value": "200 kg"
+      },
+      {
+        "label": "Castors",
+        "value": "150 mm, central locking"
+      }
+    ],
+    "uses": [
+      "Emergency departments",
+      "Theatre transfer",
+      "Imaging departments"
+    ],
+    "price": 640000,
+    "cost": 442500,
+    "stock": 12,
+    "minStock": 5,
+    "supplierId": "s_carelink",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/patient-transport-stretcher.jpg",
+    "createdAt": "2025-10-11T15:04:00.000Z"
+  },
+  {
+    "id": "p_stereo-microscope",
+    "slug": "stereo-microscope",
+    "name": "Stereo Microscope",
+    "sku": "LB-1370",
+    "category": "Laboratory Equipment",
+    "brand": "LabCore",
+    "manufacturer": "LabCore Instruments",
+    "model": "SZ-45",
+    "summary": "Bench microscope for routine laboratory examination.",
+    "description": "A bench-top stereo microscope for routine laboratory examination and teaching. Optics and illumination options are confirmed at quotation.",
+    "specs": [
+      {
+        "label": "Zoom",
+        "value": "0.7×–4.5×"
+      },
+      {
+        "label": "Eyepieces",
+        "value": "WF10×/22 mm"
+      },
+      {
+        "label": "Illumination",
+        "value": "LED, top and bottom"
+      }
+    ],
+    "uses": [
+      "Clinical laboratories",
+      "Teaching laboratories",
+      "Research settings"
+    ],
+    "price": 760000,
+    "cost": 529000,
+    "stock": 7,
+    "minStock": 4,
+    "supplierId": "s_labcore",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/stereo-microscope.jpg",
+    "createdAt": "2025-10-08T15:42:00.000Z"
+  },
+  {
+    "id": "p_benchtop-centrifuge",
+    "slug": "benchtop-centrifuge",
+    "name": "Benchtop Centrifuge",
+    "sku": "LB-1407",
+    "category": "Laboratory Equipment",
+    "brand": "LabCore",
+    "manufacturer": "LabCore Instruments",
+    "model": "CF-16",
+    "summary": "Compact centrifuge for routine sample preparation.",
+    "description": "A compact bench-top centrifuge for routine sample separation. Rotor type and capacity are matched to your laboratory's workload.",
+    "specs": [
+      {
+        "label": "Max speed",
+        "value": "16,000 rpm"
+      },
+      {
+        "label": "Capacity",
+        "value": "24 × 1.5/2.0 ml"
+      },
+      {
+        "label": "Timer",
+        "value": "1–99 min"
+      }
+    ],
+    "uses": [
+      "Clinical laboratories",
+      "Sample collection centres",
+      "Research laboratories"
+    ],
+    "price": 1650000,
+    "cost": 1084500,
+    "stock": 5,
+    "minStock": 3,
+    "supplierId": "s_labcore",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/benchtop-centrifuge.jpg",
+    "createdAt": "2025-10-05T15:42:00.000Z"
+  },
+  {
+    "id": "p_examination-gloves",
+    "slug": "examination-gloves",
+    "name": "Examination Gloves",
+    "sku": "MC-1444",
+    "category": "Medical Consumables",
+    "brand": "CareLink",
+    "manufacturer": "CareLink Distribution",
+    "model": "Nitrile, box of 100",
+    "summary": "Single-use gloves for examination and general clinical tasks.",
+    "description": "Single-use examination gloves supplied in bulk for wards, clinics and laboratories. Material and size ranges are available on request.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Nitrile, powder-free"
+      },
+      {
+        "label": "Sizes",
+        "value": "XS–XL"
+      },
+      {
+        "label": "Pack",
+        "value": "100 per box"
+      }
+    ],
+    "uses": [
+      "Wards and clinics",
+      "Laboratories",
+      "Infection prevention and control"
+    ],
+    "price": 14500,
+    "cost": 9500,
+    "stock": 420,
+    "minStock": 150,
+    "supplierId": "s_carelink",
+    "warrantyMonths": 0,
+    "status": "active",
+    "image": "/products/examination-gloves.jpg",
+    "createdAt": "2025-10-02T22:09:00.000Z"
+  },
+  {
+    "id": "p_face-masks-and-sample-collection-tubes",
+    "slug": "face-masks-and-sample-collection-tubes",
+    "name": "Face Masks & Sample Collection Tubes",
+    "sku": "MC-1481",
+    "category": "Medical Consumables",
+    "brand": "CareLink",
+    "manufacturer": "CareLink Distribution",
+    "model": "Combo pack",
+    "summary": "Routine protective and specimen-collection supplies.",
+    "description": "Everyday protective and specimen-collection consumables supplied to keep clinical areas and phlebotomy services stocked.",
+    "specs": [
+      {
+        "label": "Masks",
+        "value": "3-ply, box of 50"
+      },
+      {
+        "label": "Tubes",
+        "value": "EDTA / plain, 100 per rack"
+      }
+    ],
+    "uses": [
+      "Phlebotomy services",
+      "Outpatient clinics",
+      "Ward stock rooms"
+    ],
+    "price": 22000,
+    "cost": 15000,
+    "stock": 260,
+    "minStock": 120,
+    "supplierId": "s_carelink",
+    "warrantyMonths": 0,
+    "status": "active",
+    "image": "/products/face-masks-and-sample-collection-tubes.jpg",
+    "createdAt": "2025-09-29T23:27:00.000Z"
+  },
+  {
+    "id": "p_diagnostic-imaging-system",
+    "slug": "diagnostic-imaging-system",
+    "name": "Diagnostic Imaging System",
+    "sku": "IM-1518",
+    "category": "Imaging Equipment",
+    "brand": "Medira",
+    "manufacturer": "Medira Healthcare GmbH",
+    "model": "CT-64 Vista",
+    "summary": "Gantry-based imaging for hospitals and diagnostic centres.",
+    "description": "A gantry-based imaging system for hospital radiology departments and stand-alone diagnostic centres. Supply is scoped around your site, room and service requirements.",
+    "specs": [
+      {
+        "label": "Slices",
+        "value": "64"
+      },
+      {
+        "label": "Gantry bore",
+        "value": "70 cm"
+      },
+      {
+        "label": "Rotation",
+        "value": "0.35 s"
+      }
+    ],
+    "uses": [
+      "Radiology departments",
+      "Diagnostic centres",
+      "Speciality hospitals"
+    ],
+    "price": 165000000,
+    "cost": 115909000,
+    "stock": 1,
+    "minStock": 1,
+    "supplierId": "s_medira",
+    "warrantyMonths": 36,
+    "status": "active",
+    "image": "/products/diagnostic-imaging-system.jpg",
+    "createdAt": "2025-09-27T01:40:00.000Z"
+  },
+  {
+    "id": "p_compressor-nebuliser",
+    "slug": "compressor-nebuliser",
+    "name": "Compressor Nebuliser",
+    "sku": "RS-1555",
+    "category": "Respiratory Equipment",
+    "brand": "Vitalis",
+    "manufacturer": "Vitalis Medical Ltd",
+    "model": "NB-200",
+    "summary": "Aerosol therapy unit with mask and tubing.",
+    "description": "A compressor nebuliser for delivering aerosol therapy in clinical and home-care settings, supplied with mask and tubing.",
+    "specs": [
+      {
+        "label": "Particle size",
+        "value": "MMAD 3 µm"
+      },
+      {
+        "label": "Nebulisation rate",
+        "value": "≥0.2 ml/min"
+      },
+      {
+        "label": "Noise",
+        "value": "<55 dB"
+      }
+    ],
+    "uses": [
+      "Respiratory clinics",
+      "Paediatric and general wards",
+      "Home care"
+    ],
+    "price": 65000,
+    "cost": 47500,
+    "stock": 38,
+    "minStock": 15,
+    "supplierId": "s_vitalis",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/compressor-nebuliser.jpg",
+    "createdAt": "2025-09-23T21:43:00.000Z"
+  },
+  {
+    "id": "p_oxygen-flowmeter-and-regulator",
+    "slug": "oxygen-flowmeter-and-regulator",
+    "name": "Oxygen Flowmeter & Regulator",
+    "sku": "RS-1592",
+    "category": "Respiratory Equipment",
+    "brand": "Vitalis",
+    "manufacturer": "Vitalis Medical Ltd",
+    "model": "OF-15",
+    "summary": "Wall-outlet oxygen delivery for bedside therapy.",
+    "description": "A wall-outlet flowmeter and regulator for controlled bedside oxygen delivery from a piped medical gas supply.",
+    "specs": [
+      {
+        "label": "Range",
+        "value": "0–15 L/min"
+      },
+      {
+        "label": "Fitting",
+        "value": "BS / DISS wall outlet"
+      },
+      {
+        "label": "Humidifier",
+        "value": "Included"
+      }
+    ],
+    "uses": [
+      "General wards",
+      "Emergency departments",
+      "Recovery areas"
+    ],
+    "price": 95000,
+    "cost": 61500,
+    "stock": 44,
+    "minStock": 20,
+    "supplierId": "s_vitalis",
+    "warrantyMonths": 12,
+    "status": "active",
+    "image": "/products/oxygen-flowmeter-and-regulator.jpg",
+    "createdAt": "2025-09-21T00:40:00.000Z"
+  },
+  {
+    "id": "p_anaesthesia-workstation",
+    "slug": "anaesthesia-workstation",
+    "name": "Anaesthesia Workstation",
+    "sku": "RS-1629",
+    "category": "Respiratory Equipment",
+    "brand": "Medira",
+    "manufacturer": "Medira Healthcare GmbH",
+    "model": "AW-7",
+    "summary": "Integrated anaesthesia delivery and ventilation for theatres.",
+    "description": "An integrated workstation combining anaesthesia delivery, ventilation and monitoring for operating theatres.",
+    "specs": [
+      {
+        "label": "Ventilation",
+        "value": "VCV, PCV, SIMV, PSV"
+      },
+      {
+        "label": "Vaporisers",
+        "value": "2 mounts"
+      },
+      {
+        "label": "Display",
+        "value": "15\" touchscreen"
+      }
+    ],
+    "uses": [
+      "Operating theatres",
+      "Day-surgery units",
+      "Procedure suites"
+    ],
+    "price": 26000000,
+    "cost": 16667500,
+    "stock": 2,
+    "minStock": 1,
+    "supplierId": "s_medira",
+    "warrantyMonths": 24,
+    "status": "active",
+    "image": "/products/anaesthesia-workstation.jpg",
+    "createdAt": "2025-09-17T18:09:00.000Z"
+  }
+]

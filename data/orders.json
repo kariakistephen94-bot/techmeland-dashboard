@@ -1,0 +1,4355 @@
+[
+  {
+    "id": "o_1042",
+    "number": "ORD-1042",
+    "customerId": "c_022",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 17,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 4,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 6845000,
+    "discount": 0,
+    "total": 6845000,
+    "status": "delivered",
+    "createdAt": "2026-01-09T00:25:00.000Z",
+    "invoice": {
+      "number": "INV-1042",
+      "issuedAt": "2026-01-09T00:25:00.000Z",
+      "dueDate": "2026-02-08",
+      "status": "partial",
+      "amountPaid": 2319000
+    }
+  },
+  {
+    "id": "o_1047",
+    "number": "ORD-1047",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 19,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 1615000,
+    "discount": 0,
+    "total": 1615000,
+    "status": "delivered",
+    "createdAt": "2026-01-12T01:06:00.000Z",
+    "invoice": {
+      "number": "INV-1047",
+      "issuedAt": "2026-01-12T01:06:00.000Z",
+      "dueDate": "2026-02-11",
+      "status": "paid",
+      "amountPaid": 1615000
+    }
+  },
+  {
+    "id": "o_1049",
+    "number": "ORD-1049",
+    "customerId": "c_012",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 6,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 8100000,
+    "discount": 0,
+    "total": 8100000,
+    "status": "delivered",
+    "createdAt": "2026-01-14T17:14:00.000Z",
+    "invoice": {
+      "number": "INV-1049",
+      "issuedAt": "2026-01-14T17:14:00.000Z",
+      "dueDate": "2026-02-13",
+      "status": "paid",
+      "amountPaid": 8100000
+    }
+  },
+  {
+    "id": "o_1043",
+    "number": "ORD-1043",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 92,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 86,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 10021000,
+    "discount": 501000,
+    "total": 9520000,
+    "status": "delivered",
+    "createdAt": "2026-01-14T22:54:00.000Z",
+    "invoice": {
+      "number": "INV-1043",
+      "issuedAt": "2026-01-14T22:54:00.000Z",
+      "dueDate": "2026-02-13",
+      "status": "paid",
+      "amountPaid": 9520000
+    }
+  },
+  {
+    "id": "o_1041",
+    "number": "ORD-1041",
+    "customerId": "c_031",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 21,
+        "unitPrice": 95000
+      },
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 5,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 10245000,
+    "discount": 512000,
+    "total": 9733000,
+    "status": "delivered",
+    "createdAt": "2026-01-16T19:51:00.000Z",
+    "invoice": {
+      "number": "INV-1041",
+      "issuedAt": "2026-01-16T19:51:00.000Z",
+      "dueDate": "2026-02-15",
+      "status": "paid",
+      "amountPaid": 9733000
+    }
+  },
+  {
+    "id": "o_1044",
+    "number": "ORD-1044",
+    "customerId": "c_010",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 1,
+        "unitPrice": 640000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 30,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1075000,
+    "discount": 0,
+    "total": 1075000,
+    "status": "delivered",
+    "createdAt": "2026-01-19T23:42:00.000Z",
+    "invoice": {
+      "number": "INV-1044",
+      "issuedAt": "2026-01-19T23:42:00.000Z",
+      "dueDate": "2026-02-18",
+      "status": "paid",
+      "amountPaid": 1075000
+    }
+  },
+  {
+    "id": "o_1045",
+    "number": "ORD-1045",
+    "customerId": "c_025",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 20,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 1700000,
+    "discount": 0,
+    "total": 1700000,
+    "status": "delivered",
+    "createdAt": "2026-01-20T01:04:00.000Z",
+    "invoice": {
+      "number": "INV-1045",
+      "issuedAt": "2026-01-20T01:04:00.000Z",
+      "dueDate": "2026-02-19",
+      "status": "paid",
+      "amountPaid": 1700000
+    }
+  },
+  {
+    "id": "o_1048",
+    "number": "ORD-1048",
+    "customerId": "c_030",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 2,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 3300000,
+    "discount": 0,
+    "total": 3300000,
+    "status": "delivered",
+    "createdAt": "2026-01-21T19:06:00.000Z",
+    "invoice": {
+      "number": "INV-1048",
+      "issuedAt": "2026-01-21T19:06:00.000Z",
+      "dueDate": "2026-02-20",
+      "status": "paid",
+      "amountPaid": 3300000
+    }
+  },
+  {
+    "id": "o_1046",
+    "number": "ORD-1046",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 2760000,
+    "discount": 0,
+    "total": 2760000,
+    "status": "delivered",
+    "createdAt": "2026-01-29T18:48:00.000Z",
+    "invoice": {
+      "number": "INV-1046",
+      "issuedAt": "2026-01-29T18:48:00.000Z",
+      "dueDate": "2026-02-28",
+      "status": "paid",
+      "amountPaid": 2760000
+    }
+  },
+  {
+    "id": "o_1040",
+    "number": "ORD-1040",
+    "customerId": "c_016",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_surgical-instrument-set",
+        "name": "Surgical Instrument Set",
+        "sku": "SG-1222",
+        "qty": 7,
+        "unitPrice": 420000
+      }
+    ],
+    "subtotal": 2940000,
+    "discount": 0,
+    "total": 2940000,
+    "status": "delivered",
+    "createdAt": "2026-01-31T22:41:00.000Z",
+    "invoice": {
+      "number": "INV-1040",
+      "issuedAt": "2026-01-31T22:41:00.000Z",
+      "dueDate": "2026-03-02",
+      "status": "paid",
+      "amountPaid": 2940000
+    }
+  },
+  {
+    "id": "o_1053",
+    "number": "ORD-1053",
+    "customerId": "c_035",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 4,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 4600000,
+    "discount": 0,
+    "total": 4600000,
+    "status": "delivered",
+    "createdAt": "2026-02-03T16:20:00.000Z",
+    "invoice": {
+      "number": "INV-1053",
+      "issuedAt": "2026-02-03T16:20:00.000Z",
+      "dueDate": "2026-03-05",
+      "status": "paid",
+      "amountPaid": 4600000
+    }
+  },
+  {
+    "id": "o_1051",
+    "number": "ORD-1051",
+    "customerId": "c_027",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 23,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 106,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 4923000,
+    "discount": 0,
+    "total": 4923000,
+    "status": "delivered",
+    "createdAt": "2026-02-03T19:55:00.000Z",
+    "invoice": {
+      "number": "INV-1051",
+      "issuedAt": "2026-02-03T19:55:00.000Z",
+      "dueDate": "2026-03-05",
+      "status": "paid",
+      "amountPaid": 4923000
+    }
+  },
+  {
+    "id": "o_1057",
+    "number": "ORD-1057",
+    "customerId": "c_036",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 35,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 12,
+        "unitPrice": 95000
+      }
+    ],
+    "subtotal": 4670000,
+    "discount": 0,
+    "total": 4670000,
+    "status": "delivered",
+    "createdAt": "2026-02-12T01:24:00.000Z",
+    "invoice": {
+      "number": "INV-1057",
+      "issuedAt": "2026-02-12T01:24:00.000Z",
+      "dueDate": "2026-03-14",
+      "status": "paid",
+      "amountPaid": 4670000
+    }
+  },
+  {
+    "id": "o_1055",
+    "number": "ORD-1055",
+    "customerId": "c_018",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 102,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_stereo-microscope",
+        "name": "Stereo Microscope",
+        "sku": "LB-1370",
+        "qty": 6,
+        "unitPrice": 760000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 8799000,
+    "discount": 0,
+    "total": 8799000,
+    "status": "delivered",
+    "createdAt": "2026-02-13T20:30:00.000Z",
+    "invoice": {
+      "number": "INV-1055",
+      "issuedAt": "2026-02-13T20:30:00.000Z",
+      "dueDate": "2026-03-15",
+      "status": "paid",
+      "amountPaid": 8799000
+    }
+  },
+  {
+    "id": "o_1050",
+    "number": "ORD-1050",
+    "customerId": "c_003",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 4,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 29,
+        "unitPrice": 95000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 61,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 8383000,
+    "discount": 0,
+    "total": 8383000,
+    "status": "delivered",
+    "createdAt": "2026-02-14T19:18:00.000Z",
+    "invoice": {
+      "number": "INV-1050",
+      "issuedAt": "2026-02-14T19:18:00.000Z",
+      "dueDate": "2026-03-16",
+      "status": "paid",
+      "amountPaid": 8383000
+    }
+  },
+  {
+    "id": "o_1054",
+    "number": "ORD-1054",
+    "customerId": "c_017",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 87,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 2,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 4736000,
+    "discount": 0,
+    "total": 4736000,
+    "status": "delivered",
+    "createdAt": "2026-02-16T01:29:00.000Z",
+    "invoice": {
+      "number": "INV-1054",
+      "issuedAt": "2026-02-16T01:29:00.000Z",
+      "dueDate": "2026-03-18",
+      "status": "paid",
+      "amountPaid": 4736000
+    }
+  },
+  {
+    "id": "o_1052",
+    "number": "ORD-1052",
+    "customerId": "c_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 3,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 5030000,
+    "discount": 0,
+    "total": 5030000,
+    "status": "delivered",
+    "createdAt": "2026-02-21T21:16:00.000Z",
+    "invoice": {
+      "number": "INV-1052",
+      "issuedAt": "2026-02-21T21:16:00.000Z",
+      "dueDate": "2026-03-23",
+      "status": "paid",
+      "amountPaid": 5030000
+    }
+  },
+  {
+    "id": "o_1056",
+    "number": "ORD-1056",
+    "customerId": "c_032",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 4,
+        "unitPrice": 1150000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 27,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 6355000,
+    "discount": 0,
+    "total": 6355000,
+    "status": "delivered",
+    "createdAt": "2026-02-23T18:41:00.000Z",
+    "invoice": {
+      "number": "INV-1056",
+      "issuedAt": "2026-02-23T18:41:00.000Z",
+      "dueDate": "2026-03-25",
+      "status": "paid",
+      "amountPaid": 6355000
+    }
+  },
+  {
+    "id": "o_1063",
+    "number": "ORD-1063",
+    "customerId": "c_018",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 103,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 3,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 6,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 15443500,
+    "discount": 772000,
+    "total": 14671500,
+    "status": "delivered",
+    "createdAt": "2026-03-07T00:56:00.000Z",
+    "invoice": {
+      "number": "INV-1063",
+      "issuedAt": "2026-03-07T00:56:00.000Z",
+      "dueDate": "2026-04-06",
+      "status": "paid",
+      "amountPaid": 14671500
+    }
+  },
+  {
+    "id": "o_1061",
+    "number": "ORD-1061",
+    "customerId": "c_028",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 6,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 8100000,
+    "discount": 0,
+    "total": 8100000,
+    "status": "delivered",
+    "createdAt": "2026-03-14T19:56:00.000Z",
+    "invoice": {
+      "number": "INV-1061",
+      "issuedAt": "2026-03-14T19:56:00.000Z",
+      "dueDate": "2026-04-13",
+      "status": "paid",
+      "amountPaid": 8100000
+    }
+  },
+  {
+    "id": "o_1059",
+    "number": "ORD-1059",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 6,
+        "unitPrice": 1150000
+      },
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 31,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 9,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 8167000,
+    "discount": 0,
+    "total": 8167000,
+    "status": "delivered",
+    "createdAt": "2026-03-20T20:50:00.000Z",
+    "invoice": {
+      "number": "INV-1059",
+      "issuedAt": "2026-03-20T20:50:00.000Z",
+      "dueDate": "2026-04-19",
+      "status": "paid",
+      "amountPaid": 8167000
+    }
+  },
+  {
+    "id": "o_1058",
+    "number": "ORD-1058",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 5,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 8250000,
+    "discount": 0,
+    "total": 8250000,
+    "status": "delivered",
+    "createdAt": "2026-03-22T01:07:00.000Z",
+    "invoice": {
+      "number": "INV-1058",
+      "issuedAt": "2026-03-22T01:07:00.000Z",
+      "dueDate": "2026-04-21",
+      "status": "paid",
+      "amountPaid": 8250000
+    }
+  },
+  {
+    "id": "o_1060",
+    "number": "ORD-1060",
+    "customerId": "c_003",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 6,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 38,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 21,
+        "unitPrice": 22000
+      }
+    ],
+    "subtotal": 9626000,
+    "discount": 0,
+    "total": 9626000,
+    "status": "delivered",
+    "createdAt": "2026-03-24T21:17:00.000Z",
+    "invoice": {
+      "number": "INV-1060",
+      "issuedAt": "2026-03-24T21:17:00.000Z",
+      "dueDate": "2026-04-23",
+      "status": "paid",
+      "amountPaid": 9626000
+    }
+  },
+  {
+    "id": "o_1062",
+    "number": "ORD-1062",
+    "customerId": "c_003",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 76,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1102000,
+    "discount": 0,
+    "total": 1102000,
+    "status": "delivered",
+    "createdAt": "2026-03-28T22:37:00.000Z",
+    "invoice": {
+      "number": "INV-1062",
+      "issuedAt": "2026-03-28T22:37:00.000Z",
+      "dueDate": "2026-04-27",
+      "status": "paid",
+      "amountPaid": 1102000
+    }
+  },
+  {
+    "id": "o_1076",
+    "number": "ORD-1076",
+    "customerId": "c_023",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 2,
+        "unitPrice": 980000
+      }
+    ],
+    "subtotal": 1960000,
+    "discount": 0,
+    "total": 1960000,
+    "status": "delivered",
+    "createdAt": "2026-04-01T19:53:00.000Z",
+    "invoice": {
+      "number": "INV-1076",
+      "issuedAt": "2026-04-01T19:53:00.000Z",
+      "dueDate": "2026-05-01",
+      "status": "paid",
+      "amountPaid": 1960000
+    }
+  },
+  {
+    "id": "o_1069",
+    "number": "ORD-1069",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 36,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 7542000,
+    "discount": 0,
+    "total": 7542000,
+    "status": "delivered",
+    "createdAt": "2026-04-02T16:23:00.000Z",
+    "invoice": {
+      "number": "INV-1069",
+      "issuedAt": "2026-04-02T16:23:00.000Z",
+      "dueDate": "2026-05-02",
+      "status": "paid",
+      "amountPaid": 7542000
+    }
+  },
+  {
+    "id": "o_1074",
+    "number": "ORD-1074",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 1380000,
+    "discount": 0,
+    "total": 1380000,
+    "status": "delivered",
+    "createdAt": "2026-04-03T20:52:00.000Z",
+    "invoice": {
+      "number": "INV-1074",
+      "issuedAt": "2026-04-03T20:52:00.000Z",
+      "dueDate": "2026-05-03",
+      "status": "paid",
+      "amountPaid": 1380000
+    }
+  },
+  {
+    "id": "o_1071",
+    "number": "ORD-1071",
+    "customerId": "c_034",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 85,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 8962500,
+    "discount": 0,
+    "total": 8962500,
+    "status": "delivered",
+    "createdAt": "2026-04-03T21:42:00.000Z",
+    "invoice": {
+      "number": "INV-1071",
+      "issuedAt": "2026-04-03T21:42:00.000Z",
+      "dueDate": "2026-05-03",
+      "status": "paid",
+      "amountPaid": 8962500
+    }
+  },
+  {
+    "id": "o_1073",
+    "number": "ORD-1073",
+    "customerId": "c_011",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 68,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 3,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 3974000,
+    "discount": 0,
+    "total": 3974000,
+    "status": "delivered",
+    "createdAt": "2026-04-05T23:13:00.000Z",
+    "invoice": {
+      "number": "INV-1073",
+      "issuedAt": "2026-04-05T23:13:00.000Z",
+      "dueDate": "2026-05-05",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1066",
+    "number": "ORD-1066",
+    "customerId": "c_024",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 1380000,
+    "discount": 0,
+    "total": 1380000,
+    "status": "delivered",
+    "createdAt": "2026-04-07T00:53:00.000Z",
+    "invoice": {
+      "number": "INV-1066",
+      "issuedAt": "2026-04-07T00:53:00.000Z",
+      "dueDate": "2026-05-07",
+      "status": "paid",
+      "amountPaid": 1380000
+    }
+  },
+  {
+    "id": "o_1070",
+    "number": "ORD-1070",
+    "customerId": "c_028",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 1,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 1350000,
+    "discount": 0,
+    "total": 1350000,
+    "status": "delivered",
+    "createdAt": "2026-04-12T18:07:00.000Z",
+    "invoice": {
+      "number": "INV-1070",
+      "issuedAt": "2026-04-12T18:07:00.000Z",
+      "dueDate": "2026-05-12",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1072",
+    "number": "ORD-1072",
+    "customerId": "c_026",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 3,
+        "unitPrice": 640000
+      }
+    ],
+    "subtotal": 1920000,
+    "discount": 0,
+    "total": 1920000,
+    "status": "delivered",
+    "createdAt": "2026-04-12T19:50:00.000Z",
+    "invoice": {
+      "number": "INV-1072",
+      "issuedAt": "2026-04-12T19:50:00.000Z",
+      "dueDate": "2026-05-12",
+      "status": "paid",
+      "amountPaid": 1920000
+    }
+  },
+  {
+    "id": "o_1064",
+    "number": "ORD-1064",
+    "customerId": "c_032",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 15,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 1,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 5,
+        "unitPrice": 980000
+      }
+    ],
+    "subtotal": 7525000,
+    "discount": 0,
+    "total": 7525000,
+    "status": "delivered",
+    "createdAt": "2026-04-12T21:07:00.000Z",
+    "invoice": {
+      "number": "INV-1064",
+      "issuedAt": "2026-04-12T21:07:00.000Z",
+      "dueDate": "2026-05-12",
+      "status": "paid",
+      "amountPaid": 7525000
+    }
+  },
+  {
+    "id": "o_1077",
+    "number": "ORD-1077",
+    "customerId": "c_015",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 114,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1653000,
+    "discount": 0,
+    "total": 1653000,
+    "status": "delivered",
+    "createdAt": "2026-04-13T20:40:00.000Z",
+    "invoice": {
+      "number": "INV-1077",
+      "issuedAt": "2026-04-13T20:40:00.000Z",
+      "dueDate": "2026-05-13",
+      "status": "paid",
+      "amountPaid": 1653000
+    }
+  },
+  {
+    "id": "o_1078",
+    "number": "ORD-1078",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 102,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 1,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 3394000,
+    "discount": 0,
+    "total": 3394000,
+    "status": "delivered",
+    "createdAt": "2026-04-13T22:46:00.000Z",
+    "invoice": {
+      "number": "INV-1078",
+      "issuedAt": "2026-04-13T22:46:00.000Z",
+      "dueDate": "2026-05-13",
+      "status": "paid",
+      "amountPaid": 3394000
+    }
+  },
+  {
+    "id": "o_1065",
+    "number": "ORD-1065",
+    "customerId": "c_033",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 95,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1377500,
+    "discount": 0,
+    "total": 1377500,
+    "status": "delivered",
+    "createdAt": "2026-04-14T20:39:00.000Z",
+    "invoice": {
+      "number": "INV-1065",
+      "issuedAt": "2026-04-14T20:39:00.000Z",
+      "dueDate": "2026-05-14",
+      "status": "paid",
+      "amountPaid": 1377500
+    }
+  },
+  {
+    "id": "o_1075",
+    "number": "ORD-1075",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 3,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 2070000,
+    "discount": 0,
+    "total": 2070000,
+    "status": "delivered",
+    "createdAt": "2026-04-17T00:43:00.000Z",
+    "invoice": {
+      "number": "INV-1075",
+      "issuedAt": "2026-04-17T00:43:00.000Z",
+      "dueDate": "2026-05-17",
+      "status": "paid",
+      "amountPaid": 2070000
+    }
+  },
+  {
+    "id": "o_1068",
+    "number": "ORD-1068",
+    "customerId": "c_024",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 118,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 9,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 3181000,
+    "discount": 0,
+    "total": 3181000,
+    "status": "delivered",
+    "createdAt": "2026-04-24T23:09:00.000Z",
+    "invoice": {
+      "number": "INV-1068",
+      "issuedAt": "2026-04-24T23:09:00.000Z",
+      "dueDate": "2026-05-24",
+      "status": "paid",
+      "amountPaid": 3181000
+    }
+  },
+  {
+    "id": "o_1067",
+    "number": "ORD-1067",
+    "customerId": "c_015",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 3,
+        "unitPrice": 640000
+      },
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 114,
+        "unitPrice": 22000
+      }
+    ],
+    "subtotal": 4428000,
+    "discount": 0,
+    "total": 4428000,
+    "status": "delivered",
+    "createdAt": "2026-04-25T20:50:00.000Z",
+    "invoice": {
+      "number": "INV-1067",
+      "issuedAt": "2026-04-25T20:50:00.000Z",
+      "dueDate": "2026-05-25",
+      "status": "paid",
+      "amountPaid": 4428000
+    }
+  },
+  {
+    "id": "o_1093",
+    "number": "ORD-1093",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 6,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 23,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 6,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 14195000,
+    "discount": 710000,
+    "total": 13485000,
+    "status": "delivered",
+    "createdAt": "2026-05-03T22:26:00.000Z",
+    "invoice": {
+      "number": "INV-1093",
+      "issuedAt": "2026-05-03T22:26:00.000Z",
+      "dueDate": "2026-06-02",
+      "status": "paid",
+      "amountPaid": 13485000
+    }
+  },
+  {
+    "id": "o_1081",
+    "number": "ORD-1081",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 3,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 6,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 9840000,
+    "discount": 0,
+    "total": 9840000,
+    "status": "cancelled",
+    "createdAt": "2026-05-04T01:58:00.000Z",
+    "invoice": {
+      "number": "INV-1081",
+      "issuedAt": "2026-05-04T01:58:00.000Z",
+      "dueDate": "2026-06-03",
+      "status": "void",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1083",
+    "number": "ORD-1083",
+    "customerId": "c_027",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 6,
+        "unitPrice": 1150000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 59,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 8552000,
+    "discount": 0,
+    "total": 8552000,
+    "status": "delivered",
+    "createdAt": "2026-05-07T00:47:00.000Z",
+    "invoice": {
+      "number": "INV-1083",
+      "issuedAt": "2026-05-07T00:47:00.000Z",
+      "dueDate": "2026-06-06",
+      "status": "paid",
+      "amountPaid": 8552000
+    }
+  },
+  {
+    "id": "o_1090",
+    "number": "ORD-1090",
+    "customerId": "c_015",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 41,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 1148000,
+    "discount": 0,
+    "total": 1148000,
+    "status": "delivered",
+    "createdAt": "2026-05-08T21:25:00.000Z",
+    "invoice": {
+      "number": "INV-1090",
+      "issuedAt": "2026-05-08T21:25:00.000Z",
+      "dueDate": "2026-06-07",
+      "status": "paid",
+      "amountPaid": 1148000
+    }
+  },
+  {
+    "id": "o_1088",
+    "number": "ORD-1088",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 83,
+        "unitPrice": 22000
+      }
+    ],
+    "subtotal": 1826000,
+    "discount": 0,
+    "total": 1826000,
+    "status": "delivered",
+    "createdAt": "2026-05-08T23:18:00.000Z",
+    "invoice": {
+      "number": "INV-1088",
+      "issuedAt": "2026-05-08T23:18:00.000Z",
+      "dueDate": "2026-06-07",
+      "status": "paid",
+      "amountPaid": 1826000
+    }
+  },
+  {
+    "id": "o_1079",
+    "number": "ORD-1079",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 97,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 2716000,
+    "discount": 0,
+    "total": 2716000,
+    "status": "delivered",
+    "createdAt": "2026-05-10T23:07:00.000Z",
+    "invoice": {
+      "number": "INV-1079",
+      "issuedAt": "2026-05-10T23:07:00.000Z",
+      "dueDate": "2026-06-09",
+      "status": "paid",
+      "amountPaid": 2716000
+    }
+  },
+  {
+    "id": "o_1085",
+    "number": "ORD-1085",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 30,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 1,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 3240000,
+    "discount": 0,
+    "total": 3240000,
+    "status": "delivered",
+    "createdAt": "2026-05-12T19:27:00.000Z",
+    "invoice": {
+      "number": "INV-1085",
+      "issuedAt": "2026-05-12T19:27:00.000Z",
+      "dueDate": "2026-06-11",
+      "status": "paid",
+      "amountPaid": 3240000
+    }
+  },
+  {
+    "id": "o_1091",
+    "number": "ORD-1091",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 37,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 10,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 2666000,
+    "discount": 0,
+    "total": 2666000,
+    "status": "delivered",
+    "createdAt": "2026-05-12T19:53:00.000Z",
+    "invoice": {
+      "number": "INV-1091",
+      "issuedAt": "2026-05-12T19:53:00.000Z",
+      "dueDate": "2026-06-11",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1092",
+    "number": "ORD-1092",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 5,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 3450000,
+    "discount": 0,
+    "total": 3450000,
+    "status": "delivered",
+    "createdAt": "2026-05-12T21:11:00.000Z",
+    "invoice": {
+      "number": "INV-1092",
+      "issuedAt": "2026-05-12T21:11:00.000Z",
+      "dueDate": "2026-06-11",
+      "status": "paid",
+      "amountPaid": 3450000
+    }
+  },
+  {
+    "id": "o_1080",
+    "number": "ORD-1080",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 23,
+        "unitPrice": 95000
+      }
+    ],
+    "subtotal": 3565000,
+    "discount": 0,
+    "total": 3565000,
+    "status": "delivered",
+    "createdAt": "2026-05-13T18:09:00.000Z",
+    "invoice": {
+      "number": "INV-1080",
+      "issuedAt": "2026-05-13T18:09:00.000Z",
+      "dueDate": "2026-06-12",
+      "status": "paid",
+      "amountPaid": 3565000
+    }
+  },
+  {
+    "id": "o_1082",
+    "number": "ORD-1082",
+    "customerId": "c_022",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_stereo-microscope",
+        "name": "Stereo Microscope",
+        "sku": "LB-1370",
+        "qty": 1,
+        "unitPrice": 760000
+      }
+    ],
+    "subtotal": 760000,
+    "discount": 0,
+    "total": 760000,
+    "status": "delivered",
+    "createdAt": "2026-05-18T01:58:00.000Z",
+    "invoice": {
+      "number": "INV-1082",
+      "issuedAt": "2026-05-18T01:58:00.000Z",
+      "dueDate": "2026-06-17",
+      "status": "paid",
+      "amountPaid": 760000
+    }
+  },
+  {
+    "id": "o_1087",
+    "number": "ORD-1087",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 1,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 1150000,
+    "discount": 0,
+    "total": 1150000,
+    "status": "delivered",
+    "createdAt": "2026-05-18T23:54:00.000Z",
+    "invoice": {
+      "number": "INV-1087",
+      "issuedAt": "2026-05-18T23:54:00.000Z",
+      "dueDate": "2026-06-17",
+      "status": "paid",
+      "amountPaid": 1150000
+    }
+  },
+  {
+    "id": "o_1084",
+    "number": "ORD-1084",
+    "customerId": "c_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 96,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 2688000,
+    "discount": 0,
+    "total": 2688000,
+    "status": "delivered",
+    "createdAt": "2026-05-20T17:31:00.000Z",
+    "invoice": {
+      "number": "INV-1084",
+      "issuedAt": "2026-05-20T17:31:00.000Z",
+      "dueDate": "2026-06-19",
+      "status": "paid",
+      "amountPaid": 2688000
+    }
+  },
+  {
+    "id": "o_1086",
+    "number": "ORD-1086",
+    "customerId": "c_028",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 2,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 2300000,
+    "discount": 0,
+    "total": 2300000,
+    "status": "delivered",
+    "createdAt": "2026-05-30T18:51:00.000Z",
+    "invoice": {
+      "number": "INV-1086",
+      "issuedAt": "2026-05-30T18:51:00.000Z",
+      "dueDate": "2026-06-29",
+      "status": "paid",
+      "amountPaid": 2300000
+    }
+  },
+  {
+    "id": "o_1089",
+    "number": "ORD-1089",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 104,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1508000,
+    "discount": 0,
+    "total": 1508000,
+    "status": "delivered",
+    "createdAt": "2026-05-30T22:23:00.000Z",
+    "invoice": {
+      "number": "INV-1089",
+      "issuedAt": "2026-05-30T22:23:00.000Z",
+      "dueDate": "2026-06-29",
+      "status": "paid",
+      "amountPaid": 1508000
+    }
+  },
+  {
+    "id": "o_1096",
+    "number": "ORD-1096",
+    "customerId": "c_003",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 5,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 5750000,
+    "discount": 0,
+    "total": 5750000,
+    "status": "delivered",
+    "createdAt": "2026-06-03T00:27:00.000Z",
+    "invoice": {
+      "number": "INV-1096",
+      "issuedAt": "2026-06-03T00:27:00.000Z",
+      "dueDate": "2026-07-03",
+      "status": "paid",
+      "amountPaid": 5750000
+    }
+  },
+  {
+    "id": "o_1102",
+    "number": "ORD-1102",
+    "customerId": "c_022",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 6750000,
+    "discount": 0,
+    "total": 6750000,
+    "status": "delivered",
+    "createdAt": "2026-06-03T21:59:00.000Z",
+    "invoice": {
+      "number": "INV-1102",
+      "issuedAt": "2026-06-03T21:59:00.000Z",
+      "dueDate": "2026-07-03",
+      "status": "paid",
+      "amountPaid": 6750000
+    }
+  },
+  {
+    "id": "o_1098",
+    "number": "ORD-1098",
+    "customerId": "c_010",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 55,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 15,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 2185000,
+    "discount": 0,
+    "total": 2185000,
+    "status": "delivered",
+    "createdAt": "2026-06-05T18:50:00.000Z",
+    "invoice": {
+      "number": "INV-1098",
+      "issuedAt": "2026-06-05T18:50:00.000Z",
+      "dueDate": "2026-07-05",
+      "status": "paid",
+      "amountPaid": 2185000
+    }
+  },
+  {
+    "id": "o_1107",
+    "number": "ORD-1107",
+    "customerId": "c_001",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 2,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 7,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 3755000,
+    "discount": 0,
+    "total": 3755000,
+    "status": "delivered",
+    "createdAt": "2026-06-05T22:56:00.000Z",
+    "invoice": {
+      "number": "INV-1107",
+      "issuedAt": "2026-06-05T22:56:00.000Z",
+      "dueDate": "2026-07-05",
+      "status": "paid",
+      "amountPaid": 3755000
+    }
+  },
+  {
+    "id": "o_1097",
+    "number": "ORD-1097",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 37,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 2416000,
+    "discount": 0,
+    "total": 2416000,
+    "status": "delivered",
+    "createdAt": "2026-06-06T17:06:00.000Z",
+    "invoice": {
+      "number": "INV-1097",
+      "issuedAt": "2026-06-06T17:06:00.000Z",
+      "dueDate": "2026-07-06",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1100",
+    "number": "ORD-1100",
+    "customerId": "c_020",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 64,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 4,
+        "unitPrice": 640000
+      }
+    ],
+    "subtotal": 4352000,
+    "discount": 0,
+    "total": 4352000,
+    "status": "delivered",
+    "createdAt": "2026-06-07T22:48:00.000Z",
+    "invoice": {
+      "number": "INV-1100",
+      "issuedAt": "2026-06-07T22:48:00.000Z",
+      "dueDate": "2026-07-07",
+      "status": "paid",
+      "amountPaid": 4352000
+    }
+  },
+  {
+    "id": "o_1099",
+    "number": "ORD-1099",
+    "customerId": "c_017",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 15,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 2255000,
+    "discount": 0,
+    "total": 2255000,
+    "status": "delivered",
+    "createdAt": "2026-06-08T18:41:00.000Z",
+    "invoice": {
+      "number": "INV-1099",
+      "issuedAt": "2026-06-08T18:41:00.000Z",
+      "dueDate": "2026-07-08",
+      "status": "paid",
+      "amountPaid": 2255000
+    }
+  },
+  {
+    "id": "o_1106",
+    "number": "ORD-1106",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 107,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 24,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 3111500,
+    "discount": 0,
+    "total": 3111500,
+    "status": "delivered",
+    "createdAt": "2026-06-09T01:48:00.000Z",
+    "invoice": {
+      "number": "INV-1106",
+      "issuedAt": "2026-06-09T01:48:00.000Z",
+      "dueDate": "2026-07-09",
+      "status": "paid",
+      "amountPaid": 3111500
+    }
+  },
+  {
+    "id": "o_1104",
+    "number": "ORD-1104",
+    "customerId": "c_033",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 6,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 7260000,
+    "discount": 0,
+    "total": 7260000,
+    "status": "delivered",
+    "createdAt": "2026-06-10T01:09:00.000Z",
+    "invoice": {
+      "number": "INV-1104",
+      "issuedAt": "2026-06-10T01:09:00.000Z",
+      "dueDate": "2026-07-10",
+      "status": "paid",
+      "amountPaid": 7260000
+    }
+  },
+  {
+    "id": "o_1095",
+    "number": "ORD-1095",
+    "customerId": "c_026",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 110,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 24,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 5015000,
+    "discount": 0,
+    "total": 5015000,
+    "status": "delivered",
+    "createdAt": "2026-06-15T00:09:00.000Z",
+    "invoice": {
+      "number": "INV-1095",
+      "issuedAt": "2026-06-15T00:09:00.000Z",
+      "dueDate": "2026-07-15",
+      "status": "paid",
+      "amountPaid": 5015000
+    }
+  },
+  {
+    "id": "o_1101",
+    "number": "ORD-1101",
+    "customerId": "c_027",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 36,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 25,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 107,
+        "unitPrice": 22000
+      }
+    ],
+    "subtotal": 3724500,
+    "discount": 0,
+    "total": 3724500,
+    "status": "delivered",
+    "createdAt": "2026-06-19T20:12:00.000Z",
+    "invoice": {
+      "number": "INV-1101",
+      "issuedAt": "2026-06-19T20:12:00.000Z",
+      "dueDate": "2026-07-19",
+      "status": "paid",
+      "amountPaid": 3724500
+    }
+  },
+  {
+    "id": "o_1094",
+    "number": "ORD-1094",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 2760000,
+    "discount": 0,
+    "total": 2760000,
+    "status": "delivered",
+    "createdAt": "2026-06-20T01:05:00.000Z",
+    "invoice": {
+      "number": "INV-1094",
+      "issuedAt": "2026-06-20T01:05:00.000Z",
+      "dueDate": "2026-07-20",
+      "status": "paid",
+      "amountPaid": 2760000
+    }
+  },
+  {
+    "id": "o_1103",
+    "number": "ORD-1103",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 1,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 24,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1038000,
+    "discount": 0,
+    "total": 1038000,
+    "status": "delivered",
+    "createdAt": "2026-06-22T23:33:00.000Z",
+    "invoice": {
+      "number": "INV-1103",
+      "issuedAt": "2026-06-22T23:33:00.000Z",
+      "dueDate": "2026-07-22",
+      "status": "partial",
+      "amountPaid": 563000
+    }
+  },
+  {
+    "id": "o_1105",
+    "number": "ORD-1105",
+    "customerId": "c_024",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 6,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 6900000,
+    "discount": 0,
+    "total": 6900000,
+    "status": "delivered",
+    "createdAt": "2026-06-26T19:53:00.000Z",
+    "invoice": {
+      "number": "INV-1105",
+      "issuedAt": "2026-06-26T19:53:00.000Z",
+      "dueDate": "2026-07-26",
+      "status": "paid",
+      "amountPaid": 6900000
+    }
+  },
+  {
+    "id": "o_1113",
+    "number": "ORD-1113",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_anaesthesia-workstation",
+        "name": "Anaesthesia Workstation",
+        "sku": "RS-1629",
+        "qty": 1,
+        "unitPrice": 26000000
+      }
+    ],
+    "subtotal": 26000000,
+    "discount": 1300000,
+    "total": 24700000,
+    "status": "cancelled",
+    "createdAt": "2026-07-02T20:57:00.000Z",
+    "invoice": {
+      "number": "INV-1113",
+      "issuedAt": "2026-07-02T20:57:00.000Z",
+      "dueDate": "2026-08-01",
+      "status": "void",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1110",
+    "number": "ORD-1110",
+    "customerId": "c_016",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 3,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 4950000,
+    "discount": 0,
+    "total": 4950000,
+    "status": "delivered",
+    "createdAt": "2026-07-05T15:55:00.000Z",
+    "invoice": {
+      "number": "INV-1110",
+      "issuedAt": "2026-07-05T15:55:00.000Z",
+      "dueDate": "2026-08-04",
+      "status": "paid",
+      "amountPaid": 4950000
+    }
+  },
+  {
+    "id": "o_1109",
+    "number": "ORD-1109",
+    "customerId": "c_003",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 12,
+        "unitPrice": 95000
+      },
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 5,
+        "unitPrice": 980000
+      }
+    ],
+    "subtotal": 6040000,
+    "discount": 0,
+    "total": 6040000,
+    "status": "delivered",
+    "createdAt": "2026-07-14T01:25:00.000Z",
+    "invoice": {
+      "number": "INV-1109",
+      "issuedAt": "2026-07-14T01:25:00.000Z",
+      "dueDate": "2026-08-13",
+      "status": "paid",
+      "amountPaid": 6040000
+    }
+  },
+  {
+    "id": "o_1112",
+    "number": "ORD-1112",
+    "customerId": "c_031",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 43,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 623500,
+    "discount": 0,
+    "total": 623500,
+    "status": "delivered",
+    "createdAt": "2026-07-17T17:36:00.000Z",
+    "invoice": {
+      "number": "INV-1112",
+      "issuedAt": "2026-07-17T17:36:00.000Z",
+      "dueDate": "2026-08-16",
+      "status": "paid",
+      "amountPaid": 623500
+    }
+  },
+  {
+    "id": "o_1108",
+    "number": "ORD-1108",
+    "customerId": "c_001",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_surgical-instrument-set",
+        "name": "Surgical Instrument Set",
+        "sku": "SG-1222",
+        "qty": 23,
+        "unitPrice": 420000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 27,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 11415000,
+    "discount": 571000,
+    "total": 10844000,
+    "status": "delivered",
+    "createdAt": "2026-07-20T15:53:00.000Z",
+    "invoice": {
+      "number": "INV-1108",
+      "issuedAt": "2026-07-20T15:53:00.000Z",
+      "dueDate": "2026-08-19",
+      "status": "paid",
+      "amountPaid": 10844000
+    }
+  },
+  {
+    "id": "o_1114",
+    "number": "ORD-1114",
+    "customerId": "c_030",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 39,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 5,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 108,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 10674000,
+    "discount": 534000,
+    "total": 10140000,
+    "status": "delivered",
+    "createdAt": "2026-07-21T18:47:00.000Z",
+    "invoice": {
+      "number": "INV-1114",
+      "issuedAt": "2026-07-21T18:47:00.000Z",
+      "dueDate": "2026-08-20",
+      "status": "paid",
+      "amountPaid": 10140000
+    }
+  },
+  {
+    "id": "o_1115",
+    "number": "ORD-1115",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_ultrasound-imaging-system",
+        "name": "Ultrasound Imaging System",
+        "sku": "DX-1000",
+        "qty": 1,
+        "unitPrice": 18500000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 96,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 21188000,
+    "discount": 1059000,
+    "total": 20129000,
+    "status": "delivered",
+    "createdAt": "2026-07-26T21:30:00.000Z",
+    "invoice": {
+      "number": "INV-1115",
+      "issuedAt": "2026-07-26T21:30:00.000Z",
+      "dueDate": "2026-08-25",
+      "status": "paid",
+      "amountPaid": 20129000
+    }
+  },
+  {
+    "id": "o_1111",
+    "number": "ORD-1111",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 57,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 76,
+        "unitPrice": 22000
+      }
+    ],
+    "subtotal": 2498500,
+    "discount": 0,
+    "total": 2498500,
+    "status": "delivered",
+    "createdAt": "2026-07-27T18:01:00.000Z",
+    "invoice": {
+      "number": "INV-1111",
+      "issuedAt": "2026-07-27T18:01:00.000Z",
+      "dueDate": "2026-08-26",
+      "status": "paid",
+      "amountPaid": 2498500
+    }
+  },
+  {
+    "id": "o_1118",
+    "number": "ORD-1118",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 63,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_surgical-instrument-set",
+        "name": "Surgical Instrument Set",
+        "sku": "SG-1222",
+        "qty": 15,
+        "unitPrice": 420000
+      }
+    ],
+    "subtotal": 7686000,
+    "discount": 0,
+    "total": 7686000,
+    "status": "delivered",
+    "createdAt": "2026-08-03T01:59:00.000Z",
+    "invoice": {
+      "number": "INV-1118",
+      "issuedAt": "2026-08-03T01:59:00.000Z",
+      "dueDate": "2026-09-02",
+      "status": "paid",
+      "amountPaid": 7686000
+    }
+  },
+  {
+    "id": "o_1120",
+    "number": "ORD-1120",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 57,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 79,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 1,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 4391500,
+    "discount": 0,
+    "total": 4391500,
+    "status": "delivered",
+    "createdAt": "2026-08-05T21:40:00.000Z",
+    "invoice": {
+      "number": "INV-1120",
+      "issuedAt": "2026-08-05T21:40:00.000Z",
+      "dueDate": "2026-09-04",
+      "status": "paid",
+      "amountPaid": 4391500
+    }
+  },
+  {
+    "id": "o_1125",
+    "number": "ORD-1125",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 16,
+        "unitPrice": 65000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 76,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 3168000,
+    "discount": 0,
+    "total": 3168000,
+    "status": "delivered",
+    "createdAt": "2026-08-08T00:24:00.000Z",
+    "invoice": {
+      "number": "INV-1125",
+      "issuedAt": "2026-08-08T00:24:00.000Z",
+      "dueDate": "2026-09-07",
+      "status": "paid",
+      "amountPaid": 3168000
+    }
+  },
+  {
+    "id": "o_1117",
+    "number": "ORD-1117",
+    "customerId": "c_012",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 5,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 425000,
+    "discount": 0,
+    "total": 425000,
+    "status": "delivered",
+    "createdAt": "2026-08-08T15:54:00.000Z",
+    "invoice": {
+      "number": "INV-1117",
+      "issuedAt": "2026-08-08T15:54:00.000Z",
+      "dueDate": "2026-09-07",
+      "status": "paid",
+      "amountPaid": 425000
+    }
+  },
+  {
+    "id": "o_1127",
+    "number": "ORD-1127",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 16,
+        "unitPrice": 65000
+      },
+      {
+        "productId": "p_operating-table-and-surgical-light",
+        "name": "Operating Table & Surgical Light",
+        "sku": "SG-1259",
+        "qty": 1,
+        "unitPrice": 14200000
+      }
+    ],
+    "subtotal": 15240000,
+    "discount": 762000,
+    "total": 14478000,
+    "status": "delivered",
+    "createdAt": "2026-08-09T19:04:00.000Z",
+    "invoice": {
+      "number": "INV-1127",
+      "issuedAt": "2026-08-09T19:04:00.000Z",
+      "dueDate": "2026-09-08",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1123",
+    "number": "ORD-1123",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 2,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 6,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 7440000,
+    "discount": 0,
+    "total": 7440000,
+    "status": "delivered",
+    "createdAt": "2026-08-12T15:50:00.000Z",
+    "invoice": {
+      "number": "INV-1123",
+      "issuedAt": "2026-08-12T15:50:00.000Z",
+      "dueDate": "2026-09-11",
+      "status": "paid",
+      "amountPaid": 7440000
+    }
+  },
+  {
+    "id": "o_1126",
+    "number": "ORD-1126",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 8,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 3440000,
+    "discount": 0,
+    "total": 3440000,
+    "status": "delivered",
+    "createdAt": "2026-08-13T21:40:00.000Z",
+    "invoice": {
+      "number": "INV-1126",
+      "issuedAt": "2026-08-13T21:40:00.000Z",
+      "dueDate": "2026-09-12",
+      "status": "paid",
+      "amountPaid": 3440000
+    }
+  },
+  {
+    "id": "o_1122",
+    "number": "ORD-1122",
+    "customerId": "c_024",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 4,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 22,
+        "unitPrice": 95000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 9,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 9455000,
+    "discount": 0,
+    "total": 9455000,
+    "status": "delivered",
+    "createdAt": "2026-08-16T22:31:00.000Z",
+    "invoice": {
+      "number": "INV-1122",
+      "issuedAt": "2026-08-16T22:31:00.000Z",
+      "dueDate": "2026-09-15",
+      "status": "paid",
+      "amountPaid": 9455000
+    }
+  },
+  {
+    "id": "o_1116",
+    "number": "ORD-1116",
+    "customerId": "c_034",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 20,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 1700000,
+    "discount": 0,
+    "total": 1700000,
+    "status": "delivered",
+    "createdAt": "2026-08-22T16:25:00.000Z",
+    "invoice": {
+      "number": "INV-1116",
+      "issuedAt": "2026-08-22T16:25:00.000Z",
+      "dueDate": "2026-09-21",
+      "status": "paid",
+      "amountPaid": 1700000
+    }
+  },
+  {
+    "id": "o_1124",
+    "number": "ORD-1124",
+    "customerId": "c_001",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 104,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 1508000,
+    "discount": 0,
+    "total": 1508000,
+    "status": "delivered",
+    "createdAt": "2026-08-23T16:21:00.000Z",
+    "invoice": {
+      "number": "INV-1124",
+      "issuedAt": "2026-08-23T16:21:00.000Z",
+      "dueDate": "2026-09-22",
+      "status": "paid",
+      "amountPaid": 1508000
+    }
+  },
+  {
+    "id": "o_1119",
+    "number": "ORD-1119",
+    "customerId": "c_035",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 93,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 8796000,
+    "discount": 0,
+    "total": 8796000,
+    "status": "delivered",
+    "createdAt": "2026-08-24T17:57:00.000Z",
+    "invoice": {
+      "number": "INV-1119",
+      "issuedAt": "2026-08-24T17:57:00.000Z",
+      "dueDate": "2026-09-23",
+      "status": "paid",
+      "amountPaid": 8796000
+    }
+  },
+  {
+    "id": "o_1121",
+    "number": "ORD-1121",
+    "customerId": "c_023",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 34,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 3312000,
+    "discount": 0,
+    "total": 3312000,
+    "status": "delivered",
+    "createdAt": "2026-08-26T01:49:00.000Z",
+    "invoice": {
+      "number": "INV-1121",
+      "issuedAt": "2026-08-26T01:49:00.000Z",
+      "dueDate": "2026-09-25",
+      "status": "paid",
+      "amountPaid": 3312000
+    }
+  },
+  {
+    "id": "o_1128",
+    "number": "ORD-1128",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 6750000,
+    "discount": 0,
+    "total": 6750000,
+    "status": "cancelled",
+    "createdAt": "2026-09-01T20:12:00.000Z",
+    "invoice": {
+      "number": "INV-1128",
+      "issuedAt": "2026-09-01T20:12:00.000Z",
+      "dueDate": "2026-10-01",
+      "status": "void",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1131",
+    "number": "ORD-1131",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 84,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 14,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 2128000,
+    "discount": 0,
+    "total": 2128000,
+    "status": "delivered",
+    "createdAt": "2026-09-08T15:51:00.000Z",
+    "invoice": {
+      "number": "INV-1131",
+      "issuedAt": "2026-09-08T15:51:00.000Z",
+      "dueDate": "2026-10-08",
+      "status": "paid",
+      "amountPaid": 2128000
+    }
+  },
+  {
+    "id": "o_1133",
+    "number": "ORD-1133",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 6,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 4140000,
+    "discount": 0,
+    "total": 4140000,
+    "status": "delivered",
+    "createdAt": "2026-09-08T23:05:00.000Z",
+    "invoice": {
+      "number": "INV-1133",
+      "issuedAt": "2026-09-08T23:05:00.000Z",
+      "dueDate": "2026-10-08",
+      "status": "paid",
+      "amountPaid": 4140000
+    }
+  },
+  {
+    "id": "o_1134",
+    "number": "ORD-1134",
+    "customerId": "c_021",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 3,
+        "unitPrice": 640000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 29,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 25,
+        "unitPrice": 95000
+      }
+    ],
+    "subtotal": 4715500,
+    "discount": 0,
+    "total": 4715500,
+    "status": "delivered",
+    "createdAt": "2026-09-12T20:14:00.000Z",
+    "invoice": {
+      "number": "INV-1134",
+      "issuedAt": "2026-09-12T20:14:00.000Z",
+      "dueDate": "2026-10-12",
+      "status": "paid",
+      "amountPaid": 4715500
+    }
+  },
+  {
+    "id": "o_1135",
+    "number": "ORD-1135",
+    "customerId": "c_021",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 114,
+        "unitPrice": 22000
+      }
+    ],
+    "subtotal": 2508000,
+    "discount": 0,
+    "total": 2508000,
+    "status": "delivered",
+    "createdAt": "2026-09-12T21:08:00.000Z",
+    "invoice": {
+      "number": "INV-1135",
+      "issuedAt": "2026-09-12T21:08:00.000Z",
+      "dueDate": "2026-10-12",
+      "status": "paid",
+      "amountPaid": 2508000
+    }
+  },
+  {
+    "id": "o_1136",
+    "number": "ORD-1136",
+    "customerId": "c_030",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 58,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 2,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 3541000,
+    "discount": 0,
+    "total": 3541000,
+    "status": "delivered",
+    "createdAt": "2026-09-14T01:15:00.000Z",
+    "invoice": {
+      "number": "INV-1136",
+      "issuedAt": "2026-09-14T01:15:00.000Z",
+      "dueDate": "2026-10-14",
+      "status": "paid",
+      "amountPaid": 3541000
+    }
+  },
+  {
+    "id": "o_1142",
+    "number": "ORD-1142",
+    "customerId": "c_032",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 5,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 103,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 8243500,
+    "discount": 0,
+    "total": 8243500,
+    "status": "delivered",
+    "createdAt": "2026-09-17T20:19:00.000Z",
+    "invoice": {
+      "number": "INV-1142",
+      "issuedAt": "2026-09-17T20:19:00.000Z",
+      "dueDate": "2026-10-17",
+      "status": "paid",
+      "amountPaid": 8243500
+    }
+  },
+  {
+    "id": "o_1144",
+    "number": "ORD-1144",
+    "customerId": "c_006",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 4,
+        "unitPrice": 640000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 88,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 3836000,
+    "discount": 0,
+    "total": 3836000,
+    "status": "delivered",
+    "createdAt": "2026-09-18T00:13:00.000Z",
+    "invoice": {
+      "number": "INV-1144",
+      "issuedAt": "2026-09-18T00:13:00.000Z",
+      "dueDate": "2026-10-18",
+      "status": "paid",
+      "amountPaid": 3836000
+    }
+  },
+  {
+    "id": "o_1130",
+    "number": "ORD-1130",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 6,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 4,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 9540000,
+    "discount": 0,
+    "total": 9540000,
+    "status": "delivered",
+    "createdAt": "2026-09-18T23:26:00.000Z",
+    "invoice": {
+      "number": "INV-1130",
+      "issuedAt": "2026-09-18T23:26:00.000Z",
+      "dueDate": "2026-10-18",
+      "status": "paid",
+      "amountPaid": 9540000
+    }
+  },
+  {
+    "id": "o_1141",
+    "number": "ORD-1141",
+    "customerId": "c_028",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 36,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 5,
+        "unitPrice": 640000
+      }
+    ],
+    "subtotal": 6482000,
+    "discount": 0,
+    "total": 6482000,
+    "status": "delivered",
+    "createdAt": "2026-09-22T17:54:00.000Z",
+    "invoice": {
+      "number": "INV-1141",
+      "issuedAt": "2026-09-22T17:54:00.000Z",
+      "dueDate": "2026-10-22",
+      "status": "paid",
+      "amountPaid": 6482000
+    }
+  },
+  {
+    "id": "o_1137",
+    "number": "ORD-1137",
+    "customerId": "c_015",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 3,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 2,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 4370000,
+    "discount": 0,
+    "total": 4370000,
+    "status": "delivered",
+    "createdAt": "2026-09-22T18:29:00.000Z",
+    "invoice": {
+      "number": "INV-1137",
+      "issuedAt": "2026-09-22T18:29:00.000Z",
+      "dueDate": "2026-10-22",
+      "status": "partial",
+      "amountPaid": 1466000
+    }
+  },
+  {
+    "id": "o_1139",
+    "number": "ORD-1139",
+    "customerId": "c_029",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 13,
+        "unitPrice": 65000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 1,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 1535000,
+    "discount": 0,
+    "total": 1535000,
+    "status": "delivered",
+    "createdAt": "2026-09-23T01:49:00.000Z",
+    "invoice": {
+      "number": "INV-1139",
+      "issuedAt": "2026-09-23T01:49:00.000Z",
+      "dueDate": "2026-10-23",
+      "status": "paid",
+      "amountPaid": 1535000
+    }
+  },
+  {
+    "id": "o_1138",
+    "number": "ORD-1138",
+    "customerId": "c_025",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 2,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 2,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 5000000,
+    "discount": 0,
+    "total": 5000000,
+    "status": "cancelled",
+    "createdAt": "2026-09-24T20:22:00.000Z",
+    "invoice": {
+      "number": "INV-1138",
+      "issuedAt": "2026-09-24T20:22:00.000Z",
+      "dueDate": "2026-10-24",
+      "status": "void",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1143",
+    "number": "ORD-1143",
+    "customerId": "c_028",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 16,
+        "unitPrice": 95000
+      }
+    ],
+    "subtotal": 1520000,
+    "discount": 0,
+    "total": 1520000,
+    "status": "delivered",
+    "createdAt": "2026-09-27T20:35:00.000Z",
+    "invoice": {
+      "number": "INV-1143",
+      "issuedAt": "2026-09-27T20:35:00.000Z",
+      "dueDate": "2026-10-27",
+      "status": "paid",
+      "amountPaid": 1520000
+    }
+  },
+  {
+    "id": "o_1140",
+    "number": "ORD-1140",
+    "customerId": "c_019",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 114,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 6,
+        "unitPrice": 1150000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 20,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 10253000,
+    "discount": 513000,
+    "total": 9740000,
+    "status": "delivered",
+    "createdAt": "2026-09-27T22:17:00.000Z",
+    "invoice": {
+      "number": "INV-1140",
+      "issuedAt": "2026-09-27T22:17:00.000Z",
+      "dueDate": "2026-10-27",
+      "status": "paid",
+      "amountPaid": 9740000
+    }
+  },
+  {
+    "id": "o_1132",
+    "number": "ORD-1132",
+    "customerId": "c_001",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 1,
+        "unitPrice": 640000
+      }
+    ],
+    "subtotal": 640000,
+    "discount": 0,
+    "total": 640000,
+    "status": "delivered",
+    "createdAt": "2026-09-28T16:48:00.000Z",
+    "invoice": {
+      "number": "INV-1132",
+      "issuedAt": "2026-09-28T16:48:00.000Z",
+      "dueDate": "2026-10-28",
+      "status": "paid",
+      "amountPaid": 640000
+    }
+  },
+  {
+    "id": "o_1129",
+    "number": "ORD-1129",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 35,
+        "unitPrice": 28000
+      },
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 3,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 5930000,
+    "discount": 0,
+    "total": 5930000,
+    "status": "delivered",
+    "createdAt": "2026-10-01T00:06:00.000Z",
+    "invoice": {
+      "number": "INV-1129",
+      "issuedAt": "2026-10-01T00:06:00.000Z",
+      "dueDate": "2026-10-31",
+      "status": "paid",
+      "amountPaid": 5930000
+    }
+  },
+  {
+    "id": "o_1150",
+    "number": "ORD-1150",
+    "customerId": "c_007",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 5,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_stereo-microscope",
+        "name": "Stereo Microscope",
+        "sku": "LB-1370",
+        "qty": 3,
+        "unitPrice": 760000
+      }
+    ],
+    "subtotal": 5730000,
+    "discount": 0,
+    "total": 5730000,
+    "status": "delivered",
+    "createdAt": "2026-10-02T01:27:00.000Z",
+    "invoice": {
+      "number": "INV-1150",
+      "issuedAt": "2026-10-02T01:27:00.000Z",
+      "dueDate": "2026-11-01",
+      "status": "paid",
+      "amountPaid": 5730000
+    }
+  },
+  {
+    "id": "o_1145",
+    "number": "ORD-1145",
+    "customerId": "c_025",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 49,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 3,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 75,
+        "unitPrice": 14500
+      }
+    ],
+    "subtotal": 6215500,
+    "discount": 0,
+    "total": 6215500,
+    "status": "delivered",
+    "createdAt": "2026-10-07T17:44:00.000Z",
+    "invoice": {
+      "number": "INV-1145",
+      "issuedAt": "2026-10-07T17:44:00.000Z",
+      "dueDate": "2026-11-06",
+      "status": "paid",
+      "amountPaid": 6215500
+    }
+  },
+  {
+    "id": "o_1147",
+    "number": "ORD-1147",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_anaesthesia-workstation",
+        "name": "Anaesthesia Workstation",
+        "sku": "RS-1629",
+        "qty": 1,
+        "unitPrice": 26000000
+      }
+    ],
+    "subtotal": 26000000,
+    "discount": 1300000,
+    "total": 24700000,
+    "status": "delivered",
+    "createdAt": "2026-10-08T20:31:00.000Z",
+    "invoice": {
+      "number": "INV-1147",
+      "issuedAt": "2026-10-08T20:31:00.000Z",
+      "dueDate": "2026-11-07",
+      "status": "paid",
+      "amountPaid": 24700000
+    }
+  },
+  {
+    "id": "o_1156",
+    "number": "ORD-1156",
+    "customerId": "c_030",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 3,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 48,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 3414000,
+    "discount": 0,
+    "total": 3414000,
+    "status": "delivered",
+    "createdAt": "2026-10-09T15:42:00.000Z",
+    "invoice": {
+      "number": "INV-1156",
+      "issuedAt": "2026-10-09T15:42:00.000Z",
+      "dueDate": "2026-11-08",
+      "status": "paid",
+      "amountPaid": 3414000
+    }
+  },
+  {
+    "id": "o_1148",
+    "number": "ORD-1148",
+    "customerId": "c_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 1,
+        "unitPrice": 1350000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 4,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 1610000,
+    "discount": 0,
+    "total": 1610000,
+    "status": "delivered",
+    "createdAt": "2026-10-09T16:18:00.000Z",
+    "invoice": {
+      "number": "INV-1148",
+      "issuedAt": "2026-10-09T16:18:00.000Z",
+      "dueDate": "2026-11-08",
+      "status": "paid",
+      "amountPaid": 1610000
+    }
+  },
+  {
+    "id": "o_1157",
+    "number": "ORD-1157",
+    "customerId": "c_016",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 2,
+        "unitPrice": 1150000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 73,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 4344000,
+    "discount": 0,
+    "total": 4344000,
+    "status": "delivered",
+    "createdAt": "2026-10-09T16:39:00.000Z",
+    "invoice": {
+      "number": "INV-1157",
+      "issuedAt": "2026-10-09T16:39:00.000Z",
+      "dueDate": "2026-11-08",
+      "status": "paid",
+      "amountPaid": 4344000
+    }
+  },
+  {
+    "id": "o_1153",
+    "number": "ORD-1153",
+    "customerId": "c_019",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 1,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 690000,
+    "discount": 0,
+    "total": 690000,
+    "status": "delivered",
+    "createdAt": "2026-10-13T00:08:00.000Z",
+    "invoice": {
+      "number": "INV-1153",
+      "issuedAt": "2026-10-13T00:08:00.000Z",
+      "dueDate": "2026-11-12",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1154",
+    "number": "ORD-1154",
+    "customerId": "c_005",
+    "ownerId": "u_kofi",
+    "items": [
+      {
+        "productId": "p_face-masks-and-sample-collection-tubes",
+        "name": "Face Masks & Sample Collection Tubes",
+        "sku": "MC-1481",
+        "qty": 66,
+        "unitPrice": 22000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 24,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 3012000,
+    "discount": 0,
+    "total": 3012000,
+    "status": "delivered",
+    "createdAt": "2026-10-14T21:15:00.000Z",
+    "invoice": {
+      "number": "INV-1154",
+      "issuedAt": "2026-10-14T21:15:00.000Z",
+      "dueDate": "2026-11-13",
+      "status": "paid",
+      "amountPaid": 3012000
+    }
+  },
+  {
+    "id": "o_1146",
+    "number": "ORD-1146",
+    "customerId": "c_013",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 16,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 3,
+        "unitPrice": 690000
+      }
+    ],
+    "subtotal": 3430000,
+    "discount": 0,
+    "total": 3430000,
+    "status": "delivered",
+    "createdAt": "2026-10-16T15:34:00.000Z",
+    "invoice": {
+      "number": "INV-1146",
+      "issuedAt": "2026-10-16T15:34:00.000Z",
+      "dueDate": "2026-11-15",
+      "status": "paid",
+      "amountPaid": 3430000
+    }
+  },
+  {
+    "id": "o_1151",
+    "number": "ORD-1151",
+    "customerId": "c_031",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 72,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 2016000,
+    "discount": 0,
+    "total": 2016000,
+    "status": "delivered",
+    "createdAt": "2026-10-16T16:33:00.000Z",
+    "invoice": {
+      "number": "INV-1151",
+      "issuedAt": "2026-10-16T16:33:00.000Z",
+      "dueDate": "2026-11-15",
+      "status": "paid",
+      "amountPaid": 2016000
+    }
+  },
+  {
+    "id": "o_1152",
+    "number": "ORD-1152",
+    "customerId": "c_020",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 4,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 6380000,
+    "discount": 0,
+    "total": 6380000,
+    "status": "delivered",
+    "createdAt": "2026-10-22T19:27:00.000Z",
+    "invoice": {
+      "number": "INV-1152",
+      "issuedAt": "2026-10-22T19:27:00.000Z",
+      "dueDate": "2026-11-21",
+      "status": "paid",
+      "amountPaid": 6380000
+    }
+  },
+  {
+    "id": "o_1149",
+    "number": "ORD-1149",
+    "customerId": "c_034",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 1,
+        "unitPrice": 980000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 6,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 1370000,
+    "discount": 0,
+    "total": 1370000,
+    "status": "delivered",
+    "createdAt": "2026-10-25T21:01:00.000Z",
+    "invoice": {
+      "number": "INV-1149",
+      "issuedAt": "2026-10-25T21:01:00.000Z",
+      "dueDate": "2026-11-24",
+      "status": "paid",
+      "amountPaid": 1370000
+    }
+  },
+  {
+    "id": "o_1155",
+    "number": "ORD-1155",
+    "customerId": "c_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 4,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 4600000,
+    "discount": 0,
+    "total": 4600000,
+    "status": "delivered",
+    "createdAt": "2026-10-30T23:44:00.000Z",
+    "invoice": {
+      "number": "INV-1155",
+      "issuedAt": "2026-10-30T23:44:00.000Z",
+      "dueDate": "2026-11-29",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1167",
+    "number": "ORD-1167",
+    "customerId": "c_003",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_adjustable-hospital-bed",
+        "name": "Adjustable Hospital Bed",
+        "sku": "HF-1296",
+        "qty": 2,
+        "unitPrice": 980000
+      }
+    ],
+    "subtotal": 1960000,
+    "discount": 0,
+    "total": 1960000,
+    "status": "delivered",
+    "createdAt": "2026-11-08T16:45:00.000Z",
+    "invoice": {
+      "number": "INV-1167",
+      "issuedAt": "2026-11-08T16:45:00.000Z",
+      "dueDate": "2026-12-08",
+      "status": "paid",
+      "amountPaid": 1960000
+    }
+  },
+  {
+    "id": "o_1158",
+    "number": "ORD-1158",
+    "customerId": "c_029",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 12,
+        "unitPrice": 65000
+      },
+      {
+        "productId": "p_stereo-microscope",
+        "name": "Stereo Microscope",
+        "sku": "LB-1370",
+        "qty": 3,
+        "unitPrice": 760000
+      }
+    ],
+    "subtotal": 3060000,
+    "discount": 0,
+    "total": 3060000,
+    "status": "delivered",
+    "createdAt": "2026-11-08T19:27:00.000Z",
+    "invoice": {
+      "number": "INV-1158",
+      "issuedAt": "2026-11-08T19:27:00.000Z",
+      "dueDate": "2026-12-08",
+      "status": "partial",
+      "amountPaid": 1514000
+    }
+  },
+  {
+    "id": "o_1162",
+    "number": "ORD-1162",
+    "customerId": "c_034",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 27,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 756000,
+    "discount": 0,
+    "total": 756000,
+    "status": "delivered",
+    "createdAt": "2026-11-10T21:18:00.000Z",
+    "invoice": {
+      "number": "INV-1162",
+      "issuedAt": "2026-11-10T21:18:00.000Z",
+      "dueDate": "2026-12-10",
+      "status": "paid",
+      "amountPaid": 756000
+    }
+  },
+  {
+    "id": "o_1169",
+    "number": "ORD-1169",
+    "customerId": "c_020",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 25,
+        "unitPrice": 95000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 4,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 7,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 5590000,
+    "discount": 0,
+    "total": 5590000,
+    "status": "delivered",
+    "createdAt": "2026-11-11T17:27:00.000Z",
+    "invoice": {
+      "number": "INV-1169",
+      "issuedAt": "2026-11-11T17:27:00.000Z",
+      "dueDate": "2026-12-11",
+      "status": "paid",
+      "amountPaid": 5590000
+    }
+  },
+  {
+    "id": "o_1164",
+    "number": "ORD-1164",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 6,
+        "unitPrice": 1150000
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 18,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 9450000,
+    "discount": 0,
+    "total": 9450000,
+    "status": "delivered",
+    "createdAt": "2026-11-13T19:49:00.000Z",
+    "invoice": {
+      "number": "INV-1164",
+      "issuedAt": "2026-11-13T19:49:00.000Z",
+      "dueDate": "2026-12-13",
+      "status": "partial",
+      "amountPaid": 5613000
+    }
+  },
+  {
+    "id": "o_1166",
+    "number": "ORD-1166",
+    "customerId": "c_010",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 8,
+        "unitPrice": 65000
+      }
+    ],
+    "subtotal": 520000,
+    "discount": 0,
+    "total": 520000,
+    "status": "delivered",
+    "createdAt": "2026-11-15T17:58:00.000Z",
+    "invoice": {
+      "number": "INV-1166",
+      "issuedAt": "2026-11-15T17:58:00.000Z",
+      "dueDate": "2026-12-15",
+      "status": "pending",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1161",
+    "number": "ORD-1161",
+    "customerId": "c_027",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 18,
+        "unitPrice": 85000
+      },
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 40,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 2650000,
+    "discount": 0,
+    "total": 2650000,
+    "status": "delivered",
+    "createdAt": "2026-11-16T01:07:00.000Z",
+    "invoice": {
+      "number": "INV-1161",
+      "issuedAt": "2026-11-16T01:07:00.000Z",
+      "dueDate": "2026-12-16",
+      "status": "paid",
+      "amountPaid": 2650000
+    }
+  },
+  {
+    "id": "o_1163",
+    "number": "ORD-1163",
+    "customerId": "c_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 4,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 4600000,
+    "discount": 0,
+    "total": 4600000,
+    "status": "delivered",
+    "createdAt": "2026-11-18T02:33:00.000Z",
+    "invoice": {
+      "number": "INV-1163",
+      "issuedAt": "2026-11-18T02:33:00.000Z",
+      "dueDate": "2026-12-18",
+      "status": "partial",
+      "amountPaid": 1542000
+    }
+  },
+  {
+    "id": "o_1159",
+    "number": "ORD-1159",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 6,
+        "unitPrice": 1650000
+      }
+    ],
+    "subtotal": 9900000,
+    "discount": 0,
+    "total": 9900000,
+    "status": "delivered",
+    "createdAt": "2026-11-20T01:25:00.000Z",
+    "invoice": {
+      "number": "INV-1159",
+      "issuedAt": "2026-11-20T01:25:00.000Z",
+      "dueDate": "2026-12-20",
+      "status": "partial",
+      "amountPaid": 3828000
+    }
+  },
+  {
+    "id": "o_1165",
+    "number": "ORD-1165",
+    "customerId": "c_031",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_surgical-instrument-set",
+        "name": "Surgical Instrument Set",
+        "sku": "SG-1222",
+        "qty": 16,
+        "unitPrice": 420000
+      },
+      {
+        "productId": "p_patient-transport-stretcher",
+        "name": "Patient Transport Stretcher",
+        "sku": "HF-1333",
+        "qty": 4,
+        "unitPrice": 640000
+      },
+      {
+        "productId": "p_oxygen-flowmeter-and-regulator",
+        "name": "Oxygen Flowmeter & Regulator",
+        "sku": "RS-1592",
+        "qty": 28,
+        "unitPrice": 95000
+      }
+    ],
+    "subtotal": 11940000,
+    "discount": 597000,
+    "total": 11343000,
+    "status": "shipped",
+    "createdAt": "2026-11-22T20:32:00.000Z",
+    "invoice": {
+      "number": "INV-1165",
+      "issuedAt": "2026-11-22T20:32:00.000Z",
+      "dueDate": "2026-12-22",
+      "status": "paid",
+      "amountPaid": 11343000
+    }
+  },
+  {
+    "id": "o_1160",
+    "number": "ORD-1160",
+    "customerId": "c_004",
+    "ownerId": "u_zainab",
+    "items": [
+      {
+        "productId": "p_compressor-nebuliser",
+        "name": "Compressor Nebuliser",
+        "sku": "RS-1555",
+        "qty": 6,
+        "unitPrice": 65000
+      },
+      {
+        "productId": "p_bedside-patient-monitor",
+        "name": "Bedside Patient Monitor",
+        "sku": "PM-1111",
+        "qty": 6,
+        "unitPrice": 1350000
+      }
+    ],
+    "subtotal": 8490000,
+    "discount": 0,
+    "total": 8490000,
+    "status": "delivered",
+    "createdAt": "2026-11-22T22:08:00.000Z",
+    "invoice": {
+      "number": "INV-1160",
+      "issuedAt": "2026-11-22T22:08:00.000Z",
+      "dueDate": "2026-11-23",
+      "status": "overdue",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1168",
+    "number": "ORD-1168",
+    "customerId": "c_014",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_wall-mounted-diagnostic-station",
+        "name": "Wall-Mounted Diagnostic Station",
+        "sku": "DX-1037",
+        "qty": 5,
+        "unitPrice": 1150000
+      }
+    ],
+    "subtotal": 5750000,
+    "discount": 0,
+    "total": 5750000,
+    "status": "shipped",
+    "createdAt": "2026-11-23T22:29:00.000Z",
+    "invoice": {
+      "number": "INV-1168",
+      "issuedAt": "2026-11-23T22:29:00.000Z",
+      "dueDate": "2026-12-23",
+      "status": "partial",
+      "amountPaid": 3276000
+    }
+  },
+  {
+    "id": "o_1172",
+    "number": "ORD-1172",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_fingertip-pulse-oximeter",
+        "name": "Fingertip Pulse Oximeter",
+        "sku": "PM-1148",
+        "qty": 75,
+        "unitPrice": 28000
+      }
+    ],
+    "subtotal": 2100000,
+    "discount": 0,
+    "total": 2100000,
+    "status": "delivered",
+    "createdAt": "2026-12-01T17:51:00.000Z",
+    "invoice": {
+      "number": "INV-1172",
+      "issuedAt": "2026-12-01T17:51:00.000Z",
+      "dueDate": "2026-12-31",
+      "status": "pending",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1170",
+    "number": "ORD-1170",
+    "customerId": "c_016",
+    "ownerId": "u_funmi",
+    "items": [
+      {
+        "productId": "p_ultrasound-imaging-system",
+        "name": "Ultrasound Imaging System",
+        "sku": "DX-1000",
+        "qty": 1,
+        "unitPrice": 18500000
+      }
+    ],
+    "subtotal": 18500000,
+    "discount": 925000,
+    "total": 17575000,
+    "status": "shipped",
+    "createdAt": "2026-12-01T22:41:00.000Z",
+    "invoice": {
+      "number": "INV-1170",
+      "issuedAt": "2026-12-01T22:41:00.000Z",
+      "dueDate": "2026-12-31",
+      "status": "pending",
+      "amountPaid": 0
+    }
+  },
+  {
+    "id": "o_1173",
+    "number": "ORD-1173",
+    "customerId": "c_002",
+    "ownerId": "u_chidi",
+    "items": [
+      {
+        "productId": "p_examination-gloves",
+        "name": "Examination Gloves",
+        "sku": "MC-1444",
+        "qty": 20,
+        "unitPrice": 14500
+      },
+      {
+        "productId": "p_infusion-pump",
+        "name": "Infusion Pump",
+        "sku": "PM-1185",
+        "qty": 2,
+        "unitPrice": 690000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 26,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 3880000,
+    "discount": 0,
+    "total": 3880000,
+    "status": "processing",
+    "createdAt": "2026-12-07T16:55:00.000Z",
+    "invoice": {
+      "number": "INV-1173",
+      "issuedAt": "2026-12-07T16:55:00.000Z",
+      "dueDate": "2027-01-06",
+      "status": "paid",
+      "amountPaid": 3880000
+    }
+  },
+  {
+    "id": "o_1171",
+    "number": "ORD-1171",
+    "customerId": "c_008",
+    "ownerId": "u_emeka",
+    "items": [
+      {
+        "productId": "p_benchtop-centrifuge",
+        "name": "Benchtop Centrifuge",
+        "sku": "LB-1407",
+        "qty": 4,
+        "unitPrice": 1650000
+      },
+      {
+        "productId": "p_digital-blood-pressure-monitor",
+        "name": "Digital Blood Pressure Monitor",
+        "sku": "DX-1074",
+        "qty": 24,
+        "unitPrice": 85000
+      }
+    ],
+    "subtotal": 8640000,
+    "discount": 0,
+    "total": 8640000,
+    "status": "shipped",
+    "createdAt": "2026-12-07T22:40:00.000Z",
+    "invoice": {
+      "number": "INV-1171",
+      "issuedAt": "2026-12-07T22:40:00.000Z",
+      "dueDate": "2027-01-06",
+      "status": "paid",
+      "amountPaid": 8640000
+    }
+  }
+]

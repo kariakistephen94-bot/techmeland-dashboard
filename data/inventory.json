@@ -1,0 +1,2647 @@
+[
+  {
+    "id": "t_00230",
+    "productId": "p_compressor-nebuliser",
+    "type": "receipt",
+    "qty": 171,
+    "reason": "Opening stock",
+    "at": "2025-11-27T17:33:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00001",
+    "productId": "p_ultrasound-imaging-system",
+    "type": "receipt",
+    "qty": 5,
+    "reason": "Opening stock",
+    "at": "2025-11-27T17:34:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00264",
+    "productId": "p_anaesthesia-workstation",
+    "type": "receipt",
+    "qty": 3,
+    "reason": "Opening stock",
+    "at": "2025-11-27T18:56:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00094",
+    "productId": "p_infusion-pump",
+    "type": "receipt",
+    "qty": 55,
+    "reason": "Opening stock",
+    "at": "2025-11-27T18:58:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00044",
+    "productId": "p_bedside-patient-monitor",
+    "type": "receipt",
+    "qty": 54,
+    "reason": "Opening stock",
+    "at": "2025-11-27T19:56:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00209",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "receipt",
+    "qty": 855,
+    "reason": "Opening stock",
+    "at": "2025-11-27T20:01:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00180",
+    "productId": "p_examination-gloves",
+    "type": "receipt",
+    "qty": 1384,
+    "reason": "Opening stock",
+    "at": "2025-11-27T20:09:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00229",
+    "productId": "p_diagnostic-imaging-system",
+    "type": "receipt",
+    "qty": 1,
+    "reason": "Opening stock",
+    "at": "2025-11-27T20:49:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00134",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "receipt",
+    "qty": 31,
+    "reason": "Opening stock",
+    "at": "2025-11-27T21:03:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00132",
+    "productId": "p_operating-table-and-surgical-light",
+    "type": "receipt",
+    "qty": 3,
+    "reason": "Opening stock",
+    "at": "2025-11-27T21:58:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00159",
+    "productId": "p_stereo-microscope",
+    "type": "receipt",
+    "qty": 11,
+    "reason": "Opening stock",
+    "at": "2025-11-27T22:00:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00068",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "receipt",
+    "qty": 808,
+    "reason": "Opening stock",
+    "at": "2025-11-27T22:22:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00252",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "receipt",
+    "qty": 142,
+    "reason": "Opening stock",
+    "at": "2025-11-27T22:43:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00148",
+    "productId": "p_patient-transport-stretcher",
+    "type": "receipt",
+    "qty": 22,
+    "reason": "Opening stock",
+    "at": "2025-11-28T00:09:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00165",
+    "productId": "p_benchtop-centrifuge",
+    "type": "receipt",
+    "qty": 30,
+    "reason": "Opening stock",
+    "at": "2025-11-28T01:21:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00004",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "receipt",
+    "qty": 44,
+    "reason": "Opening stock",
+    "at": "2025-11-28T01:22:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00023",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "receipt",
+    "qty": 222,
+    "reason": "Opening stock",
+    "at": "2025-11-28T02:01:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00126",
+    "productId": "p_surgical-instrument-set",
+    "type": "receipt",
+    "qty": 46,
+    "reason": "Opening stock",
+    "at": "2025-11-28T02:35:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00025",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -17,
+    "reason": "Sold on ORD-1042",
+    "ref": "o_1042",
+    "at": "2026-01-09T00:25:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00046",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1042",
+    "ref": "o_1042",
+    "at": "2026-01-09T00:25:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00026",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -19,
+    "reason": "Sold on ORD-1047",
+    "ref": "o_1047",
+    "at": "2026-01-12T01:06:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00047",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1049",
+    "ref": "o_1049",
+    "at": "2026-01-14T17:14:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00048",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1043",
+    "ref": "o_1043",
+    "at": "2026-01-14T22:54:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00182",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -86,
+    "reason": "Sold on ORD-1043",
+    "ref": "o_1043",
+    "at": "2026-01-14T22:54:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00211",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -92,
+    "reason": "Sold on ORD-1043",
+    "ref": "o_1043",
+    "at": "2026-01-14T22:54:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00167",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1041",
+    "ref": "o_1041",
+    "at": "2026-01-16T19:51:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00254",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -21,
+    "reason": "Sold on ORD-1041",
+    "ref": "o_1041",
+    "at": "2026-01-16T19:51:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00150",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1044",
+    "ref": "o_1044",
+    "at": "2026-01-19T23:42:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00183",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -30,
+    "reason": "Sold on ORD-1044",
+    "ref": "o_1044",
+    "at": "2026-01-19T23:42:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00027",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -20,
+    "reason": "Sold on ORD-1045",
+    "ref": "o_1045",
+    "at": "2026-01-20T01:04:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00168",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1048",
+    "ref": "o_1048",
+    "at": "2026-01-21T19:06:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00096",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1046",
+    "ref": "o_1046",
+    "at": "2026-01-29T18:48:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00128",
+    "productId": "p_surgical-instrument-set",
+    "type": "sale",
+    "qty": -7,
+    "reason": "Sold on ORD-1040",
+    "ref": "o_1040",
+    "at": "2026-01-31T22:41:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00006",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1053",
+    "ref": "o_1053",
+    "at": "2026-02-03T16:20:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00028",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -23,
+    "reason": "Sold on ORD-1051",
+    "ref": "o_1051",
+    "at": "2026-02-03T19:55:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00070",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -106,
+    "reason": "Sold on ORD-1051",
+    "ref": "o_1051",
+    "at": "2026-02-03T19:55:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00097",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1057",
+    "ref": "o_1057",
+    "at": "2026-02-12T01:24:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00212",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -35,
+    "reason": "Sold on ORD-1057",
+    "ref": "o_1057",
+    "at": "2026-02-12T01:24:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00255",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -12,
+    "reason": "Sold on ORD-1057",
+    "ref": "o_1057",
+    "at": "2026-02-12T01:24:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00098",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1055",
+    "ref": "o_1055",
+    "at": "2026-02-13T20:30:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00161",
+    "productId": "p_stereo-microscope",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1055",
+    "ref": "o_1055",
+    "at": "2026-02-13T20:30:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00184",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -102,
+    "reason": "Sold on ORD-1055",
+    "ref": "o_1055",
+    "at": "2026-02-13T20:30:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00071",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -61,
+    "reason": "Sold on ORD-1050",
+    "ref": "o_1050",
+    "at": "2026-02-14T19:18:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00136",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1050",
+    "ref": "o_1050",
+    "at": "2026-02-14T19:18:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00256",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -29,
+    "reason": "Sold on ORD-1050",
+    "ref": "o_1050",
+    "at": "2026-02-14T19:18:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00007",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1054",
+    "ref": "o_1054",
+    "at": "2026-02-16T01:29:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00072",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -87,
+    "reason": "Sold on ORD-1054",
+    "ref": "o_1054",
+    "at": "2026-02-16T01:29:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00049",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1052",
+    "ref": "o_1052",
+    "at": "2026-02-21T21:16:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00137",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1052",
+    "ref": "o_1052",
+    "at": "2026-02-21T21:16:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00008",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1056",
+    "ref": "o_1056",
+    "at": "2026-02-23T18:41:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00232",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -27,
+    "reason": "Sold on ORD-1056",
+    "ref": "o_1056",
+    "at": "2026-02-23T18:41:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00050",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1063",
+    "ref": "o_1063",
+    "at": "2026-03-07T00:56:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00169",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1063",
+    "ref": "o_1063",
+    "at": "2026-03-07T00:56:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00185",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -103,
+    "reason": "Sold on ORD-1063",
+    "ref": "o_1063",
+    "at": "2026-03-07T00:56:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00051",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1061",
+    "ref": "o_1061",
+    "at": "2026-03-14T19:56:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00009",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1059",
+    "ref": "o_1059",
+    "at": "2026-03-20T20:50:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00213",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -31,
+    "reason": "Sold on ORD-1059",
+    "ref": "o_1059",
+    "at": "2026-03-20T20:50:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00233",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -9,
+    "reason": "Sold on ORD-1059",
+    "ref": "o_1059",
+    "at": "2026-03-20T20:50:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00170",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1058",
+    "ref": "o_1058",
+    "at": "2026-03-22T01:07:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00052",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1060",
+    "ref": "o_1060",
+    "at": "2026-03-24T21:17:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00073",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -38,
+    "reason": "Sold on ORD-1060",
+    "ref": "o_1060",
+    "at": "2026-03-24T21:17:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00214",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -21,
+    "reason": "Sold on ORD-1060",
+    "ref": "o_1060",
+    "at": "2026-03-24T21:17:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00186",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -76,
+    "reason": "Sold on ORD-1062",
+    "ref": "o_1062",
+    "at": "2026-03-28T22:37:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00138",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1076",
+    "ref": "o_1076",
+    "at": "2026-04-01T19:53:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00053",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1069",
+    "ref": "o_1069",
+    "at": "2026-04-02T16:23:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00215",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -36,
+    "reason": "Sold on ORD-1069",
+    "ref": "o_1069",
+    "at": "2026-04-02T16:23:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00099",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1074",
+    "ref": "o_1074",
+    "at": "2026-04-03T20:52:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00054",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1071",
+    "ref": "o_1071",
+    "at": "2026-04-03T21:42:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00139",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1071",
+    "ref": "o_1071",
+    "at": "2026-04-03T21:42:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00187",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -85,
+    "reason": "Sold on ORD-1071",
+    "ref": "o_1071",
+    "at": "2026-04-03T21:42:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00074",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -68,
+    "reason": "Sold on ORD-1073",
+    "ref": "o_1073",
+    "at": "2026-04-05T23:13:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00100",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1073",
+    "ref": "o_1073",
+    "at": "2026-04-05T23:13:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00101",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1066",
+    "ref": "o_1066",
+    "at": "2026-04-07T00:53:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00055",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1070",
+    "ref": "o_1070",
+    "at": "2026-04-12T18:07:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00151",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1072",
+    "ref": "o_1072",
+    "at": "2026-04-12T19:50:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00029",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -15,
+    "reason": "Sold on ORD-1064",
+    "ref": "o_1064",
+    "at": "2026-04-12T21:07:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00056",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1064",
+    "ref": "o_1064",
+    "at": "2026-04-12T21:07:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00140",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1064",
+    "ref": "o_1064",
+    "at": "2026-04-12T21:07:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00188",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -114,
+    "reason": "Sold on ORD-1077",
+    "ref": "o_1077",
+    "at": "2026-04-13T20:40:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00010",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1078",
+    "ref": "o_1078",
+    "at": "2026-04-13T22:46:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00216",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -102,
+    "reason": "Sold on ORD-1078",
+    "ref": "o_1078",
+    "at": "2026-04-13T22:46:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00189",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -95,
+    "reason": "Sold on ORD-1065",
+    "ref": "o_1065",
+    "at": "2026-04-14T20:39:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00102",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1075",
+    "ref": "o_1075",
+    "at": "2026-04-17T00:43:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00217",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -118,
+    "reason": "Sold on ORD-1068",
+    "ref": "o_1068",
+    "at": "2026-04-24T23:09:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00234",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -9,
+    "reason": "Sold on ORD-1068",
+    "ref": "o_1068",
+    "at": "2026-04-24T23:09:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00152",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1067",
+    "ref": "o_1067",
+    "at": "2026-04-25T20:50:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00218",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -114,
+    "reason": "Sold on ORD-1067",
+    "ref": "o_1067",
+    "at": "2026-04-25T20:50:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00030",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -23,
+    "reason": "Sold on ORD-1093",
+    "ref": "o_1093",
+    "at": "2026-05-03T22:26:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00057",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1093",
+    "ref": "o_1093",
+    "at": "2026-05-03T22:26:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00103",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1093",
+    "ref": "o_1093",
+    "at": "2026-05-03T22:26:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00011",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1083",
+    "ref": "o_1083",
+    "at": "2026-05-07T00:47:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00075",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -59,
+    "reason": "Sold on ORD-1083",
+    "ref": "o_1083",
+    "at": "2026-05-07T00:47:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00076",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -41,
+    "reason": "Sold on ORD-1090",
+    "ref": "o_1090",
+    "at": "2026-05-08T21:25:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00219",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -83,
+    "reason": "Sold on ORD-1088",
+    "ref": "o_1088",
+    "at": "2026-05-08T23:18:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00077",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -97,
+    "reason": "Sold on ORD-1079",
+    "ref": "o_1079",
+    "at": "2026-05-10T23:07:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00031",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -30,
+    "reason": "Sold on ORD-1085",
+    "ref": "o_1085",
+    "at": "2026-05-12T19:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00104",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1085",
+    "ref": "o_1085",
+    "at": "2026-05-12T19:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00078",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -37,
+    "reason": "Sold on ORD-1091",
+    "ref": "o_1091",
+    "at": "2026-05-12T19:53:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00141",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1091",
+    "ref": "o_1091",
+    "at": "2026-05-12T19:53:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00235",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -10,
+    "reason": "Sold on ORD-1091",
+    "ref": "o_1091",
+    "at": "2026-05-12T19:53:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00105",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1092",
+    "ref": "o_1092",
+    "at": "2026-05-12T21:11:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00106",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1080",
+    "ref": "o_1080",
+    "at": "2026-05-13T18:09:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00257",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -23,
+    "reason": "Sold on ORD-1080",
+    "ref": "o_1080",
+    "at": "2026-05-13T18:09:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00162",
+    "productId": "p_stereo-microscope",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1082",
+    "ref": "o_1082",
+    "at": "2026-05-18T01:58:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00012",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1087",
+    "ref": "o_1087",
+    "at": "2026-05-18T23:54:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00079",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -96,
+    "reason": "Sold on ORD-1084",
+    "ref": "o_1084",
+    "at": "2026-05-20T17:31:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00013",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1086",
+    "ref": "o_1086",
+    "at": "2026-05-30T18:51:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00190",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -104,
+    "reason": "Sold on ORD-1089",
+    "ref": "o_1089",
+    "at": "2026-05-30T22:23:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00014",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1096",
+    "ref": "o_1096",
+    "at": "2026-06-03T00:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00058",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1102",
+    "ref": "o_1102",
+    "at": "2026-06-03T21:59:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00220",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -55,
+    "reason": "Sold on ORD-1098",
+    "ref": "o_1098",
+    "at": "2026-06-05T18:50:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00236",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -15,
+    "reason": "Sold on ORD-1098",
+    "ref": "o_1098",
+    "at": "2026-06-05T18:50:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00171",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1107",
+    "ref": "o_1107",
+    "at": "2026-06-05T22:56:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00237",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -7,
+    "reason": "Sold on ORD-1107",
+    "ref": "o_1107",
+    "at": "2026-06-05T22:56:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00080",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -37,
+    "reason": "Sold on ORD-1097",
+    "ref": "o_1097",
+    "at": "2026-06-06T17:06:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00107",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1097",
+    "ref": "o_1097",
+    "at": "2026-06-06T17:06:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00081",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -64,
+    "reason": "Sold on ORD-1100",
+    "ref": "o_1100",
+    "at": "2026-06-07T22:48:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00153",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1100",
+    "ref": "o_1100",
+    "at": "2026-06-07T22:48:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00032",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -15,
+    "reason": "Sold on ORD-1099",
+    "ref": "o_1099",
+    "at": "2026-06-08T18:41:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00142",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1099",
+    "ref": "o_1099",
+    "at": "2026-06-08T18:41:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00095",
+    "productId": "p_infusion-pump",
+    "type": "receipt",
+    "qty": 46,
+    "reason": "PO from Medira Healthcare GmbH",
+    "at": "2026-06-08T22:39:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00191",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -107,
+    "reason": "Sold on ORD-1106",
+    "ref": "o_1106",
+    "at": "2026-06-09T01:48:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00238",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -24,
+    "reason": "Sold on ORD-1106",
+    "ref": "o_1106",
+    "at": "2026-06-09T01:48:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00033",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1104",
+    "ref": "o_1104",
+    "at": "2026-06-10T01:09:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00059",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1104",
+    "ref": "o_1104",
+    "at": "2026-06-10T01:09:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00135",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "receipt",
+    "qty": 25,
+    "reason": "PO from CareLink Distribution",
+    "at": "2026-06-13T01:14:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00253",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "receipt",
+    "qty": 115,
+    "reason": "PO from Vitalis Medical Ltd",
+    "at": "2026-06-14T17:26:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00034",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -24,
+    "reason": "Sold on ORD-1095",
+    "ref": "o_1095",
+    "at": "2026-06-15T00:09:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00108",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1095",
+    "ref": "o_1095",
+    "at": "2026-06-15T00:09:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00192",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -110,
+    "reason": "Sold on ORD-1095",
+    "ref": "o_1095",
+    "at": "2026-06-15T00:09:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00024",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "receipt",
+    "qty": 180,
+    "reason": "PO from CareLink Distribution",
+    "at": "2026-06-15T15:38:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00082",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -36,
+    "reason": "Sold on ORD-1101",
+    "ref": "o_1101",
+    "at": "2026-06-19T20:12:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00193",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -25,
+    "reason": "Sold on ORD-1101",
+    "ref": "o_1101",
+    "at": "2026-06-19T20:12:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00221",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -107,
+    "reason": "Sold on ORD-1101",
+    "ref": "o_1101",
+    "at": "2026-06-19T20:12:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00210",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "receipt",
+    "qty": 699,
+    "reason": "PO from CareLink Distribution",
+    "at": "2026-06-20T00:38:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00109",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1094",
+    "ref": "o_1094",
+    "at": "2026-06-20T01:05:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00110",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1103",
+    "ref": "o_1103",
+    "at": "2026-06-22T23:33:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00194",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -24,
+    "reason": "Sold on ORD-1103",
+    "ref": "o_1103",
+    "at": "2026-06-22T23:33:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00015",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1105",
+    "ref": "o_1105",
+    "at": "2026-06-26T19:53:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00172",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1110",
+    "ref": "o_1110",
+    "at": "2026-07-05T15:55:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00181",
+    "productId": "p_examination-gloves",
+    "type": "receipt",
+    "qty": 1115,
+    "reason": "PO from CareLink Distribution",
+    "at": "2026-07-06T17:29:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00160",
+    "productId": "p_stereo-microscope",
+    "type": "receipt",
+    "qty": 9,
+    "reason": "PO from LabCore Instruments",
+    "at": "2026-07-06T20:50:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00143",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1109",
+    "ref": "o_1109",
+    "at": "2026-07-14T01:25:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00258",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -12,
+    "reason": "Sold on ORD-1109",
+    "ref": "o_1109",
+    "at": "2026-07-14T01:25:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00195",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -43,
+    "reason": "Sold on ORD-1112",
+    "ref": "o_1112",
+    "at": "2026-07-17T17:36:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00129",
+    "productId": "p_surgical-instrument-set",
+    "type": "sale",
+    "qty": -23,
+    "reason": "Sold on ORD-1108",
+    "ref": "o_1108",
+    "at": "2026-07-20T15:53:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00239",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -27,
+    "reason": "Sold on ORD-1108",
+    "ref": "o_1108",
+    "at": "2026-07-20T15:53:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00173",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1114",
+    "ref": "o_1114",
+    "at": "2026-07-21T18:47:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00196",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -108,
+    "reason": "Sold on ORD-1114",
+    "ref": "o_1114",
+    "at": "2026-07-21T18:47:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00222",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -39,
+    "reason": "Sold on ORD-1114",
+    "ref": "o_1114",
+    "at": "2026-07-21T18:47:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00002",
+    "productId": "p_ultrasound-imaging-system",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1115",
+    "ref": "o_1115",
+    "at": "2026-07-26T21:30:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00083",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -96,
+    "reason": "Sold on ORD-1115",
+    "ref": "o_1115",
+    "at": "2026-07-26T21:30:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00197",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -57,
+    "reason": "Sold on ORD-1111",
+    "ref": "o_1111",
+    "at": "2026-07-27T18:01:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00223",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -76,
+    "reason": "Sold on ORD-1111",
+    "ref": "o_1111",
+    "at": "2026-07-27T18:01:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00130",
+    "productId": "p_surgical-instrument-set",
+    "type": "sale",
+    "qty": -15,
+    "reason": "Sold on ORD-1118",
+    "ref": "o_1118",
+    "at": "2026-08-03T01:59:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00224",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -63,
+    "reason": "Sold on ORD-1118",
+    "ref": "o_1118",
+    "at": "2026-08-03T01:59:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00084",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -57,
+    "reason": "Sold on ORD-1120",
+    "ref": "o_1120",
+    "at": "2026-08-05T21:40:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00174",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1120",
+    "ref": "o_1120",
+    "at": "2026-08-05T21:40:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00198",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -79,
+    "reason": "Sold on ORD-1120",
+    "ref": "o_1120",
+    "at": "2026-08-05T21:40:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00085",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -76,
+    "reason": "Sold on ORD-1125",
+    "ref": "o_1125",
+    "at": "2026-08-08T00:24:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00240",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -16,
+    "reason": "Sold on ORD-1125",
+    "ref": "o_1125",
+    "at": "2026-08-08T00:24:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00035",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1117",
+    "ref": "o_1117",
+    "at": "2026-08-08T15:54:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00133",
+    "productId": "p_operating-table-and-surgical-light",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1127",
+    "ref": "o_1127",
+    "at": "2026-08-09T19:04:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00241",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -16,
+    "reason": "Sold on ORD-1127",
+    "ref": "o_1127",
+    "at": "2026-08-09T19:04:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00111",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1123",
+    "ref": "o_1123",
+    "at": "2026-08-12T15:50:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00175",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1123",
+    "ref": "o_1123",
+    "at": "2026-08-12T15:50:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00036",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -8,
+    "reason": "Sold on ORD-1126",
+    "ref": "o_1126",
+    "at": "2026-08-13T21:40:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00112",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1126",
+    "ref": "o_1126",
+    "at": "2026-08-13T21:40:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00037",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -9,
+    "reason": "Sold on ORD-1122",
+    "ref": "o_1122",
+    "at": "2026-08-16T22:31:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00176",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1122",
+    "ref": "o_1122",
+    "at": "2026-08-16T22:31:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00259",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -22,
+    "reason": "Sold on ORD-1122",
+    "ref": "o_1122",
+    "at": "2026-08-16T22:31:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00038",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -20,
+    "reason": "Sold on ORD-1116",
+    "ref": "o_1116",
+    "at": "2026-08-22T16:25:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00199",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -104,
+    "reason": "Sold on ORD-1124",
+    "ref": "o_1124",
+    "at": "2026-08-23T16:21:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00069",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "receipt",
+    "qty": 661,
+    "reason": "PO from CareLink Distribution",
+    "at": "2026-08-23T19:22:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00060",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1119",
+    "ref": "o_1119",
+    "at": "2026-08-24T17:57:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00225",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -93,
+    "reason": "Sold on ORD-1119",
+    "ref": "o_1119",
+    "at": "2026-08-24T17:57:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00086",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -34,
+    "reason": "Sold on ORD-1121",
+    "ref": "o_1121",
+    "at": "2026-08-26T01:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00113",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1121",
+    "ref": "o_1121",
+    "at": "2026-08-26T01:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00144",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1121",
+    "ref": "o_1121",
+    "at": "2026-08-26T01:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00149",
+    "productId": "p_patient-transport-stretcher",
+    "type": "receipt",
+    "qty": 18,
+    "reason": "PO from CareLink Distribution",
+    "at": "2026-08-29T22:40:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00200",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -84,
+    "reason": "Sold on ORD-1131",
+    "ref": "o_1131",
+    "at": "2026-09-08T15:51:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00242",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -14,
+    "reason": "Sold on ORD-1131",
+    "ref": "o_1131",
+    "at": "2026-09-08T15:51:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00114",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1133",
+    "ref": "o_1133",
+    "at": "2026-09-08T23:05:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00154",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1134",
+    "ref": "o_1134",
+    "at": "2026-09-12T20:14:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00201",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -29,
+    "reason": "Sold on ORD-1134",
+    "ref": "o_1134",
+    "at": "2026-09-12T20:14:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00260",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -25,
+    "reason": "Sold on ORD-1134",
+    "ref": "o_1134",
+    "at": "2026-09-12T20:14:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00226",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -114,
+    "reason": "Sold on ORD-1135",
+    "ref": "o_1135",
+    "at": "2026-09-12T21:08:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00061",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1136",
+    "ref": "o_1136",
+    "at": "2026-09-14T01:15:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00202",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -58,
+    "reason": "Sold on ORD-1136",
+    "ref": "o_1136",
+    "at": "2026-09-14T01:15:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00062",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1142",
+    "ref": "o_1142",
+    "at": "2026-09-17T20:19:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00203",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -103,
+    "reason": "Sold on ORD-1142",
+    "ref": "o_1142",
+    "at": "2026-09-17T20:19:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00155",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1144",
+    "ref": "o_1144",
+    "at": "2026-09-18T00:13:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00204",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -88,
+    "reason": "Sold on ORD-1144",
+    "ref": "o_1144",
+    "at": "2026-09-18T00:13:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00063",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1130",
+    "ref": "o_1130",
+    "at": "2026-09-18T23:26:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00115",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1130",
+    "ref": "o_1130",
+    "at": "2026-09-18T23:26:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00116",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1141",
+    "ref": "o_1141",
+    "at": "2026-09-22T17:54:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00156",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1141",
+    "ref": "o_1141",
+    "at": "2026-09-22T17:54:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00205",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -36,
+    "reason": "Sold on ORD-1141",
+    "ref": "o_1141",
+    "at": "2026-09-22T17:54:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00016",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1137",
+    "ref": "o_1137",
+    "at": "2026-09-22T18:29:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00117",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1137",
+    "ref": "o_1137",
+    "at": "2026-09-22T18:29:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00127",
+    "productId": "p_surgical-instrument-set",
+    "type": "receipt",
+    "qty": 37,
+    "reason": "PO from Sterix Surgical Co.",
+    "at": "2026-09-22T21:38:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00118",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1139",
+    "ref": "o_1139",
+    "at": "2026-09-23T01:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00243",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -13,
+    "reason": "Sold on ORD-1139",
+    "ref": "o_1139",
+    "at": "2026-09-23T01:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00231",
+    "productId": "p_compressor-nebuliser",
+    "type": "receipt",
+    "qty": 139,
+    "reason": "PO from Vitalis Medical Ltd",
+    "at": "2026-09-25T15:59:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00261",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -16,
+    "reason": "Sold on ORD-1143",
+    "ref": "o_1143",
+    "at": "2026-09-27T20:35:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00017",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1140",
+    "ref": "o_1140",
+    "at": "2026-09-27T22:17:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00039",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -20,
+    "reason": "Sold on ORD-1140",
+    "ref": "o_1140",
+    "at": "2026-09-27T22:17:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00206",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -114,
+    "reason": "Sold on ORD-1140",
+    "ref": "o_1140",
+    "at": "2026-09-27T22:17:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00157",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1132",
+    "ref": "o_1132",
+    "at": "2026-09-28T16:48:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00045",
+    "productId": "p_bedside-patient-monitor",
+    "type": "receipt",
+    "qty": 42,
+    "reason": "PO from Medira Healthcare GmbH",
+    "at": "2026-09-29T17:28:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00087",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -35,
+    "reason": "Sold on ORD-1129",
+    "ref": "o_1129",
+    "at": "2026-10-01T00:06:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00177",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1129",
+    "ref": "o_1129",
+    "at": "2026-10-01T00:06:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00119",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1150",
+    "ref": "o_1150",
+    "at": "2026-10-02T01:27:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00163",
+    "productId": "p_stereo-microscope",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1150",
+    "ref": "o_1150",
+    "at": "2026-10-02T01:27:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00064",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1145",
+    "ref": "o_1145",
+    "at": "2026-10-07T17:44:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00207",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -75,
+    "reason": "Sold on ORD-1145",
+    "ref": "o_1145",
+    "at": "2026-10-07T17:44:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00227",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -49,
+    "reason": "Sold on ORD-1145",
+    "ref": "o_1145",
+    "at": "2026-10-07T17:44:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00005",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "receipt",
+    "qty": 36,
+    "reason": "PO from Vitalis Medical Ltd",
+    "at": "2026-10-07T23:00:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00265",
+    "productId": "p_anaesthesia-workstation",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1147",
+    "ref": "o_1147",
+    "at": "2026-10-08T20:31:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00088",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -48,
+    "reason": "Sold on ORD-1156",
+    "ref": "o_1156",
+    "at": "2026-10-09T15:42:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00120",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1156",
+    "ref": "o_1156",
+    "at": "2026-10-09T15:42:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00065",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1148",
+    "ref": "o_1148",
+    "at": "2026-10-09T16:18:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00244",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1148",
+    "ref": "o_1148",
+    "at": "2026-10-09T16:18:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00018",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1157",
+    "ref": "o_1157",
+    "at": "2026-10-09T16:39:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00089",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -73,
+    "reason": "Sold on ORD-1157",
+    "ref": "o_1157",
+    "at": "2026-10-09T16:39:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00166",
+    "productId": "p_benchtop-centrifuge",
+    "type": "receipt",
+    "qty": 23,
+    "reason": "PO from LabCore Instruments",
+    "at": "2026-10-10T21:25:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00121",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1153",
+    "ref": "o_1153",
+    "at": "2026-10-13T00:08:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00228",
+    "productId": "p_face-masks-and-sample-collection-tubes",
+    "type": "sale",
+    "qty": -66,
+    "reason": "Sold on ORD-1154",
+    "ref": "o_1154",
+    "at": "2026-10-14T21:15:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00245",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -24,
+    "reason": "Sold on ORD-1154",
+    "ref": "o_1154",
+    "at": "2026-10-14T21:15:00.000Z",
+    "by": "u_kofi"
+  },
+  {
+    "id": "t_00040",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -16,
+    "reason": "Sold on ORD-1146",
+    "ref": "o_1146",
+    "at": "2026-10-16T15:34:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00122",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1146",
+    "ref": "o_1146",
+    "at": "2026-10-16T15:34:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00090",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -72,
+    "reason": "Sold on ORD-1151",
+    "ref": "o_1151",
+    "at": "2026-10-16T16:33:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00066",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1152",
+    "ref": "o_1152",
+    "at": "2026-10-22T19:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00145",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1152",
+    "ref": "o_1152",
+    "at": "2026-10-22T19:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00146",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1149",
+    "ref": "o_1149",
+    "at": "2026-10-25T21:01:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00246",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1149",
+    "ref": "o_1149",
+    "at": "2026-10-25T21:01:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00019",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1155",
+    "ref": "o_1155",
+    "at": "2026-10-30T23:44:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00147",
+    "productId": "p_adjustable-hospital-bed",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1167",
+    "ref": "o_1167",
+    "at": "2026-11-08T16:45:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00164",
+    "productId": "p_stereo-microscope",
+    "type": "sale",
+    "qty": -3,
+    "reason": "Sold on ORD-1158",
+    "ref": "o_1158",
+    "at": "2026-11-08T19:27:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00247",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -12,
+    "reason": "Sold on ORD-1158",
+    "ref": "o_1158",
+    "at": "2026-11-08T19:27:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00091",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -27,
+    "reason": "Sold on ORD-1162",
+    "ref": "o_1162",
+    "at": "2026-11-10T21:18:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00123",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1169",
+    "ref": "o_1169",
+    "at": "2026-11-11T17:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00248",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -7,
+    "reason": "Sold on ORD-1169",
+    "ref": "o_1169",
+    "at": "2026-11-11T17:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00262",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -25,
+    "reason": "Sold on ORD-1169",
+    "ref": "o_1169",
+    "at": "2026-11-11T17:27:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00020",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1164",
+    "ref": "o_1164",
+    "at": "2026-11-13T19:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00124",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1164",
+    "ref": "o_1164",
+    "at": "2026-11-13T19:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00249",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -18,
+    "reason": "Sold on ORD-1164",
+    "ref": "o_1164",
+    "at": "2026-11-13T19:49:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00250",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -8,
+    "reason": "Sold on ORD-1166",
+    "ref": "o_1166",
+    "at": "2026-11-15T17:58:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00041",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -18,
+    "reason": "Sold on ORD-1161",
+    "ref": "o_1161",
+    "at": "2026-11-16T01:07:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00092",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -40,
+    "reason": "Sold on ORD-1161",
+    "ref": "o_1161",
+    "at": "2026-11-16T01:07:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00021",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1163",
+    "ref": "o_1163",
+    "at": "2026-11-18T02:33:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00178",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1159",
+    "ref": "o_1159",
+    "at": "2026-11-20T01:25:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00131",
+    "productId": "p_surgical-instrument-set",
+    "type": "sale",
+    "qty": -16,
+    "reason": "Sold on ORD-1165",
+    "ref": "o_1165",
+    "at": "2026-11-22T20:32:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00158",
+    "productId": "p_patient-transport-stretcher",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1165",
+    "ref": "o_1165",
+    "at": "2026-11-22T20:32:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00263",
+    "productId": "p_oxygen-flowmeter-and-regulator",
+    "type": "sale",
+    "qty": -28,
+    "reason": "Sold on ORD-1165",
+    "ref": "o_1165",
+    "at": "2026-11-22T20:32:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00067",
+    "productId": "p_bedside-patient-monitor",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1160",
+    "ref": "o_1160",
+    "at": "2026-11-22T22:08:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00251",
+    "productId": "p_compressor-nebuliser",
+    "type": "sale",
+    "qty": -6,
+    "reason": "Sold on ORD-1160",
+    "ref": "o_1160",
+    "at": "2026-11-22T22:08:00.000Z",
+    "by": "u_zainab"
+  },
+  {
+    "id": "t_00022",
+    "productId": "p_wall-mounted-diagnostic-station",
+    "type": "sale",
+    "qty": -5,
+    "reason": "Sold on ORD-1168",
+    "ref": "o_1168",
+    "at": "2026-11-23T22:29:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00266",
+    "productId": "p_bedside-patient-monitor",
+    "type": "adjustment",
+    "qty": -1,
+    "reason": "Damaged in transit, written off",
+    "at": "2026-11-25T23:22:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00093",
+    "productId": "p_fingertip-pulse-oximeter",
+    "type": "sale",
+    "qty": -75,
+    "reason": "Sold on ORD-1172",
+    "ref": "o_1172",
+    "at": "2026-12-01T17:51:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00003",
+    "productId": "p_ultrasound-imaging-system",
+    "type": "sale",
+    "qty": -1,
+    "reason": "Sold on ORD-1170",
+    "ref": "o_1170",
+    "at": "2026-12-01T22:41:00.000Z",
+    "by": "u_funmi"
+  },
+  {
+    "id": "t_00268",
+    "productId": "p_infusion-pump",
+    "type": "adjustment",
+    "qty": 2,
+    "reason": "Stock count correction",
+    "at": "2026-12-05T01:42:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00042",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -26,
+    "reason": "Sold on ORD-1173",
+    "ref": "o_1173",
+    "at": "2026-12-07T16:55:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00125",
+    "productId": "p_infusion-pump",
+    "type": "sale",
+    "qty": -2,
+    "reason": "Sold on ORD-1173",
+    "ref": "o_1173",
+    "at": "2026-12-07T16:55:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00208",
+    "productId": "p_examination-gloves",
+    "type": "sale",
+    "qty": -20,
+    "reason": "Sold on ORD-1173",
+    "ref": "o_1173",
+    "at": "2026-12-07T16:55:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00267",
+    "productId": "p_examination-gloves",
+    "type": "adjustment",
+    "qty": -20,
+    "reason": "Expired stock removed",
+    "at": "2026-12-07T17:30:00.000Z",
+    "by": "u_chidi"
+  },
+  {
+    "id": "t_00043",
+    "productId": "p_digital-blood-pressure-monitor",
+    "type": "sale",
+    "qty": -24,
+    "reason": "Sold on ORD-1171",
+    "ref": "o_1171",
+    "at": "2026-12-07T22:40:00.000Z",
+    "by": "u_emeka"
+  },
+  {
+    "id": "t_00179",
+    "productId": "p_benchtop-centrifuge",
+    "type": "sale",
+    "qty": -4,
+    "reason": "Sold on ORD-1171",
+    "ref": "o_1171",
+    "at": "2026-12-07T22:40:00.000Z",
+    "by": "u_emeka"
+  }
+]

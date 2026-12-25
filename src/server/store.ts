@@ -81,4 +81,4 @@ export async function saved<T extends { ok: true }>(result: T): Promise<T | { ok
 }
 
 /** Await in routes whose caller must know the write landed (e.g. gateway webhooks, which retry on failure). */
-export { dbSettled as settled } from "./db";
+export { dbSettled as settled, dbTrusted, confirmWrites } from "./db";

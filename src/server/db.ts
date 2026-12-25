@@ -39,6 +39,8 @@ type DbState = {
   pending: number;
   writes: number;
   needsReload: boolean;
+  /** A write failed and the snapshot hasn't been reloaded since, so it may hold rows the database doesn't. */
+  stale: boolean;
   failures: number;
   ownerChecked?: boolean;
   loadedAt?: string;
@@ -53,7 +55,7 @@ export const dbConfigured = () => Boolean(process.env.SUPABASE_URL && secretKey(
 const g = globalThis as unknown as { __tmDb?: DbState };
 function state(): DbState {
   return (g.__tmDb ??= {
-    data: {}, bounds: {}, ready: false, queue: Promise.resolve(), pending: 0, writes: 0, needsReload: false, failures: 0,
+    data: {}, bounds: {}, ready: false, queue: Promise.resolve(), pending: 0, writes: 0, needsReload: false, stale: false, failures: 0,
   });
 }
 
@@ -130,6 +132,7 @@ export function hydrate(): Promise<boolean> {
         s.bounds[n] = { min: rows.length ? Number(rows[0].position) : 0, max: rows.length ? Number(rows[rows.length - 1].position) : -1 };
       }
       s.ready = true;
+      s.stale = false;
       s.loadedAt = new Date().toISOString();
       if (!s.ownerChecked) {
         s.ownerChecked = true; // once per process, so a refused insert can't loop through reloads
@@ -190,6 +193,7 @@ function enqueue(label: string, op: Op) {
     .catch((e: Error) => {
       s.lastError = { at: new Date().toISOString(), message: `${label}: ${e.message}` };
       s.needsReload = true;
+      s.stale = true;
       s.failures++;
       console.error(`[db] write failed (${label}): ${e.message}. Reloading from Supabase.`);
     })
@@ -211,6 +215,18 @@ export async function confirmWrites(): Promise<string | null> {
   if (s.failures === before) return null;
   await s.loading?.catch(() => {}); // show what the database really holds
   return s.lastError?.message ?? "Unknown error";
+}
+
+/**
+ * False while the snapshot can't be trusted after a failed write. Webhooks check this first and ask the sender to retry:
+ * otherwise a message that only reached memory would look "already stored" on the retry, and be lost.
+ */
+export async function dbTrusted(): Promise<boolean> {
+  const s = state();
+  if (!dbConfigured() || !s.stale) return true;
+  await s.queue;
+  await hydrate().catch(() => {});
+  return !state().stale;
 }
 
 /** Resolves once every write made so far has reached Supabase (or failed and been logged). */

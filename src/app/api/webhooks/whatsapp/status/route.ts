@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { settled } from "@/server/store";
+import { confirmWrites, dbTrusted } from "@/server/store";
 import { timingSafeEqual } from "node:crypto";
 import { applyStatus, seenEvent } from "@/modules/outbound/service";
 import type { MessageStatus } from "@/server/types";
@@ -15,8 +15,10 @@ export async function POST(req: Request) {
   if (!secret || !eq(given, secret)) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   const e = (await req.json().catch(() => null)) as { event_id?: string; event?: string; message_id?: string; status?: string } | null;
   if (!e?.event_id || e.event !== "message_status" || !e.message_id || !STATUSES.includes(e.status as MessageStatus)) return NextResponse.json({ error: "bad event" }, { status: 422 });
-  if (seenEvent(e.event_id)) return NextResponse.json({ ok: true, duplicate: true });
+  if (!(await dbTrusted())) return NextResponse.json({ error: "not saved, try again" }, { status: 503 }); // the gateway retries
   applyStatus(e.message_id, e.status as MessageStatus); // unknown message ids are accepted and ignored, per the gateway's contract
-  await settled(); // answer only once the receipt is stored
+  const duplicate = seenEvent(e.event_id); // recorded after the receipt, which only ever moves forward, so a retry can't skip it
+  if (await confirmWrites()) return NextResponse.json({ error: "not saved, try again" }, { status: 503 });
+  if (duplicate) return NextResponse.json({ ok: true, duplicate: true });
   return NextResponse.json({ ok: true });
 }

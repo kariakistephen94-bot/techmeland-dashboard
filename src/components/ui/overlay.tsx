@@ -59,7 +59,7 @@ export function Modal({ open, onClose, title, description, children, footer, cla
         <div className="mx-auto mt-2 h-1 w-9 rounded-full bg-border-strong sm:hidden" aria-hidden />
         <Head title={title} description={description} onClose={onClose} />
         <div className="flex-1 overflow-y-auto px-5 py-4">{children}</div>
-        {footer && <div className="pb-safe flex flex-col-reverse gap-2 border-t border-border px-5 py-3 sm:flex-row sm:justify-end">{footer}</div>}
+        {footer && <div className="flex flex-col-reverse gap-2 border-t border-border px-5 pb-[max(env(safe-area-inset-bottom),1rem)] pt-4 sm:flex-row sm:justify-end">{footer}</div>}
       </div>
     </div>,
     document.body
@@ -77,7 +77,7 @@ export function Drawer({ open, onClose, title, description, children, footer, cl
         className={cn("relative flex h-full w-full flex-col border-l border-border bg-surface shadow-lg outline-none animate-slide-in-right sm:max-w-[480px]", className)}>
         <Head title={title} description={description} onClose={onClose} />
         <div className="flex-1 overflow-y-auto px-5 py-4">{children}</div>
-        {footer && <div className="pb-safe flex flex-col-reverse gap-2 border-t border-border px-5 py-3 sm:flex-row sm:justify-end">{footer}</div>}
+        {footer && <div className="flex flex-col-reverse gap-2 border-t border-border px-5 pb-[max(env(safe-area-inset-bottom),1rem)] pt-4 sm:flex-row sm:justify-end">{footer}</div>}
       </div>
     </div>,
     document.body

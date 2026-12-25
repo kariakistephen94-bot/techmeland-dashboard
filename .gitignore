@@ -10,3 +10,4 @@ gateway/auth_state
 gateway/data
 gateway/.env
 .run
+leads

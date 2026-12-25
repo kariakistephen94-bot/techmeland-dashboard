@@ -10,7 +10,7 @@ export async function whatsappState() {
   for (const c of all("customers")) names.set(`customer:${c.id}`, { type: "customer", id: c.id, name: c.name });
   for (const l of all("leads")) names.set(`lead:${l.id}`, { type: "lead", id: l.id, name: l.company });
 
-  const msgs = all("messages").filter((m) => m.channel === "whatsapp");
+  const msgs = all("messages").filter((m) => m.channel === "whatsapp" && !/@(newsletter|broadcast)$/.test(m.address)); // channel posts stored before they were ignored
   const threads = new Map<string, typeof msgs>();
   for (const m of msgs) { const k = m.contactId ? `${m.contactType}:${m.contactId}` : `addr:${phoneKey(m.address)}`; threads.set(k, [...(threads.get(k) ?? []), m]); }
   const conversations = [...threads.entries()].map(([key, list]) => {

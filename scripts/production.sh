@@ -24,7 +24,9 @@ start() {
     if [[ -n "$pid" ]] && ! ours "$pid"; then echo "Another program is using port $p, so Techmeland can't start."; return 1; fi
   done
   if [[ -z "$(listener "$GW_PORT")" && -f gateway/.env ]]; then
-    (cd gateway && PORT="$GW_PORT" STATUS_WEBHOOK_URL="http://127.0.0.1:$PORT/api/webhooks/whatsapp/status" WEBHOOK_URL="http://127.0.0.1:$PORT/api/webhooks/whatsapp/inbound" \
+    # Worked out first: written inline after PORT=…, $PORT would already mean the gateway's own port.
+    local hooks="http://127.0.0.1:$PORT/api/webhooks/whatsapp"
+    (cd gateway && PORT="$GW_PORT" STATUS_WEBHOOK_URL="$hooks/status" WEBHOOK_URL="$hooks/inbound" \
       nohup node --env-file=.env src/server.js >> "$RUN/gateway.log" 2>&1 < /dev/null &)
   fi
   if [[ -z "$(listener "$PORT")" ]]; then

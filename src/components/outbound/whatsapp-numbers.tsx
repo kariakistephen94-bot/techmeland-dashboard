@@ -14,6 +14,10 @@ const STATE: Record<LinkedNumber["state"], { label: string; tone: "success" | "w
 const SHOWN = 8;
 const PENDING = ["starting", "qr", "connecting"];
 
+/** The dashboard itself may be restarting or offline. Say so in a message instead of breaking the page. */
+const attempt = <T extends { ok: boolean }>(p: Promise<T>): Promise<T | { ok: false; error: string }> =>
+  p.catch(() => ({ ok: false as const, error: "Can't reach Techmeland right now. Check it's running, then refresh the page and try again." }));
+
 /** Every linked number, with no limit on how many. Linking happens in a dialog that shows that number's own code. */
 export function NumbersCard({ status, onStatus }: { status: GatewayStatus; onStatus: (s: GatewayStatus) => void }) {
   const router = useRouter(); const toast = useToast();
@@ -50,12 +54,12 @@ export function NumbersCard({ status, onStatus }: { status: GatewayStatus; onSta
 
   const fail = (title: string, description: string) => toast({ tone: "danger", title, description });
   const scan = (id: string, isNew: boolean) => { done.current.delete(id); setQr(null); setDialog({ kind: "scan", id, isNew }); };
-  const add = () => start(async () => { const r = await addWhatsAppNumber(label); if (!r.ok) return fail("Couldn't start", r.error); scan(r.data!.id, true); });
-  const again = (id: string, isNew: boolean) => start(async () => { const r = await relinkWhatsAppNumber(id); if (!r.ok) return fail("Couldn't start", r.error); scan(id, isNew); });
-  const rename = (n: LinkedNumber) => start(async () => { const r = await renameWhatsAppNumber(n.id, label); if (!r.ok) return fail("Couldn't save", r.error); setDialog(null); router.refresh(); });
-  const remove = (n: LinkedNumber) => start(async () => { const r = await removeWhatsAppNumber(n.id, true); setDialog(null); if (!r.ok) return fail("Couldn't unlink", r.error); toast({ tone: "success", title: n.number ? "Number unlinked" : "Removed", description: numberName(n) }); router.refresh(); });
+  const add = () => start(async () => { const r = await attempt(addWhatsAppNumber(label)); if (!r.ok) return fail("Couldn't start", r.error); scan(r.data!.id, true); });
+  const again = (id: string, isNew: boolean) => start(async () => { const r = await attempt(relinkWhatsAppNumber(id)); if (!r.ok) return fail("Couldn't start", r.error); scan(id, isNew); });
+  const rename = (n: LinkedNumber) => start(async () => { const r = await attempt(renameWhatsAppNumber(n.id, label)); if (!r.ok) return fail("Couldn't save", r.error); setDialog(null); router.refresh(); });
+  const remove = (n: LinkedNumber) => start(async () => { const r = await attempt(removeWhatsAppNumber(n.id, true)); setDialog(null); if (!r.ok) return fail("Couldn't unlink", r.error); toast({ tone: "success", title: n.number ? "Number unlinked" : "Removed", description: numberName(n) }); router.refresh(); });
   // Closing the dialog before scanning a new number leaves nothing behind.
-  const cancelScan = () => { const d = dialog; setDialog(null); setQr(null); if (d?.kind === "scan" && d.isNew && scanning?.state !== "open" && scanning?.state !== "connecting") start(async () => { await removeWhatsAppNumber(d.id, true); router.refresh(); }); };
+  const cancelScan = () => { const d = dialog; setDialog(null); setQr(null); if (d?.kind === "scan" && d.isNew && scanning?.state !== "open" && scanning?.state !== "connecting") start(async () => { await attempt(removeWhatsAppNumber(d.id, true)); router.refresh(); }); };
 
   return (
     <Card>

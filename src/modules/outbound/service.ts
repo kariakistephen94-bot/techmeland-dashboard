@@ -75,6 +75,8 @@ export function handleInbound(msg: { id: string; from: string; text: string | nu
   const digits = msg.from.replace(/@.*/, "");
   const resolved = msg.phoneResolution !== "unresolved";
   const contact = resolved ? contactByPhone(digits) : null;
+  // Before the "already stored" check: on a retry, the message may have been saved but not the opt-out.
+  if (resolved && isStopMessage(msg.text)) addOptOut("whatsapp", digits, "Replied STOP");
   if (all("messages").some((m) => m.providerId === msg.id && m.direction === "in")) return; // already stored
   const at = msg.timestamp ? new Date(msg.timestamp * 1000).toISOString() : new Date().toISOString();
   const row = recordMessage({
@@ -86,7 +88,6 @@ export function handleInbound(msg: { id: string; from: string; text: string | nu
     log(contact.type, contact.id, "whatsapp", "WhatsApp reply", msg.text ?? undefined);
     if (contact.type === "lead") { const l = find("leads", contact.id); if (l) update("leads", l.id, { lastContactAt: at, status: l.status === "new" ? "contacted" : l.status }); }
   }
-  if (resolved && isStopMessage(msg.text)) addOptOut("whatsapp", digits, "Replied STOP");
 }
 
 export { normalizePhone };

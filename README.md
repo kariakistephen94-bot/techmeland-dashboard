@@ -41,6 +41,23 @@ loaded at start-up, writes through to Supabase in order, reloads if Supabase ref
 to pick up edits made in the dashboard. RLS is on with no policies, so the publishable key can read nothing.
 It assumes one long-running server (`next start` on a VPS/container, like the WhatsApp gateway), not serverless.
 
+### Connect the public website
+
+Lets the website (hosted on Vercel) read public product details and add enquiries to Leads. It cannot read customers, leads, costs or stock.
+
+1. In Supabase, **SQL Editor → New query**, paste all of `supabase/migrations/0002_website.sql` and press **Run**. It only adds things.
+2. In the Terminal app, make a secret: `openssl rand -hex 32`. Keep it somewhere safe.
+3. Make its hash: `printf %s 'PASTE-THE-SECRET' | shasum -a 256`. Copy the 64 characters before the dash.
+4. In a new Supabase query, run this with the **hash**, never the secret:
+   ```sql
+   insert into private.website_secret (hash) values ('PASTE-THE-HASH')
+   on conflict (id) do update set hash = excluded.hash;
+   ```
+5. In Vercel, add the **secret** as `WEBSITE_ENQUIRY_SECRET` (steps in the website's README).
+
+To change the secret, repeat steps 2 to 5 and redeploy the website. To cut the website off at once: `delete from private.website_secret;`.
+The rules for matching known contacts live in both that file and `src/modules/crm/website.ts`; change them together.
+
 ## Medi, the AI assistant
 
 Floating mascot in the corner (above the tab bar on phones). One conversation, two views:

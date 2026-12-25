@@ -143,7 +143,7 @@ function VoiceView() {
           {a.speakingId ? <Square className="size-4" /> : <RotateCcw className="size-4" />}
         </button>
       </div>
-      <p className="pb-safe px-4 pb-3 text-center text-2xs leading-4 text-muted">
+      <p className="px-4 pb-[max(env(safe-area-inset-bottom),0.75rem)] text-center text-2xs leading-4 text-muted">
         {a.caps.voiceAgent ? "Voice by ElevenLabs" : a.canDictate ? "Using your browser's voice · connect ElevenLabs for Medi's real voice" : "Tap a question to hear Medi · connect ElevenLabs to talk"}
       </p>
     </div>
@@ -186,7 +186,7 @@ function ReadView() {
           <Suggestions compact />
         </div>
       )}
-      <form className="pb-safe flex items-center gap-2 p-3" onSubmit={(e) => { e.preventDefault(); send(); }}>
+      <form className="flex items-center gap-2 p-3 pb-[max(env(safe-area-inset-bottom),0.75rem)]" onSubmit={(e) => { e.preventDefault(); send(); }}>
         <button type="button" onClick={() => a.setView("voice")} aria-label="Switch to voice"
           className="flex size-10 shrink-0 items-center justify-center rounded-full border border-border text-ink-2 hover:bg-subtle">
           <Mic className="size-4" />

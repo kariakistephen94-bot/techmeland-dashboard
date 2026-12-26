@@ -49,14 +49,14 @@
 .medi * { transform-box: fill-box; }
 .medi-float { animation: medi-float 3.6s ease-in-out infinite; transform-box: view-box; transform-origin: 60px 100px; }
 .medi-shadow { animation: medi-shadow 3.6s ease-in-out infinite; transform-origin: center; }
-.medi-eye { fill: #8BF0C4; transform-origin: center; animation: medi-blink 5s infinite; }
-.medi-cross rect { fill: #8BF0C4; transition: fill .3s; }
+.medi-eye { fill: #B2F488; transform-origin: center; animation: medi-blink 5s infinite; }
+.medi-cross rect { fill: #B2F488; transition: fill .3s; }
 .medi-cross { transform-origin: center; }
 .medi-halo { stroke: transparent; transform-box: view-box; transform-origin: 60px 62px; transition: stroke .3s; }
 .medi-mouth, .medi-sleep, .medi-dots, .medi-z { opacity: 0; transition: opacity .2s; }
 .medi-mouth rect { fill: #E3B8F0; transform-origin: center; }
 
-/* listening: eyes wide, jade cross pulses, halo follows mic level */
+/* listening: eyes wide, green cross pulses, halo follows mic level */
 .medi[data-state="listening"] .medi-eye { animation: medi-blink 5s infinite; transform: scale(1.12); }
 .medi[data-state="listening"] .medi-cross { animation: medi-pulse 1.4s ease-in-out infinite; }
 .medi[data-state="listening"] .medi-halo { stroke: hsl(var(--primary) / .35); transform: scale(calc(.9 + var(--lvl) * .14)); }

@@ -1,21 +1,22 @@
 import { cn } from "@/lib/utils";
+import { MARK, WORD } from "./paths";
 
-/** Techmeland mark: a "T" whose stem continues into a clinical cross. */
-export function LogoMark({ size = 28, className }: { size?: number; className?: string }) {
+/** The lime Techmel mark on its own. `size` is its height. */
+export function LogoMark({ size = 30, className }: { size?: number; className?: string }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 32 32" className={cn("shrink-0", className)} aria-hidden>
-      <rect width="32" height="32" rx="8" className="fill-primary" />
-      <path d="M8 9.5h16v4.2h-5.9V24h-4.2V13.7H8z" fill="white" />
-      <path d="M9.6 17.6h3.4v4.2H9.6zM19 17.6h3.4v4.2H19z" fill="white" opacity=".55" />
+    <svg height={size} width={(size * 140) / 232} viewBox="0 0 140 232" className={cn("shrink-0", className)} aria-hidden>
+      <path fill="#7ADA3C" fillRule="evenodd" d={MARK} />
     </svg>
   );
 }
 
-export function Logo({ collapsed }: { collapsed?: boolean }) {
+/** The full Techmel logo. The word is black in light and white in dark. */
+export function Logo({ collapsed, size = 38, className }: { collapsed?: boolean; size?: number; className?: string }) {
+  if (collapsed) return <LogoMark className={className} />;
   return (
-    <span className="flex items-center gap-2.5">
-      <LogoMark />
-      {!collapsed && <span className="text-md font-semibold tracking-[-0.02em] text-ink">Techmeland</span>}
-    </span>
+    <svg height={size} width={(size * 568) / 232} viewBox="0 0 568 232" className={cn("shrink-0 text-ink", className)} aria-hidden>
+      <path fill="#7ADA3C" fillRule="evenodd" d={MARK} />
+      <path fill="currentColor" fillRule="evenodd" d={WORD} />
+    </svg>
   );
 }

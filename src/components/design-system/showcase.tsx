@@ -71,7 +71,7 @@ export function Showcase() {
   return (
     <>
       <PageHeader eyebrow="Foundation" title="Design system"
-        description="Clinical Jade: the tokens and components every Techmeland screen is built from. Green from surgical scrubs, plum for intelligence, warm linen neutrals — no blue."
+        description="Techmel green: the tokens and components every Techmeland screen is built from. Green from surgical scrubs, plum for intelligence, warm linen neutrals — no blue."
         actions={<Button onClick={() => { navigator.clipboard?.writeText(location.href); toast({ tone: "success", title: "Link copied" }); }}><Copy />Copy link</Button>} />
 
       <nav aria-label="Sections" className="-mx-4 mb-8 flex gap-1 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
@@ -81,7 +81,7 @@ export function Showcase() {
       </nav>
 
       <div className="flex flex-col gap-10">
-        <Section id="colour" title="Colour" description="Jade carries the brand and every primary action. Plum marks AI and informational states, replacing the usual blue. Neutrals are tinted warm-green so white surfaces feel clean, not sterile.">
+        <Section id="colour" title="Colour" description="Green carries the brand and every primary action. Plum marks AI and informational states, replacing the usual blue. Neutrals are tinted warm-green so white surfaces feel clean, not sterile.">
           <p className="eyebrow mb-3">Brand</p>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
             <Swatch name="primary" role="Actions, active nav, focus" large />
@@ -105,7 +105,7 @@ export function Showcase() {
           <p className="eyebrow mb-3 mt-8">Chart series — fixed order, validated for colour-blind separation</p>
           <div className="grid grid-cols-3 gap-4 sm:grid-cols-6">
             {(["series-1", "series-2", "series-3", "series-4", "series-5", "series-6"] as const).map((s, i) => (
-              <Swatch key={s} name={s} role={["Jade", "Ochre", "Rose", "Olive", "Plum", "Clay"][i]} />
+              <Swatch key={s} name={s} role={["Green", "Ochre", "Rose", "Olive", "Plum", "Clay"][i]} />
             ))}
           </div>
         </Section>
@@ -333,7 +333,7 @@ export function Showcase() {
           </div>
         </Section>
 
-        <Section id="assistant" title="Medi, the assistant" description="A jade capsule robot with stethoscope earpieces and a clinical-cross antenna. The cross glows jade while Medi listens and plum while it speaks — the two directions of the conversation never look the same.">
+        <Section id="assistant" title="Medi, the assistant" description="A green capsule robot with stethoscope earpieces and a clinical-cross antenna. The cross glows green while Medi listens and plum while it speaks — the two directions of the conversation never look the same.">
           <Card><CardBody className="flex flex-col items-center gap-6 py-8">
             <Mascot state={voice} size={160} level={0.6} />
             <p className="text-sm font-medium text-ink-2" aria-live="polite">{MASCOT_LABEL[voice]}</p>

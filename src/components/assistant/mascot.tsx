@@ -8,8 +8,8 @@ export const MASCOT_LABEL: Record<MascotState, string> = {
 };
 
 /**
- * Medi — Techmeland's assistant. A jade capsule robot with stethoscope earpieces and a clinical-cross antenna.
- * The cross glows jade while Medi listens and plum while it speaks (same rule as the rest of the product).
+ * Medi — Techmeland's assistant. A green capsule robot with stethoscope earpieces and a clinical-cross antenna.
+ * The cross glows green while Medi listens and plum while it speaks (same rule as the rest of the product).
  * `level` (0–1) is the live audio level; it drives the mouth and the halo while speaking or listening.
  */
 export function Mascot({ state, size = 120, level = 0, className, title }: {
@@ -24,32 +24,32 @@ export function Mascot({ state, size = 120, level = 0, className, title }: {
       className={cn("medi overflow-visible", className)} role="img" aria-label={title ?? `Medi, ${MASCOT_LABEL[state]}`}>
       <defs>
         <linearGradient id={body} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#1E8A61" />
-          <stop offset="100%" stopColor="#0B5A3E" />
+          <stop offset="0%" stopColor="#2E9A14" />
+          <stop offset="100%" stopColor="#015A04" />
         </linearGradient>
         <radialGradient id={visor} cx="0.35" cy="0.25" r="0.9">
-          <stop offset="0%" stopColor="#173328" />
-          <stop offset="100%" stopColor="#07140F" />
+          <stop offset="0%" stopColor="#143217" />
+          <stop offset="100%" stopColor="#061407" />
         </radialGradient>
       </defs>
 
       {/* ground shadow */}
-      <ellipse className="medi-shadow" cx="60" cy="112" rx="26" ry="4" fill="#13201B" opacity=".14" />
+      <ellipse className="medi-shadow" cx="60" cy="112" rx="26" ry="4" fill="#122012" opacity=".14" />
 
       <g className="medi-float">
         {/* halo: audio-reactive while live */}
         <circle className="medi-halo" cx="60" cy="62" r="50" fill="none" strokeWidth="2" />
 
         {/* antenna with clinical cross */}
-        <line x1="60" y1="28" x2="60" y2="15" stroke="#0B5A3E" strokeWidth="3" strokeLinecap="round" />
+        <line x1="60" y1="28" x2="60" y2="15" stroke="#015A04" strokeWidth="3" strokeLinecap="round" />
         <g className="medi-cross">
           <rect x="55.5" y="3" width="9" height="15" rx="2.2" />
           <rect x="52.5" y="6" width="15" height="9" rx="2.2" />
         </g>
 
         {/* stethoscope earpieces */}
-        <rect className="medi-ear" x="9" y="52" width="10" height="22" rx="5" fill="#0B5A3E" />
-        <rect className="medi-ear medi-ear-r" x="101" y="52" width="10" height="22" rx="5" fill="#0B5A3E" />
+        <rect className="medi-ear" x="9" y="52" width="10" height="22" rx="5" fill="#015A04" />
+        <rect className="medi-ear medi-ear-r" x="101" y="52" width="10" height="22" rx="5" fill="#015A04" />
 
         {/* head */}
         <rect x="16" y="26" width="88" height="74" rx="32" fill={`url(#${body})`} />
@@ -69,7 +69,7 @@ export function Mascot({ state, size = 120, level = 0, className, title }: {
         </g>
 
         {/* mouth: bars while speaking, a small smile otherwise */}
-        <path className="medi-smile" d="M54 75 q6 4 12 0" stroke="#8BF0C4" strokeOpacity=".7" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+        <path className="medi-smile" d="M54 75 q6 4 12 0" stroke="#B2F488" strokeOpacity=".7" strokeWidth="2.2" strokeLinecap="round" fill="none" />
         <g className="medi-mouth">
           <rect x="50" y="73" width="3" height="7" rx="1.5" />
           <rect x="55.5" y="71" width="3" height="11" rx="1.5" />

@@ -5,7 +5,7 @@ import { useTheme } from "next-themes";
 import { Bell, Plus, Search, Menu as MenuIcon, ChevronsUpDown, Moon, Sun, Users, LogOut, Building2, UserRoundSearch, Package, Megaphone, FileText, BellOff } from "lucide-react";
 import { Button, Menu, Kbd, EmptyState } from "@/components/ui";
 import { logoutAction } from "@/app/login/actions";
-import { LogoMark } from "@/components/brand/logo";
+import { Logo, LogoMark } from "@/components/brand/logo";
 
 export function Topbar({ onSearch, onMenu }: { onSearch: () => void; onMenu: () => void }) {
   const router = useRouter();
@@ -20,13 +20,12 @@ export function Topbar({ onSearch, onMenu }: { onSearch: () => void; onMenu: () 
           className="-ml-1 flex size-10 items-center justify-center rounded-sm text-ink-2 hover:bg-subtle hover:text-ink md:hidden">
           <MenuIcon className="size-5" />
         </button>
-        <LogoMark size={26} className="md:hidden" />
-        <span className="text-md font-semibold tracking-[-0.02em] text-ink md:hidden">Techmeland</span>
+        <Logo size={36} className="md:hidden" />
       </div>
       <Menu label="Workspace" align="start" width={240}
         trigger={(p) => (
           <button type="button" {...p} className="hidden h-8 items-center gap-2 rounded-sm px-2 text-sm font-medium text-ink hover:bg-subtle lg:flex">
-            <span className="flex size-5 items-center justify-center rounded-xs bg-ink text-2xs font-semibold text-canvas">T</span>
+            <LogoMark size={18} />
             Techmeland<ChevronsUpDown className="size-3.5 text-faint" />
           </button>
         )}

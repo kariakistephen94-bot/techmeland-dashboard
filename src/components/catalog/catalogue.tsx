@@ -50,8 +50,8 @@ export function Catalogue({ products, suppliers }: { products: ProductRow[]; sup
       </div>
 
       <Card className="mt-5">
-        <div className="flex flex-col gap-3 border-b border-border p-3 sm:p-4 lg:flex-row lg:items-center">
-          <div className="min-w-0 flex-1 lg:max-w-sm"><Input leading={<Search />} placeholder="Search name, SKU or brand…" aria-label="Search products" value={list.query} onChange={(e) => list.setQuery(e.target.value)} /></div>
+        <div className="flex flex-col gap-3 border-b border-border p-3 sm:p-4 lg:flex-row lg:flex-wrap lg:items-center">
+          <div className="min-w-0 flex-1 lg:min-w-60 lg:max-w-sm"><Input leading={<Search />} placeholder="Search name, SKU or brand…" aria-label="Search products" value={list.query} onChange={(e) => list.setQuery(e.target.value)} /></div>
           <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
             <Select aria-label="Category" value={category} onChange={(e) => apply(setCategory, "cat", (v) => (p) => p.category === v)(e.target.value)} className="sm:w-48">
               <option value="">All categories</option>{CATEGORIES.map((c) => <option key={c}>{c}</option>)}</Select>
@@ -60,7 +60,7 @@ export function Catalogue({ products, suppliers }: { products: ProductRow[]; sup
             <Select aria-label="Supplier" value={supplier} onChange={(e) => apply(setSupplier, "sup", (v) => (p) => p.supplierId === v)(e.target.value)} className="col-span-2 sm:w-48">
               <option value="">All suppliers</option>{suppliers.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select>
           </div>
-          <div className="flex items-center gap-2 lg:ml-auto">
+          <div className="flex flex-wrap items-center gap-2 lg:ml-auto">
             <Segmented label="View" value={view} onChange={setView} options={[{ value: "grid", label: "Grid" }, { value: "table", label: "Table" }]} />
             <Button className="hidden sm:inline-flex" onClick={() => downloadCsv("techmeland-products.csv", ["SKU", "Name", "Category", "Brand", "Price", "Cost", "Stock", "Minimum"], list.filtered.map((p) => [p.sku, p.name, p.category, p.brand, p.price, p.cost, p.stock, p.minStock]))}><Download />Export</Button>
             <Link href="/products/manage" className={buttonVariants()}><ListChecks />Edit many</Link>

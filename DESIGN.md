@@ -1,4 +1,4 @@
-# Techmeland design system — "Clinical Jade"
+# Techmeland design system — Techmel green
 
 Live reference: run `npm run dev` and open http://localhost:3100/design-system.
 
@@ -9,7 +9,7 @@ buyers work, and deliberately avoids the blue every healthcare and SaaS product 
 
 | Role | Colour | Reasoning |
 |---|---|---|
-| **Primary — Jade** `#0E6B4A` | Surgical-scrub green | Theatre greens exist because green is the complement of blood red and rests the eye. It reads clinical, calm and trustworthy, and it is ownable. |
+| **Primary — Techmel green** `#016E05` (lime `#7ADA3C` in dark, and for the logo mark) | The brand greens | Theatre greens exist because green is the complement of blood red and rests the eye. It reads clinical, calm and trustworthy, and it is ownable. |
 | **Secondary — Plum** `#7A4A86` | Pharmaceutical aubergine | Used for AI, information and the assistant "speaking". Replaces blue as the info colour so nothing reads as a generic template. |
 | **Neutrals — Linen** `#F7F7F4` → `#13201B` | Warm, faintly green-tinted greys | Pure white/grey feels sterile; a slight warmth reads as premium paper. Text is a deep green-black, not navy. |
 | **Status** | Green `#2E8A47`, Iodine amber `#C98A0E`, Arterial red `#C9372C` | Reserved for state. Never used as chart series. Always shown with a word or icon. |
@@ -19,7 +19,7 @@ soft-badge pair ≥ 5:1). `faint` is for placeholders, disabled text and decorat
 
 ### Chart series (fixed order, never cycled)
 
-Jade `#1C845E` · Ochre `#B8891A` · Rose `#C24F72` · Olive `#6C8A2B` · Plum `#8A5A9A` · Clay `#C8683D`
+Green `#016E05` · Ochre `#B8891A` · Rose `#C24F72` · Olive `#6C8A2B` · Plum `#8A5A9A` · Clay `#C8683D`
 
 Validated with the colour-blind separation checker in light and dark mode. Light mode's worst adjacent pair
 (olive/rose, deuteranopia) sits in the 6–8 ΔE band, so charts with ≥ 2 series always carry direct labels or a
@@ -55,4 +55,4 @@ Assistant: `Mascot` (Medi), `AssistantProvider`, `AssistantPanel`, `ChartAnswer`
 3. No invented numbers. A KPI without data shows `—` and why. Demo content is badged **Sample data**.
 4. Phones get their own layout: bottom tab bar + More sheet, tables become cards, modals become sheets,
    inputs are 16px and 40px tall, and nothing scrolls sideways.
-5. Jade = the user's action / listening. Plum = the system's intelligence / speaking.
+5. Green = the user's action / listening. Plum = the system's intelligence / speaking.

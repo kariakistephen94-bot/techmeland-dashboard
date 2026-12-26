@@ -21,7 +21,7 @@ npm run dev        # http://localhost:3100
 ```
 
 - `/overview`, `/sales`, `/customers`, `/leads`, `/products` and `/suppliers`, `/team` — on Supabase when configured, otherwise a fictional demo workspace (`data/`)
-- `/lead-finder` — real facility search (OpenStreetMap, no key needed). Results are real listings; contact details are often missing and always unverified
+- `/lead-finder` — real facility search (OpenStreetMap, no key needed). Results are real listings; contact details are often missing and always unverified. With `GOOGLE_PLACES_API_KEY` set it also has a Google lookup: on screen only, because Google's terms forbid saving its results, and capped at 30 requests a day (`DAILY_LOOKUPS`)
 - `npm run demo:reset` — regenerate the demo JSON files (undoes any edits you made in the UI)
 - `/design-system` — every token and component, live
 - `DESIGN.md` — colour rationale and rules · `ARCHITECTURE.md` — structure and phases
@@ -86,5 +86,5 @@ These routes need a signed-in session, like every other page and API.
 - **Website enquiries**: `/api/webhooks/website` (secret `WEBSITE_ENQUIRY_SECRET`) turns quote requests and messages from the public website into leads. People already on file get a timeline entry instead, and their saved details are never changed. Each one adds a follow-up due that day.
 - **Receipts**: `/api/webhooks/whatsapp/status` (idempotent, never moves a status backwards) and `/inbound` (STOP replies create opt-outs).
 - **Campaigns**: audience preview, explicit confirmation of the exact recipient count, opt-out check per message, human-paced queue, daily cap, auto-pause on disconnect or repeated failures. Counters come from the message log. Seeded campaigns are flagged Demo.
-- **Email**: Google OAuth (send-only), tokens AES-GCM encrypted. Not tested against live Google: needs `GOOGLE_CLIENT_ID/SECRET` and `TOKEN_ENCRYPTION_KEY`.
+- **Email**: Google OAuth (send-only), tokens AES-GCM encrypted. Up to 5 accounts (`MAX_EMAIL_ACCOUNTS`); each campaign names the one it sends from and never switches. **Send test** emails the account itself. Replies, including STOP, arrive in Gmail and are not read by the app.
 - Not verified: a real phone pairing and live WhatsApp send.

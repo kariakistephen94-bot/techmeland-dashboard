@@ -12,7 +12,7 @@ import { numberName } from "@/lib/whatsapp";
 
 const TONE = { draft: "neutral", sending: "success", paused: "warning", completed: "success", cancelled: "danger" } as const;
 
-export function CampaignsView({ rows, numbers, now }: { rows: CampaignRow[]; numbers: LinkedNumber[]; now: number }) {
+export function CampaignsView({ rows, numbers, emails, now }: { rows: CampaignRow[]; numbers: LinkedNumber[]; emails: string[]; now: number }) {
   const [creating, setCreating] = useState(false);
   const real = rows.filter((r) => !r.demo), demo = rows.filter((r) => r.demo);
   return (
@@ -34,19 +34,19 @@ export function CampaignsView({ rows, numbers, now }: { rows: CampaignRow[]; num
               <li key={c.id} className="flex items-center justify-between gap-3 px-4 py-3 sm:px-5"><div className="min-w-0"><p className="truncate font-medium text-ink">{c.name}</p><p className="truncate text-sm text-muted">{c.channel} · {c.segment}</p></div><span className="num shrink-0 text-xs text-muted">{c.sent} sent · {c.replies} replies</span></li>))}</ul>
           </Card>)}
       </div>
-      <Create numbers={numbers} open={creating} onClose={() => setCreating(false)} />
+      <Create numbers={numbers} emails={emails} open={creating} onClose={() => setCreating(false)} />
     </>
   );
 }
 
 const LEAD_STATUSES = ["new", "contacted", "qualified", "nurturing"], CUSTOMER_STATUSES = ["active", "prospect", "inactive"];
 
-function Create({ numbers, open, onClose }: { numbers: LinkedNumber[]; open: boolean; onClose: () => void }) {
+function Create({ numbers, emails, open, onClose }: { numbers: LinkedNumber[]; emails: string[]; open: boolean; onClose: () => void }) {
   const router = useRouter(); const toast = useToast();
-  const [f, setF] = useState({ name: "", channel: "whatsapp" as "whatsapp" | "email", subject: "", body: "Hello {{name}}, this is Techmeland. [your message]. Reply STOP to opt out.", kind: "leads" as "leads" | "customers", status: "", country: "", from: numbers.length === 1 ? numbers[0].number! : "" });
+  const [f, setF] = useState({ name: "", channel: "whatsapp" as "whatsapp" | "email", subject: "", body: "Hello {{name}}, this is Techmeland. [your message]. Reply STOP to opt out.", kind: "leads" as "leads" | "customers", status: "", country: "", from: numbers.length === 1 ? numbers[0].number! : "", email: emails.length === 1 ? emails[0] : "" });
   const [errors, setErrors] = useState<Record<string, string>>({}); const [pv, setPv] = useState<Awaited<ReturnType<typeof previewAudience>> | null>(null);
   const [pending, start] = useTransition();
-  const audience = { kind: f.kind, statuses: f.status ? [f.status] : [], country: f.country, ...(f.channel === "whatsapp" && { from: f.from }) };
+  const audience = { kind: f.kind, statuses: f.status ? [f.status] : [], country: f.country, from: f.channel === "whatsapp" ? f.from : f.email };
   const set = (k: keyof typeof f, v: string) => { setF((p) => ({ ...p, [k]: v })); setPv(null); };
   const preview = () => start(async () => setPv(await previewAudience(f.channel, audience, f.body)));
   const save = () => start(async () => {
@@ -67,6 +67,7 @@ function Create({ numbers, open, onClose }: { numbers: LinkedNumber[]; open: boo
           <Field label="Country">{(i) => <Select id={i} value={f.country} onChange={(e) => set("country", e.target.value)}><option value="">Any</option><option>Nigeria</option><option>Ghana</option><option>Kenya</option></Select>}</Field>
         </div>
         {f.channel === "whatsapp" && <Field label="Send from" error={errors.from} hint={numbers.length ? "Every message in this campaign goes out from this number." : "Link a number on the WhatsApp page first."}>{(i, dd) => <Select id={i} aria-describedby={dd} aria-invalid={!!errors.from} value={f.from} onChange={(e) => set("from", e.target.value)}><option value="" disabled>Choose a number</option>{numbers.map((n) => <option key={n.id} value={n.number}>{numberName(n)}</option>)}</Select>}</Field>}
+        {f.channel === "email" && <Field label="Send from" error={errors.from} hint={emails.length ? "Every message in this campaign goes out from this address." : "Connect an account on the Email page first."}>{(i, dd) => <Select id={i} aria-describedby={dd} aria-invalid={!!errors.from} value={f.email} onChange={(e) => set("email", e.target.value)}><option value="" disabled>Choose an email account</option>{emails.map((a) => <option key={a} value={a}>{a}</option>)}</Select>}</Field>}
         {f.channel === "email" && <Field label="Subject" error={errors.subject}>{(i, dd) => <Input id={i} aria-describedby={dd} value={f.subject} onChange={(e) => set("subject", e.target.value)} />}</Field>}
         <Field label="Message" error={errors.body} hint="{{name}} = first name, {{company}} = organisation. Must mention STOP.">{(i, dd) => <Textarea id={i} aria-describedby={dd} rows={5} value={f.body} onChange={(e) => set("body", e.target.value)} />}</Field>
         {d && <Callout tone="info" title={`${d.eligible} of ${d.total} can be messaged`}>{d.noAddress} lack a usable {f.channel === "email" ? "email" : "phone"}, {d.optedOut} opted out, {d.duplicates} duplicates.{d.sample && <p className="mt-2 whitespace-pre-wrap text-ink">Preview for {d.sample.to}: {d.sample.text}</p>}</Callout>}

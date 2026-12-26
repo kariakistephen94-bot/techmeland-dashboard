@@ -2,7 +2,7 @@ import "server-only";
 import { all, find, update, log } from "@/server/store";
 import { connectedNumbers, gatewayStatus, sendText, GatewayError } from "@/server/gateway";
 import { isOptedOut } from "@/modules/outbound/service";
-import { sendEmail } from "@/modules/outbound/email";
+import { emailConnected, sendEmail } from "@/modules/outbound/email";
 
 /**
  * Sends a campaign's queued messages one at a time, slowly, from this process. Safety rails: opt-outs are re-checked
@@ -38,16 +38,16 @@ async function loop(id: string) {
     if (!next) { update("campaigns", id, { state: "completed", status: "completed" }); return; }
     if (sentToday() >= DAILY_CAP) return pause(id, `Daily limit of ${DAILY_CAP} messages reached. Resume tomorrow.`);
 
-    // A campaign keeps to the number it was started with. It pauses if that number drops; it never moves to another one.
+    // A campaign keeps to the number or email account it was started with. It pauses if that drops; it never moves to another one.
     let sender: string | undefined;
     if (c.channel === "whatsapp") {
       sender = connectedNumbers(await gatewayStatus()).find((n) => n.number === c.audience?.from)?.id;
       if (!sender) return pause(id, `${c.audience?.from ? `+${c.audience.from}` : "WhatsApp"} isn't connected. Link it again, then resume.`);
-    }
+    } else if (!emailConnected(c.audience?.from)) return pause(id, `${c.audience?.from ?? "Email"} isn't connected. Connect it again, then resume.`);
     if (isOptedOut(c.channel, next.address)) { update("messages", next.id, { status: "failed", error: "Opted out before this message was sent.", updatedAt: new Date().toISOString() }); continue; }
 
     try {
-      const r = c.channel === "whatsapp" ? await sendText(sender!, next.address, next.text) : await sendEmail(next.address, next.subject ?? c.subject ?? c.name, next.text);
+      const r = c.channel === "whatsapp" ? await sendText(sender!, next.address, next.text) : await sendEmail(c.audience!.from!, next.address, next.subject ?? c.subject ?? c.name, next.text);
       update("messages", next.id, { status: "sent", providerId: r.id, ...(c.channel === "whatsapp" && { subject: c.audience!.from }), updatedAt: new Date().toISOString(), createdAt: new Date().toISOString() });
       if (next.contactId) log(next.contactType === "lead" ? "lead" : "customer", next.contactId, c.channel, `${c.channel === "whatsapp" ? "WhatsApp" : "Email"} sent: ${c.name}`);
       streak = 0;

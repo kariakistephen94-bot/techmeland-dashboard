@@ -6,17 +6,18 @@ import { saved, all, find, insert, update, newId, CURRENT_USER } from "@/server/
 import type { Campaign } from "@/server/types";
 import { recordMessage } from "@/modules/outbound/service";
 import { connectedNumbers, gatewayStatus } from "@/server/gateway";
-import { emailStatus } from "@/modules/outbound/email";
+import { emailConnected } from "@/modules/outbound/email";
 import { resolveAudience, renderTemplate, type Audience } from "./audience";
 import { startRunner, DAILY_CAP } from "./runner";
 
 const guard = async (): Promise<ActionResult | null> => ((await currentUser()) ? null : { ok: false, error: "You're signed out. Sign in again." });
 const refresh = (id?: string) => { revalidatePath("/campaigns"); if (id) revalidatePath(`/campaigns/${id}`); revalidatePath("/overview"); };
 
-/** Why the campaign's number can't send right now, or null. */
+/** Why the campaign's number or email account can't send right now, or null. */
 async function senderOff(c: Campaign): Promise<string | null> {
   const from = c.audience?.from;
-  if (!from) return "This campaign has no number to send from. Create it again and choose one.";
+  if (!from) return `This campaign has no ${c.channel === "whatsapp" ? "number" : "email account"} to send from. Create it again and choose one.`;
+  if (c.channel === "email") return emailConnected(from) ? null : `${from} isn't connected. Connect it on the Email page first.`;
   return connectedNumbers(await gatewayStatus()).some((n) => n.number === from) ? null : `+${from} isn't connected. Link it on the WhatsApp page first.`;
 }
 
@@ -36,6 +37,7 @@ export async function createCampaign(input: { name: string; channel: "whatsapp" 
   if (input.channel === "email" && !input.subject?.trim()) fields.subject = "Add an email subject.";
   if (Object.keys(fields).length) return { ok: false, error: "Check the highlighted fields.", fields };
   if (input.channel === "whatsapp" && !connectedNumbers(await gatewayStatus()).some((n) => n.number === input.audience.from)) fields.from = "Choose a connected number to send from.";
+  if (input.channel === "email" && !emailConnected(input.audience.from)) fields.from = "Choose a connected email account to send from.";
   if (!/stop/i.test(input.body)) fields.body = "Include a line telling people they can reply STOP to opt out.";
   if (fields.body || fields.from) return { ok: false, error: "Check the highlighted fields.", fields };
   const c: Campaign = {
@@ -58,9 +60,7 @@ export async function startCampaign(id: string, expectedRecipients: number, conf
   const c = find("campaigns", id);
   if (!c || c.demo) return { ok: false, error: "Campaign not found." };
   if (c.state !== "draft") return { ok: false, error: "This campaign has already started." };
-  if (c.channel === "whatsapp") {
-    const off = await senderOff(c); if (off) return { ok: false, error: off };
-  } else if (!(await emailStatus()).connected) return { ok: false, error: "Email isn't connected." };
+  const off = await senderOff(c); if (off) return { ok: false, error: off };
   const r = resolveAudience(c.channel, c.audience!);
   if (r.eligible.length === 0) return { ok: false, error: "No one in this audience can be messaged." };
   if (r.eligible.length !== expectedRecipients) return { ok: false, error: `The audience changed: it's now ${r.eligible.length} people, not ${expectedRecipients}. Review it again.` };
@@ -85,7 +85,7 @@ export async function setCampaignState(id: string, action: "pause" | "resume" | 
   if (!c || c.demo) return { ok: false, error: "Campaign not found." };
   if (action === "pause" && c.state === "sending") update("campaigns", id, { state: "paused", status: "paused", pauseReason: "Paused by you." });
   else if (action === "resume" && c.state === "paused") {
-    if (c.channel === "whatsapp") { const off = await senderOff(c); if (off) return { ok: false, error: off }; }
+    const off = await senderOff(c); if (off) return { ok: false, error: off };
     update("campaigns", id, { state: "sending", status: "active", pauseReason: undefined }); startRunner(id);
   } else if (action === "cancel" && ["sending", "paused", "draft"].includes(c.state ?? "")) {
     if (!confirmed) return { ok: false, error: "Confirm before cancelling." };

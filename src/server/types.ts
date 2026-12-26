@@ -71,7 +71,7 @@ export type Campaign = {
   /** True for the fictional sample campaigns. Real campaigns derive their numbers from the message log. */
   demo?: boolean;
   /** Real campaigns only. */
-  body?: string; subject?: string; /** `from` is the linked WhatsApp number that sends it. */
+  body?: string; subject?: string; /** `from` is the linked WhatsApp number or connected email address that sends it. */
   audience?: { kind: "customers" | "leads"; statuses: string[]; country: string; from?: string }; createdAt?: string; createdBy?: ID;
   state?: "draft" | "sending" | "paused" | "completed" | "cancelled";
   pauseReason?: string;

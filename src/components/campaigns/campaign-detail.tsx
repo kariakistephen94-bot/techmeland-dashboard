@@ -15,7 +15,7 @@ export function CampaignDetail({ data, eligible }: { data: Data; eligible: numbe
   return (
     <div className="flex flex-col gap-5">
       <div className="flex flex-wrap items-center gap-2"><Badge tone={c.state === "sending" || c.state === "completed" ? "success" : c.state === "paused" ? "warning" : c.state === "cancelled" ? "danger" : "neutral"} dot>{c.state}</Badge>
-        <span className="text-sm text-muted">{c.channel === "whatsapp" ? "WhatsApp" : "Email"} · {c.segment}{c.audience?.from ? ` · from +${c.audience.from}` : ""}</span>
+        <span className="text-sm text-muted">{c.channel === "whatsapp" ? "WhatsApp" : "Email"} · {c.segment}{c.audience?.from ? ` · from ${c.channel === "whatsapp" ? "+" : ""}${c.audience.from}` : ""}</span>
         <div className="ml-auto flex gap-2">
           {c.state === "draft" && <Button variant="primary" disabled={eligible === 0} onClick={() => setConfirm("start")}><Send />Send to {eligible}</Button>}
           {c.state === "sending" && <Button loading={pending} onClick={() => act(() => setCampaignState(c.id, "pause"))}><Pause />Pause</Button>}
@@ -32,7 +32,7 @@ export function CampaignDetail({ data, eligible }: { data: Data; eligible: numbe
         {messages.length === 0 ? <CardBody><p className="text-sm text-muted">Nobody is queued until you confirm the send.</p></CardBody> : (
           <ul className="divide-y divide-border">{messages.map((m) => <li key={m.id} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm sm:px-5"><span className="min-w-0 truncate text-ink">{m.who}</span><span className="shrink-0 text-muted">{m.status}{m.error ? ` · ${m.error}` : ""}</span></li>)}</ul>)}
       </Card>
-      <Modal open={confirm === "start"} onClose={() => setConfirm(null)} title={`Send to ${eligible} people?`} description={`Messages go out one by one${c.audience?.from ? ` from +${c.audience.from}` : ""} and can't be recalled. Anyone who has opted out is skipped.`}
+      <Modal open={confirm === "start"} onClose={() => setConfirm(null)} title={`Send to ${eligible} people?`} description={`Messages go out one by one${c.audience?.from ? ` from ${c.channel === "whatsapp" ? "+" : ""}${c.audience.from}` : ""} and can't be recalled. Anyone who has opted out is skipped.`}
         footer={<><Button onClick={() => setConfirm(null)}>Back</Button><Button variant="primary" loading={pending} onClick={() => act(() => startCampaign(c.id, eligible, true))}><Send />Send campaign</Button></>}>
         <p className="whitespace-pre-wrap rounded-lg bg-primary-soft p-3 text-sm text-ink">{c.body}</p>
       </Modal>

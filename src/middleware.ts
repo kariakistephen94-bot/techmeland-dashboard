@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { COOKIE, verifySession } from "@/lib/session";
+import { appUrl } from "@/lib/app-url";
 
 /**
  * Everything requires sign-in except the login page and the gateway webhooks (which carry their own shared secret).
@@ -16,10 +17,7 @@ export async function middleware(req: NextRequest) {
   const user = await verifySession(req.cookies.get(COOKIE)?.value, secret);
   if (user) return NextResponse.next();
   if (pathname.startsWith("/api/")) return NextResponse.json({ error: "Not signed in." }, { status: 401 });
-  const url = req.nextUrl.clone();
-  url.pathname = "/login";
-  url.search = pathname === "/" ? "" : `?next=${encodeURIComponent(pathname + req.nextUrl.search)}`;
-  return NextResponse.redirect(url);
+  return NextResponse.redirect(appUrl(`/login${pathname === "/" ? "" : `?next=${encodeURIComponent(pathname + req.nextUrl.search)}`}`, req));
 }
 
 // Skip Next internals and static files (product photos, icons).

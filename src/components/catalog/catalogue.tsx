@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { LayoutGrid, Rows3, Plus, Download, Search, PackageX, SlidersHorizontal } from "lucide-react";
+import { LayoutGrid, Rows3, Plus, Download, ListChecks, Search, PackageX, SlidersHorizontal } from "lucide-react";
 import { Button, Card, Input, Select, Segmented, StatusBadge, Table, THead, Th, TRow, Td, Pagination, EmptyState, Badge, Stat, buttonVariants } from "@/components/ui";
 import { ProductImage } from "./product-image";
 import { ProductDrawer } from "./product-form";
@@ -63,6 +63,7 @@ export function Catalogue({ products, suppliers }: { products: ProductRow[]; sup
           <div className="flex items-center gap-2 lg:ml-auto">
             <Segmented label="View" value={view} onChange={setView} options={[{ value: "grid", label: "Grid" }, { value: "table", label: "Table" }]} />
             <Button className="hidden sm:inline-flex" onClick={() => downloadCsv("techmeland-products.csv", ["SKU", "Name", "Category", "Brand", "Price", "Cost", "Stock", "Minimum"], list.filtered.map((p) => [p.sku, p.name, p.category, p.brand, p.price, p.cost, p.stock, p.minStock]))}><Download />Export</Button>
+            <Link href="/products/manage" className={buttonVariants()}><ListChecks />Edit many</Link>
             <Button variant="primary" onClick={() => setAdding(true)}><Plus />Add product</Button>
           </div>
         </div>

@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, Pencil, PackagePlus, Trash2, ShieldCheck, Truck } from "lucide-react";
 import { Button, Card, CardHeader, CardBody, StatusBadge, Table, THead, Th, TRow, Td, Modal, Callout, Badge, Stat, useToast, EmptyState } from "@/components/ui";
-import { ProductImage } from "./product-image";
 import { ProductDrawer } from "./product-form";
+import { ProductPhotos } from "./photo-upload";
 import { StockModal } from "./stock-modal";
 import { deleteProduct } from "@/modules/catalog/actions";
 import type { getProduct } from "@/modules/catalog/queries";
@@ -37,7 +37,7 @@ export function ProductDetail({ detail, suppliers }: { detail: Detail; suppliers
       <Link href="/products" className="mb-4 inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink"><ArrowLeft className="size-4" />Products</Link>
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-        <ProductImage src={p.image} alt={p.name} priority className="aspect-[4/3] w-full rounded-lg border border-border" sizes="(max-width: 1024px) 100vw, 480px" />
+        <ProductPhotos productId={p.id} name={p.name} image={p.image} photos={p.photos} />
         <div className="flex min-w-0 flex-col">
           <div className="flex flex-wrap items-center gap-2"><Badge tone="outline">{p.category}</Badge><StatusBadge status={p.state} /></div>
           <h1 className="mt-2 text-2xl font-semibold text-ink">{p.name}</h1>

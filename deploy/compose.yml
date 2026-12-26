@@ -1,0 +1,31 @@
+# Techmeland on a server. Both parts listen on 127.0.0.1 only, so nothing here is reachable from the internet: the owner
+# reaches it through SSH (scripts/production.sh). Host networking because the gateway only trusts webhooks on loopback.
+name: techmeland
+x-common: &common
+  network_mode: host
+  restart: unless-stopped
+  init: true
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+  logging: { driver: json-file, options: { max-size: 10m, max-file: "5" } }
+services:
+  web:
+    <<: *common
+    image: techmeland-web
+    build: { context: .., dockerfile: deploy/Dockerfile, target: web }
+    mem_limit: 1g
+    environment: { APP_URL: "${APP_URL:-http://localhost:3110}", GATEWAY_URL: "http://127.0.0.1:3200" }
+    volumes: ["../../private/web.env:/app/.env.local:ro"]
+  gateway:
+    <<: *common
+    image: techmeland-gateway
+    build: { context: .., dockerfile: deploy/Dockerfile, target: gateway }
+    mem_limit: 768m
+    environment:
+      HOST: 127.0.0.1
+      PORT: "3200"
+      AUTH_ROOT: /state/auth_state
+      STATUS_DATA_DIR: /state/data
+      STATUS_WEBHOOK_URL: http://127.0.0.1:3110/api/webhooks/whatsapp/status
+      WEBHOOK_URL: http://127.0.0.1:3110/api/webhooks/whatsapp/inbound
+    volumes: ["../../private/gateway.env:/app/.env:ro", "../../private/state:/state"]

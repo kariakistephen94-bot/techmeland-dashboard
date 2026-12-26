@@ -65,7 +65,33 @@ password() {
     set("ADMIN_PASSWORD", p); set("AUTH_SECRET", require("crypto").randomBytes(32).toString("hex"));
     fs.writeFileSync(f + ".new", s, { mode: 0o600 }); fs.renameSync(f + ".new", f);' || return 1
   echo "Password changed. Restarting…"
-  stop && start
+  restart
 }
+restart() { stop && start; }
 
-case "${1:-}" in start) start;; stop) stop;; build) build;; password) password;; *) echo "Use: start, stop, build or password"; exit 1;; esac
+# Once Techmeland runs on a server (.run/server holds its SSH login), nothing may start here: two copies on one database
+# would overwrite each other, and WhatsApp unlinks a number used from two places. Start and stop then only open and close
+# a private SSH connection to it, so the address stays the same.
+if [[ -s "$RUN/server" ]]; then
+  SERVER="$(<"$RUN/server")"; LINK="$RUN/link.pid"
+  linked() { [[ -s "$LINK" ]] && kill -0 "$(<"$LINK")" 2>/dev/null && ps -o command= -p "$(<"$LINK")" | grep -q "server-link"; }
+  start() {
+    if ! linked; then
+      [[ -z "$(listener "$PORT")" ]] || { echo "Another program is using port $PORT, so Techmeland can't open."; return 1; }
+      nohup zsh scripts/server-link.sh "$SERVER" "$PORT" >> "$RUN/link.log" 2>&1 < /dev/null &
+      echo $! > "$LINK"
+    fi
+    wait_for "$URL/login" || { echo "Can't reach the server. Check your internet, then try again. Details: $RUN/link.log"; tail -3 "$RUN/link.log"; return 1; }
+    echo "Techmeland is open at $URL (running on your server)."
+  }
+  # With a public address there is nothing to connect: just check that it answers.
+  if [[ -s "$RUN/app-url" ]]; then
+    URL="$(<"$RUN/app-url")"
+    start() { wait_for "$URL/login" || { echo "Can't reach $URL. Check your internet, then try again."; return 1; }; echo "Techmeland is at $URL (running on your server)."; }
+  fi
+  stop() { linked && kill "$(<"$LINK")"; rm -f "$LINK"; echo "Closed on this Mac. Techmeland keeps running on your server."; }
+  build() { scripts/server.sh deploy; }
+  restart() { scripts/server.sh settings && stop && start; }
+fi
+
+case "${1:-}" in start) start;; stop) stop;; build) build;; password) password;; url) echo "$URL";; *) echo "Use: start, stop, build, password or url"; exit 1;; esac

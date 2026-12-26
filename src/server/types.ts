@@ -8,7 +8,7 @@ export type Product = {
   id: ID; slug: string; name: string; sku: string; category: string; brand: string; manufacturer: string; model: string;
   summary: string; description: string; specs: { label: string; value: string }[]; uses: string[];
   price: number; cost: number; stock: number; minStock: number; supplierId: ID | null; warrantyMonths: number;
-  status: "active" | "discontinued"; image: string; createdAt: string;
+  status: "active" | "discontinued"; /** The main photo; `photos` holds the others. */ image: string; photos?: string[]; createdAt: string;
 };
 
 export type CustomerStatus = "active" | "at_risk" | "inactive";

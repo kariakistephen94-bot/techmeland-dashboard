@@ -13,6 +13,15 @@ campaign messages twice.
 
 The live database starts with `supabase/catalogue.sql` (the 18 real products, without prices, stock or specs). Never load `seed_demo.sql` there.
 
+### On a server
+
+When `.run/server` holds an SSH login (e.g. `root@203.0.113.5`), Techmeland runs there in Docker (`deploy/`, files in `/opt/techmeland`) and
+**nothing runs on this Mac**. The Start button then opens a private SSH connection, so the address is still http://localhost:3110; Stop only closes it.
+The server exposes no Techmeland port to the internet. After changing code: `scripts/production.sh build`. After changing `.env.local`:
+`scripts/server.sh settings`. With a public address, put it in `.run/app-url`, install `deploy/nginx.conf`, and add `<address>/api/email/callback` in Google Cloud;
+Start then opens that address. Also `scripts/server.sh status | logs | stop | start`. Never run `npm run dev` with the live settings, or a second
+gateway with the same `auth_state`: WhatsApp would unlink the numbers.
+
 ## Development
 
 ```bash
@@ -40,6 +49,11 @@ How it works: `src/server/store.ts` keeps its synchronous interface; `src/server
 loaded at start-up, writes through to Supabase in order, reloads if Supabase refuses a write, and refreshes every 30 s
 to pick up edits made in the dashboard. RLS is on with no policies, so the publishable key can read nothing.
 It assumes one long-running server (`next start` on a VPS/container, like the WhatsApp gateway), not serverless.
+
+### Product photos
+
+Run `supabase/migrations/0003_product_photos.sql` once, after the website one below (it adds a column and updates the function the website reads).
+Photos are uploaded on a product's page or on **Products → Edit many**, up to 8 each. They go in a public Supabase Storage bucket, `product-photos`, which the dashboard creates with the first upload.
 
 ### Connect the public website
 
